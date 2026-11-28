@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-28T08:07:07+00:00",
+ "checked": "2026-11-28T17:40:04+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -247,7 +247,6 @@
     "5.5",
     "6",
     "6.5",
-    "7",
     "7.5",
     "8",
     "8.5",
@@ -547,7 +546,6 @@
    "sizes": [
     "4",
     "4.5",
-    "5",
     "5.5",
     "6"
    ],
@@ -722,7 +720,7 @@
     "6",
     "6.5",
     "7",
-    "11",
+    "9",
     "13",
     "14"
    ],
@@ -794,6 +792,21 @@
    "shoe": "vaporfly",
    "shop": "Zalando",
    "model": "Vaporfly 4",
+   "name": "Vaporfly 4 Ek",
+   "colour": "silt red/green shock/fire pink/bright ceramic/persian violet/spruce aura",
+   "gender": "women",
+   "price": 215.95,
+   "was": 270.0,
+   "sizes": [
+    "4"
+   ],
+   "url": "https://www.zalando.ie/nike-performance-zoomx-vaporfly-next-4-road-running-shoes-silt-redgreen-shockfire-pinkbright-ceramicpersian-violetspruce-aura-n1241a1fa-b11.html",
+   "image": "https://img01.ztat.net/article/spp-media-p1/5740d8e64fe14ab0afb234080fa0b908/711799abef4249b5b3bebb56a5b63742.jpg?imwidth=400&filter=packshot"
+  },
+  {
+   "shoe": "vaporfly",
+   "shop": "Zalando",
+   "model": "Vaporfly 4",
    "name": "W Zoomx Vaporfly Next% 4",
    "colour": "citron pulse/indigo burst/laser orange/volt ice/hyper violet/sapphire",
    "gender": "women",
@@ -839,6 +852,7 @@
     "4.5",
     "5",
     "6",
+    "6.5",
     "7",
     "7.5",
     "8.5"
@@ -994,7 +1008,6 @@
     "7",
     "7.5",
     "8",
-    "9",
     "10.5",
     "11"
    ],
@@ -1097,7 +1110,8 @@
    "was": 250.0,
    "sizes": [
     "3.5",
-    "6"
+    "6",
+    "6.5"
    ],
    "url": "https://www.zalando.ie/puma-deviate-nitro-elite-4-wns-road-running-shoes-white-chambray-blue-persian-blue-pu141a19l-a11.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/577c955fb2394e98a51a7f602776c30d/31e477759bec4c778bc948fa1cafef1a.jpg?imwidth=400&filter=packshot"
@@ -1155,8 +1169,7 @@
     "4.5",
     "5",
     "6.5",
-    "12",
-    "13"
+    "12"
    ],
    "url": "https://www.zalando.ie/saucony-endorphin-elite-unisex-road-running-shoes-whitemulti-s2344a00e-a13.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/f7bcc531bbc14b1c8cf5a0349c64391e/9a338fb64cb446ef80256c78e6a001b2.jpg?imwidth=400&filter=packshot"
@@ -1493,7 +1506,6 @@
     "5",
     "5.5",
     "6.5",
-    "7.5",
     "8"
    ],
    "url": "https://www.zalando.ie/new-balance-sc-elite-v6-nyc-marathon-road-running-shoes-satsuma-orangestreamsong-ne241a0ip-h11.html",
@@ -1559,8 +1571,7 @@
     "10",
     "11",
     "11.5",
-    "12",
-    "14.5"
+    "12"
    ],
    "url": "https://www.zalando.ie/brooks-hyperion-elite-road-running-shoes-luminary-yellow-gray-br944a007-e11.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/d8f796a4f9ae4553ac97a68a7a345fd1/f6853f940a1b48a0949e612979ca02bd.jpg?imwidth=400&filter=packshot"

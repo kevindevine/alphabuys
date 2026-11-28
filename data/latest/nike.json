@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-28T08:07:07+00:00",
+ "checked": "2026-11-28T17:40:04+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -14,16 +14,10 @@
     "6",
     "6.5",
     "7",
-    "7.5",
-    "8",
-    "8.5",
-    "9",
-    "10",
     "10.5",
     "11",
     "11.5",
-    "12",
-    "13"
+    "12"
    ],
    "url": "https://www.nike.com/ie/t/alphafly-3-run-in-berlin-mens-road-racing-shoes-KnKE5jwD/IU5065-068",
    "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/9afea404-fa13-4c8e-8767-1bc6c9972266/AIR+ZOOM+ALPHAFLY+NEXT%25+3.png"
@@ -47,7 +41,6 @@
     "8.5",
     "9",
     "9.5",
-    "10",
     "10.5",
     "11",
     "11.5",
@@ -69,6 +62,7 @@
    "was": 309.99,
    "sizes": [
     "6.5",
+    "7",
     "11",
     "12",
     "14"
@@ -125,21 +119,6 @@
    "shop": "Nike",
    "model": "Alphafly 3",
    "name": "Nike Alphafly 3",
-   "colour": "Obsidian/Doll/Persian Violet/White",
-   "gender": "men",
-   "price": 185.99,
-   "was": 309.99,
-   "sizes": [
-    "12"
-   ],
-   "url": "https://www.nike.com/ie/t/alphafly-3-mens-road-racing-shoes-KnKE5jwD/FD8311-401",
-   "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/4c2d2d5e-8a8d-439b-a18e-b3a7868d3954/AIR+ZOOM+ALPHAFLY+NEXT%25+3.png"
-  },
-  {
-   "shoe": "alphafly",
-   "shop": "Nike",
-   "model": "Alphafly 3",
-   "name": "Nike Alphafly 3",
    "colour": "Laser Orange/Citron Pulse/Volt Ice/Indigo Burst",
    "gender": "men",
    "price": 185.99,
@@ -149,7 +128,6 @@
     "6.5",
     "10.5",
     "11.5",
-    "12",
     "13"
    ],
    "url": "https://www.nike.com/ie/t/alphafly-3-mens-road-racing-shoes-KnKE5jwD/FD8311-800",
@@ -245,10 +223,8 @@
    "price": 185.99,
    "was": 309.99,
    "sizes": [
-    "5.5",
     "6",
     "6.5",
-    "7",
     "9.5"
    ],
    "url": "https://www.nike.com/ie/t/alphafly-3-womens-road-racing-shoes-c0BiSuME/FD8315-500",
@@ -338,8 +314,7 @@
    "price": 279.99,
    "was": null,
    "sizes": [
-    "3.5",
-    "5"
+    "3.5"
    ],
    "url": "https://www.nike.com/ie/t/alphafly-4-womens-road-racing-shoes-CyIf9r63/IZ9609-002",
    "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/a5f947fe-3648-45fc-8bbe-ef73d03af660/W+AIR+ZM+ALPHAFLY+NEXT%25+4.png"
@@ -474,11 +449,8 @@
     "6",
     "6.5",
     "7",
-    "8",
     "8.5",
-    "9",
     "9.5",
-    "10.5",
     "11",
     "11.5",
     "12"
@@ -495,9 +467,7 @@
    "gender": "men",
    "price": 155.99,
    "was": 259.99,
-   "sizes": [
-    "10.5"
-   ],
+   "sizes": [],
    "url": "https://www.nike.com/ie/t/vaporfly-4-mens-road-racing-shoes-DeKC4kdI/HF6414-300",
    "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/80c08194-8ae0-42c3-a878-531a2c730f7b/ZOOMX+VAPORFLY+NEXT%25+4.png"
   },
@@ -575,11 +545,8 @@
     "6.5",
     "7",
     "7.5",
-    "8",
-    "8.5",
     "9",
     "9.5",
-    "10",
     "10.5",
     "11.5",
     "12",
@@ -638,8 +605,7 @@
     "6.5",
     "7",
     "7.5",
-    "8",
-    "9"
+    "8"
    ],
    "url": "https://www.nike.com/ie/t/vaporfly-4-womens-road-racing-shoes-nUJzqPSE/HF6412-300",
    "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/e8b7b106-a29b-49ae-b074-b0ba7c0e1bff/W+ZOOMX+VAPORFLY+NEXT%25+4.png"
@@ -771,6 +737,63 @@
    ],
    "url": "https://www.nike.com/ie/t/vaporfly-4-glam-womens-road-racing-shoes-nUJzqPSE/IO9560-400",
    "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/f92b1d1f-c232-4e88-980c-fe935fd09c52/W+ZOOMX+VAPORFLY+NEXT%25+4+GLAM.png"
+  },
+  {
+   "shoe": "vaporfly",
+   "shop": "Nike",
+   "model": "Vaporfly 4",
+   "name": "Nike Vaporfly 4",
+   "colour": "White/Energy/Vivid Purple/True Berry",
+   "gender": "women",
+   "price": 259.99,
+   "was": null,
+   "sizes": [
+    "2.5",
+    "3",
+    "3.5",
+    "4",
+    "4.5",
+    "5",
+    "5.5",
+    "6",
+    "6.5",
+    "7",
+    "7.5",
+    "8",
+    "8.5",
+    "9",
+    "9.5"
+   ],
+   "url": "https://www.nike.com/ie/t/vaporfly-4-womens-road-racing-shoes-nUJzqPSE/HF6412-102",
+   "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/ac1735d6-1443-40e8-8f57-5bb816da14e4/W+ZOOMX+VAPORFLY+NEXT%25+4.png"
+  },
+  {
+   "shoe": "vaporfly",
+   "shop": "Nike",
+   "model": "Vaporfly 4",
+   "name": "Nike Vaporfly 4",
+   "colour": "Citron Pulse/Laser Orange/Volt Ice/Indigo Burst",
+   "gender": "women",
+   "price": 181.99,
+   "was": 259.99,
+   "sizes": [
+    "2.5",
+    "3",
+    "3.5",
+    "4",
+    "4.5",
+    "5",
+    "5.5",
+    "6",
+    "6.5",
+    "7",
+    "7.5",
+    "8",
+    "8.5",
+    "9.5"
+   ],
+   "url": "https://www.nike.com/ie/t/vaporfly-4-womens-road-racing-shoes-nUJzqPSE/HF6412-800",
+   "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/70ecf291-a18e-4655-9145-146830589c65/W+ZOOMX+VAPORFLY+NEXT%25+4.png"
   }
  ]
 }
