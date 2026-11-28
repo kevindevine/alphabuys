@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-28T07:15:40+00:00",
+ "checked": "2026-11-28T11:21:30+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -146,7 +146,6 @@
    "sizes": [
     "4",
     "4.5",
-    "5",
     "5.5",
     "6",
     "6.5",
@@ -156,6 +155,43 @@
    ],
    "url": "https://www.365rider.com/en/men-running-shoes/19487-asics-metaspeed-edge-tokyo-red-white-aw25-unisex-shoes.html",
    "image": "https://www.365rider.com/90513-home_default/asics-metaspeed-edge-tokyo-red-white-aw25-unisex-shoes.jpg"
+  },
+  {
+   "shoe": "metaspeed",
+   "shop": "365rider",
+   "model": "Metaspeed Sky Tokyo",
+   "name": "Asics Metaspeed Sky Tokyo White Blue SS26 Unisex Shoes",
+   "colour": "",
+   "gender": "men",
+   "price": 193.08,
+   "was": 274.46,
+   "sizes": [],
+   "url": "https://www.365rider.com/en/men-running-shoes/20791-asics-metaspeed-sky-tokyo-white-blue-ss26-unisex-shoes.html",
+   "image": "https://www.365rider.com/101127-home_default/asics-metaspeed-sky-tokyo-white-blue-ss26-unisex-shoes.jpg"
+  },
+  {
+   "shoe": "metaspeed",
+   "shop": "365rider",
+   "model": "Metaspeed Sky Tokyo",
+   "name": "Asics Metaspeed Sky Tokyo Blue White AW26 Unisex Shoes",
+   "colour": "",
+   "gender": "men",
+   "price": 203.27,
+   "was": 274.46,
+   "sizes": [
+    "4.5",
+    "7",
+    "7.5",
+    "8",
+    "8.5",
+    "9",
+    "9.5",
+    "10",
+    "10.5",
+    "11"
+   ],
+   "url": "https://www.365rider.com/en/running/22324-asics-metaspeed-sky-tokyo-blue-white-aw26-unisex-shoes.html",
+   "image": "https://www.365rider.com/108716-home_default/asics-metaspeed-sky-tokyo-blue-white-aw26-unisex-shoes.jpg"
   },
   {
    "shoe": "metaspeed",
@@ -372,47 +408,6 @@
    "shoe": "puma-elite",
    "shop": "365rider",
    "model": "Deviate Nitro Elite 4",
-   "name": "Puma Deviate NITRO Elite 4 Green Black AW26 Shoes",
-   "colour": "",
-   "gender": "men",
-   "price": 162.59,
-   "was": 254.12,
-   "sizes": [
-    "7",
-    "7.5",
-    "8",
-    "8.5",
-    "9",
-    "9.5",
-    "10",
-    "10.5",
-    "11"
-   ],
-   "url": "https://www.365rider.com/en/men-running-shoes/22391-puma-deviate-nitro-elite-4-green-black-aw26-shoes.html",
-   "image": "https://www.365rider.com/107648-home_default/puma-deviate-nitro-elite-4-green-black-aw26-shoes.jpg"
-  },
-  {
-   "shoe": "puma-elite",
-   "shop": "365rider",
-   "model": "Deviate Nitro Elite 4",
-   "name": "Puma Deviate NITRO Elite 4 White Yellow SS26 Women",
-   "colour": "",
-   "gender": "women",
-   "price": 138.2,
-   "was": 254.12,
-   "sizes": [
-    "3.5",
-    "4",
-    "5",
-    "6"
-   ],
-   "url": "https://www.365rider.com/en/women-s-running-shoes/21610-puma-deviate-nitro-elite-4-white-yellow-ss26-women.html",
-   "image": "https://www.365rider.com/104651-home_default/puma-deviate-nitro-elite-4-white-yellow-ss26-women.jpg"
-  },
-  {
-   "shoe": "puma-elite",
-   "shop": "365rider",
-   "model": "Deviate Nitro Elite 4",
    "name": "Puma Deviate NITRO Elite 4 HYROX Green Yellow AW26 Sneakers",
    "colour": "",
    "gender": "men",
@@ -598,8 +593,7 @@
     "8.5",
     "9",
     "9.5",
-    "10",
-    "10.5"
+    "10"
    ],
    "url": "https://www.365rider.com/en/men-running-shoes/22371-puma-fast-r-nitro-elite-3-shoes-white-blue-aw26.html",
    "image": "https://www.365rider.com/107884-home_default/puma-fast-r-nitro-elite-3-shoes-white-blue-aw26.jpg"
@@ -1087,48 +1081,6 @@
    ],
    "url": "https://www.365rider.com/en/running/22781-saucony-endorphin-pro-5-green-grey-shoes-aw26.html",
    "image": "https://www.365rider.com/112277-home_default/saucony-endorphin-pro-5-green-grey-shoes-aw26.jpg"
-  },
-  {
-   "shoe": "saucony-endorphin",
-   "shop": "365rider",
-   "model": "Endorphin Pro 5",
-   "name": "Saucony Endorphin Pro 5 White Blue Women SS26",
-   "colour": "",
-   "gender": "women",
-   "price": 158.53,
-   "was": 274.46,
-   "sizes": [
-    "4.5",
-    "5",
-    "5.5",
-    "7",
-    "7.5"
-   ],
-   "url": "https://www.365rider.com/en/women-s-running-shoes/21046-saucony-endorphin-pro-5-white-blue-women-ss26.html",
-   "image": "https://www.365rider.com/104565-home_default/saucony-endorphin-pro-5-white-blue-women-ss26.jpg"
-  },
-  {
-   "shoe": "saucony-endorphin",
-   "shop": "365rider",
-   "model": "Endorphin Pro 5",
-   "name": "Saucony Endorphin Pro 5 White Blue AW26",
-   "colour": "",
-   "gender": "men",
-   "price": 173.78,
-   "was": 274.46,
-   "sizes": [
-    "7",
-    "7.5",
-    "8",
-    "8.5",
-    "9",
-    "9.5",
-    "10",
-    "10.5",
-    "11.5"
-   ],
-   "url": "https://www.365rider.com/en/running/22784-saucony-endorphin-pro-5-white-blue-aw26-running-shoes.html",
-   "image": "https://www.365rider.com/111024-home_default/saucony-endorphin-pro-5-white-blue-aw26-running-shoes.jpg"
   },
   {
    "shoe": "saucony-endorphin",
