@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-29T15:16:00+00:00",
+ "checked": "2026-11-29T19:17:00+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -590,8 +590,7 @@
     "9",
     "9.5",
     "10",
-    "10.5",
-    "11"
+    "10.5"
    ],
    "url": "https://top4running.ie/p/asics-metaspeed-edge-tokyo-1013a163-400",
    "image": "https://i1.t4s.cz/products/1013a163-400/asics-metaspeed-edge-tokyo-1130377-1013a163-4005.png"
@@ -610,7 +609,6 @@
     "4.5",
     "5",
     "10",
-    "10.5",
     "11"
    ],
    "url": "https://top4running.ie/p/asics-metaspeed-edge-tokyo-1013a163-101",
@@ -1702,7 +1700,6 @@
     "4.5",
     "5",
     "5.5",
-    "6",
     "6.5",
     "7",
     "7.5",
@@ -2201,11 +2198,9 @@
    "name": "New Balance FuelCell SuperComp Elite v5",
    "colour": "white",
    "gender": "men",
-   "price": 193.1,
+   "price": 280.0,
    "was": null,
-   "sizes": [
-    "7.5"
-   ],
+   "sizes": [],
    "url": "https://top4running.ie/p/new-balance-fuelcell-supercomp-elite-v5-running-shoe-mrcellr5-mrcellr5",
    "image": "https://i1.t4s.cz/products/mrcellr5-mrcellr5/new-balance-fuelcell-supercomp-elite-v5-972166-mrcellr5-mrcellr5.png"
   },
@@ -2387,7 +2382,6 @@
    "price": 216.1,
    "was": null,
    "sizes": [
-    "9.5",
     "11.5"
    ],
    "url": "https://top4running.ie/p/on-running-cloudboom-strike-2-3ug30055076",
@@ -2564,7 +2558,6 @@
    "price": 168.0,
    "was": null,
    "sizes": [
-    "6.5",
     "7",
     "8"
    ],
