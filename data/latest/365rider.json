@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-29T07:29:37+00:00",
+ "checked": "2026-11-29T11:16:29+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -147,7 +147,6 @@
     "4.5",
     "5.5",
     "6",
-    "6.5",
     "7",
     "8",
     "10.5"
@@ -297,7 +296,6 @@
     "5.5",
     "7",
     "7.5",
-    "8",
     "8.5",
     "9",
     "11"
@@ -1415,6 +1413,32 @@
    ],
    "url": "https://www.365rider.com/en/men-running-shoes/21167-new-balance-fuelcell-supercomp-elite-v5-blue-green-ss26-shoes.html",
    "image": "https://www.365rider.com/99628-home_default/new-balance-fuelcell-supercomp-elite-v5-blue-green-ss26-shoes.jpg"
+  },
+  {
+   "shoe": "hoka-rocket-x",
+   "shop": "365rider",
+   "model": "Rocket X 3",
+   "name": "Hoka Rocket X 3 White Red SS26 Unisex Shoes",
+   "colour": "",
+   "gender": "men",
+   "price": 177.84,
+   "was": 254.13,
+   "sizes": [],
+   "url": "https://www.365rider.com/en/men-running-shoes/21864-hoka-rocket-x-3-white-red-ss26-unisex-shoes.html",
+   "image": "https://www.365rider.com/104276-home_default/hoka-rocket-x-3-white-red-ss26-unisex-shoes.jpg"
+  },
+  {
+   "shoe": "hoka-rocket-x",
+   "shop": "365rider",
+   "model": "Rocket X 3",
+   "name": "Hoka Rocket X 3 White Green AW26 Unisex",
+   "colour": "",
+   "gender": "men",
+   "price": 178.86,
+   "was": 254.13,
+   "sizes": [],
+   "url": "https://www.365rider.com/en/men-running-shoes/23062-hoka-rocket-x-3-white-green-aw26-unisex-running-shoes.html",
+   "image": "https://www.365rider.com/109791-home_default/hoka-rocket-x-3-white-green-aw26-unisex-running-shoes.jpg"
   },
   {
    "shoe": "hoka-rocket-x",
