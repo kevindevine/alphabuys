@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-28T23:47:53+00:00",
+ "checked": "2026-11-29T07:43:40+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -15,7 +15,6 @@
     "6.5",
     "7",
     "11",
-    "11.5",
     "12"
    ],
    "url": "https://www.nike.com/ie/t/alphafly-3-run-in-berlin-mens-road-racing-shoes-KnKE5jwD/IU5065-068",
@@ -37,7 +36,6 @@
     "7",
     "7.5",
     "8",
-    "9.5",
     "10.5",
     "11",
     "11.5",
@@ -59,7 +57,6 @@
    "was": 309.99,
    "sizes": [
     "6.5",
-    "12",
     "14"
    ],
    "url": "https://www.nike.com/ie/t/alphafly-3-mens-road-racing-shoes-KnKE5jwD/FD8311-003",
@@ -78,6 +75,7 @@
     "5.5",
     "6",
     "6.5",
+    "7",
     "7.5",
     "8",
     "8.5",
@@ -128,7 +126,6 @@
     "6.5",
     "7",
     "7.5",
-    "8.5",
     "10",
     "10.5",
     "11",
@@ -427,7 +424,6 @@
    "sizes": [
     "6",
     "6.5",
-    "8.5",
     "9.5",
     "11",
     "11.5",
@@ -656,35 +652,6 @@
    ],
    "url": "https://www.nike.com/ie/t/vaporfly-4-eliud-kipchoge-mens-road-racing-shoes-DeKC4kdI/IH0869-605",
    "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/833fb6e2-e7c9-4a89-b2c4-fdc4ade82b04/ZOOMX+VAPORFLY+NEXT%25+4+EK.png"
-  },
-  {
-   "shoe": "vaporfly",
-   "shop": "Nike",
-   "model": "Vaporfly 4",
-   "name": "Nike Vaporfly 4 SE",
-   "colour": "Team Red/Atomic Pink/Bright Crimson/Barely Green",
-   "gender": "women",
-   "price": 181.99,
-   "was": 259.99,
-   "sizes": [
-    "2.5",
-    "3",
-    "3.5",
-    "4",
-    "4.5",
-    "5",
-    "5.5",
-    "6",
-    "6.5",
-    "7",
-    "7.5",
-    "8",
-    "8.5",
-    "9",
-    "9.5"
-   ],
-   "url": "https://www.nike.com/ie/t/vaporfly-4-se-womens-road-racing-shoes-nUJzqPSE/IR2311-600",
-   "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/e5fdf7a0-a71d-4b98-abef-1804c359879f/W+ZMX+VAPORFLY+NEXT%25+4+SE.png"
   }
  ]
 }
