@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-30T15:15:08+00:00",
+ "checked": "2026-11-30T19:15:05+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -160,7 +160,6 @@
    "was": 274.46,
    "sizes": [
     "7",
-    "8",
     "8.5",
     "9.5",
     "10",
@@ -182,7 +181,6 @@
    "sizes": [
     "4.5",
     "7",
-    "7.5",
     "8",
     "8.5",
     "9",
@@ -268,6 +266,7 @@
     "5.5",
     "6",
     "6.5",
+    "8",
     "8.5",
     "9.5",
     "10.5"
@@ -410,7 +409,7 @@
    "name": "Puma Deviate NITRO Elite 4 White Yellow SS26 Women",
    "colour": "",
    "gender": "women",
-   "price": 138.2,
+   "price": 133.12,
    "was": 254.12,
    "sizes": [
     "3.5",
@@ -506,7 +505,7 @@
    "name": "Puma Deviate NITRO Elite 4 Red White AW26 Women's Shoes",
    "colour": "",
    "gender": "women",
-   "price": 157.51,
+   "price": 155.48,
    "was": 254.12,
    "sizes": [
     "4",
@@ -550,7 +549,7 @@
    "name": "Puma Deviate NITRO Elite 4 Green Black AW26 Women's",
    "colour": "",
    "gender": "women",
-   "price": 157.51,
+   "price": 155.48,
    "was": 254.12,
    "sizes": [
     "3.5",
@@ -714,7 +713,7 @@
    "name": "Puma Fast-R NITRO Elite 2 Orange Black Women's Shoes",
    "colour": "",
    "gender": "women",
-   "price": 103.68,
+   "price": 101.6,
    "was": 264.3,
    "sizes": [
     "3.5",
@@ -731,7 +730,7 @@
    "name": "Puma FAST-R Nitro Elite 3 Red Black AW26",
    "colour": "",
    "gender": "women",
-   "price": 199.19,
+   "price": 189.07,
    "was": 304.95,
    "sizes": [
     "6"
@@ -856,7 +855,8 @@
     "9",
     "9.5",
     "10",
-    "10.5"
+    "10.5",
+    "11"
    ],
    "url": "https://www.365rider.com/en/running/22690-saucony-endorphin-elite-3-shoes-red-gold-aw26-unisex.html",
    "image": "https://www.365rider.com/111358-home_default/saucony-endorphin-elite-3-shoes-red-gold-aw26-unisex.jpg"
@@ -942,9 +942,7 @@
    "gender": "men",
    "price": 162.59,
    "was": 274.46,
-   "sizes": [
-    "8"
-   ],
+   "sizes": [],
    "url": "https://www.365rider.com/en/men-running-shoes/20545-saucony-endorphin-pro-5-shoes-white-red-ss26.html",
    "image": "https://www.365rider.com/104559-home_default/saucony-endorphin-pro-5-shoes-white-red-ss26.jpg"
   },
