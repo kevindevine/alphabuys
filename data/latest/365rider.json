@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-30T07:15:06+00:00",
+ "checked": "2026-11-30T11:15:06+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -108,9 +108,7 @@
    "gender": "men",
    "price": 172.76,
    "was": 254.13,
-   "sizes": [
-    "9.5"
-   ],
+   "sizes": [],
    "url": "https://www.365rider.com/en/men-running-shoes/22342-adidas-adizero-adios-pro-4-pink-orange-running-shoes-aw26.html",
    "image": "https://www.365rider.com/106421-home_default/adidas-adizero-adios-pro-4-pink-orange-running-shoes-aw26.jpg"
   },
@@ -145,7 +143,6 @@
    "sizes": [
     "4",
     "4.5",
-    "5.5",
     "6",
     "7",
     "10.5"
@@ -794,8 +791,7 @@
    "was": 304.96,
    "sizes": [
     "7.5",
-    "8",
-    "8.5"
+    "8"
    ],
    "url": "https://www.365rider.com/en/men-running-shoes/21127-saucony-endorphin-elite-2-blue-yellow-ss26-unisex-sneakers.html",
    "image": "https://www.365rider.com/99437-home_default/saucony-endorphin-elite-2-blue-yellow-ss26-unisex-sneakers.jpg"
@@ -1415,7 +1411,7 @@
    "name": "Hoka Rocket X 3 White Red SS26 Unisex Shoes",
    "colour": "",
    "gender": "men",
-   "price": 177.84,
+   "price": 172.76,
    "was": 254.13,
    "sizes": [],
    "url": "https://www.365rider.com/en/men-running-shoes/21864-hoka-rocket-x-3-white-red-ss26-unisex-shoes.html",
