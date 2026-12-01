@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-01T11:15:06+00:00",
+ "checked": "2026-12-01T15:30:05+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -486,50 +486,6 @@
    "shoe": "puma-elite",
    "shop": "365rider",
    "model": "Deviate Nitro Elite 4",
-   "name": "Puma Deviate NITRO Elite 4 Red White AW26 Women's Shoes",
-   "colour": "",
-   "gender": "women",
-   "price": 155.48,
-   "was": 254.12,
-   "sizes": [
-    "4",
-    "5",
-    "5.5",
-    "6",
-    "6.5",
-    "7.5"
-   ],
-   "url": "https://www.365rider.com/en/women-s-running-shoes/22392-puma-deviate-nitro-elite-4-red-white-aw26-women-s-shoes.html",
-   "image": "https://www.365rider.com/107643-home_default/puma-deviate-nitro-elite-4-red-white-aw26-women-s-shoes.jpg"
-  },
-  {
-   "shoe": "puma-elite",
-   "shop": "365rider",
-   "model": "Deviate Nitro Elite 4",
-   "name": "Puma Deviate NITRO Elite 4 Ekiden White Green AW26",
-   "colour": "",
-   "gender": "women",
-   "price": 258.32,
-   "was": null,
-   "sizes": [
-    "3.5",
-    "4",
-    "4.5",
-    "5",
-    "5.5",
-    "6",
-    "6.5",
-    "7",
-    "7.5",
-    "8"
-   ],
-   "url": "https://www.365rider.com/en/women-s-running-shoes/22410-puma-deviate-nitro-elite-4-ekiden-white-green-aw26-women-s-running-shoes.html",
-   "image": "https://www.365rider.com/107628-home_default/puma-deviate-nitro-elite-4-ekiden-white-green-aw26-women-s-running-shoes.jpg"
-  },
-  {
-   "shoe": "puma-elite",
-   "shop": "365rider",
-   "model": "Deviate Nitro Elite 4",
    "name": "Puma Deviate NITRO Elite 4 Green Black AW26 Women's",
    "colour": "",
    "gender": "women",
@@ -548,40 +504,6 @@
    ],
    "url": "https://www.365rider.com/en/women-s-running-shoes/22394-puma-deviate-nitro-elite-4-green-black-aw26-women-s.html",
    "image": "https://www.365rider.com/112119-home_default/puma-deviate-nitro-elite-4-green-black-aw26-women-s.jpg"
-  },
-  {
-   "shoe": "puma-elite",
-   "shop": "365rider",
-   "model": "Fast-R Nitro Elite 3",
-   "name": "Puma FAST-R NITRO Elite 3 Shoes Yellow Black SS26",
-   "colour": "",
-   "gender": "men",
-   "price": 168.7,
-   "was": 304.95,
-   "sizes": [],
-   "url": "https://www.365rider.com/en/men-running-shoes/21192-puma-fast-r-nitro-elite-3-shoes-yellow-black-ss26.html",
-   "image": "https://www.365rider.com/100995-home_default/puma-fast-r-nitro-elite-3-shoes-yellow-black-ss26.jpg"
-  },
-  {
-   "shoe": "puma-elite",
-   "shop": "365rider",
-   "model": "Fast-R Nitro Elite 3",
-   "name": "Puma FAST-R Nitro Elite 3 Shoes Purple Red AW26",
-   "colour": "",
-   "gender": "men",
-   "price": 189.02,
-   "was": 304.95,
-   "sizes": [
-    "7.5",
-    "8",
-    "8.5",
-    "9",
-    "9.5",
-    "10",
-    "10.5"
-   ],
-   "url": "https://www.365rider.com/en/men-running-shoes/22369-puma-fast-r-nitro-elite-3-shoes-purple-red-aw26.html",
-   "image": "https://www.365rider.com/108381-home_default/puma-fast-r-nitro-elite-3-shoes-purple-red-aw26.jpg"
   },
   {
    "shoe": "puma-elite",
@@ -715,9 +637,7 @@
    "gender": "women",
    "price": 189.07,
    "was": 304.95,
-   "sizes": [
-    "6"
-   ],
+   "sizes": [],
    "url": "https://www.365rider.com/en/women-s-running-shoes/24572-puma-fast-r-nitro-elite-3-red-black-aw26-women-s-running-shoes.html",
    "image": "https://www.365rider.com/117735-home_default/puma-fast-r-nitro-elite-3-red-black-aw26-women-s-running-shoes.jpg"
   },
@@ -771,7 +691,8 @@
    "was": 304.96,
    "sizes": [
     "7.5",
-    "8"
+    "8",
+    "8.5"
    ],
    "url": "https://www.365rider.com/en/men-running-shoes/21127-saucony-endorphin-elite-2-blue-yellow-ss26-unisex-sneakers.html",
    "image": "https://www.365rider.com/99437-home_default/saucony-endorphin-elite-2-blue-yellow-ss26-unisex-sneakers.jpg"
@@ -872,7 +793,9 @@
    "gender": "men",
    "price": 227.65,
    "was": 325.29,
-   "sizes": [],
+   "sizes": [
+    "8"
+   ],
    "url": "https://www.365rider.com/en/running/22688-saucony-endorphin-elite-3-shoes-brown-orange-aw26-unisex.html",
    "image": "https://www.365rider.com/113733-home_default/saucony-endorphin-elite-3-shoes-brown-orange-aw26-unisex.jpg"
   },
@@ -967,7 +890,8 @@
     "9",
     "9.5",
     "10",
-    "11"
+    "11",
+    "13"
    ],
    "url": "https://www.365rider.com/en/running/22783-saucony-endorphin-pro-5-shoes-red-black-aw26.html",
    "image": "https://www.365rider.com/112275-home_default/saucony-endorphin-pro-5-shoes-red-black-aw26.jpg"
@@ -1123,7 +1047,10 @@
    "gender": "women",
    "price": 178.86,
    "was": 274.46,
-   "sizes": [],
+   "sizes": [
+    "4.5",
+    "6.5"
+   ],
    "url": "https://www.365rider.com/en/women-s-running-shoes/22758-saucony-endorphin-pro-5-white-pink-aw26-women-s-running-shoes.html",
    "image": "https://www.365rider.com/112648-home_default/saucony-endorphin-pro-5-white-pink-aw26-women-s-running-shoes.jpg"
   },
@@ -1273,25 +1200,6 @@
   {
    "shoe": "nb-sc-elite",
    "shop": "365rider",
-   "model": "SC Elite v6",
-   "name": "New Balance SuperComp Elite v6 Blue Yellow AW26 Women\u2019s",
-   "colour": "",
-   "gender": "women",
-   "price": 199.19,
-   "was": 284.63,
-   "sizes": [
-    "5",
-    "5.5",
-    "6",
-    "6.5",
-    "7"
-   ],
-   "url": "https://www.365rider.com/en/women-s-running-shoes/23125-new-balance-supercomp-elite-v6-blue-yellow-aw26-womens-running-shoes.html",
-   "image": "https://www.365rider.com/110236-home_default/new-balance-supercomp-elite-v6-blue-yellow-aw26-womens-running-shoes.jpg"
-  },
-  {
-   "shoe": "nb-sc-elite",
-   "shop": "365rider",
    "model": "SC Elite v5",
    "name": "New Balance FuelCell SuperComp Elite v5 Blue Green SS26 Shoes",
    "colour": "",
@@ -1311,32 +1219,6 @@
    ],
    "url": "https://www.365rider.com/en/men-running-shoes/21167-new-balance-fuelcell-supercomp-elite-v5-blue-green-ss26-shoes.html",
    "image": "https://www.365rider.com/99628-home_default/new-balance-fuelcell-supercomp-elite-v5-blue-green-ss26-shoes.jpg"
-  },
-  {
-   "shoe": "hoka-rocket-x",
-   "shop": "365rider",
-   "model": "Rocket X 3",
-   "name": "Hoka Rocket X 3 White Green AW26 Unisex",
-   "colour": "",
-   "gender": "men",
-   "price": 178.86,
-   "was": 254.13,
-   "sizes": [],
-   "url": "https://www.365rider.com/en/men-running-shoes/23062-hoka-rocket-x-3-white-green-aw26-unisex-running-shoes.html",
-   "image": "https://www.365rider.com/109791-home_default/hoka-rocket-x-3-white-green-aw26-unisex-running-shoes.jpg"
-  },
-  {
-   "shoe": "hoka-rocket-x",
-   "shop": "365rider",
-   "model": "Rocket X 3",
-   "name": "Hoka Rocket X 3 White Red SS26 Unisex Shoes",
-   "colour": "",
-   "gender": "men",
-   "price": 172.76,
-   "was": 254.13,
-   "sizes": [],
-   "url": "https://www.365rider.com/en/men-running-shoes/21864-hoka-rocket-x-3-white-red-ss26-unisex-shoes.html",
-   "image": "https://www.365rider.com/104276-home_default/hoka-rocket-x-3-white-red-ss26-unisex-shoes.jpg"
   },
   {
    "shoe": "hoka-rocket-x",
@@ -1363,32 +1245,6 @@
    "sizes": [],
    "url": "https://www.365rider.com/en/men-running-shoes/23396-hoka-rocket-x-3-black-green-aw26-unisex-running-shoes.html",
    "image": "https://www.365rider.com/112101-home_default/hoka-rocket-x-3-black-green-aw26-unisex-running-shoes.jpg"
-  },
-  {
-   "shoe": "brooks-hyperion-elite",
-   "shop": "365rider",
-   "model": "Hyperion Elite 6",
-   "name": "Brooks Hyperion Elite 6 Sneakers Red AW26 Unisex",
-   "colour": "",
-   "gender": "men",
-   "price": 223.59,
-   "was": 279.55,
-   "sizes": [],
-   "url": "https://www.365rider.com/en/men-running-shoes/22430-brooks-hyperion-elite-6-sneakers-red-aw26-unisex.html",
-   "image": "https://www.365rider.com/112454-home_default/brooks-hyperion-elite-6-sneakers-red-aw26-unisex.jpg"
-  },
-  {
-   "shoe": "brooks-hyperion-elite",
-   "shop": "365rider",
-   "model": "Hyperion Elite 6",
-   "name": "Brooks Hyperion Elite 6 Shoes Grey Yellow AW26 Unisex",
-   "colour": "",
-   "gender": "men",
-   "price": 284.17,
-   "was": null,
-   "sizes": [],
-   "url": "https://www.365rider.com/en/men-running-shoes/22429-brooks-hyperion-elite-6-shoes-grey-yellow-aw26-unisex.html",
-   "image": "https://www.365rider.com/110605-home_default/brooks-hyperion-elite-6-shoes-grey-yellow-aw26-unisex.jpg"
   },
   {
    "shoe": "brooks-hyperion-elite",
