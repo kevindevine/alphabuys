@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-02T11:15:04+00:00",
+ "checked": "2026-12-02T15:15:06+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -11,7 +11,6 @@
    "price": 216.9,
    "was": null,
    "sizes": [
-    "3.5",
     "4.5",
     "6.5"
    ],
@@ -511,6 +510,21 @@
    ],
    "url": "https://top4running.ie/p/adidas-adizero-adios-pro-evo-2-jr7259",
    "image": "https://i1.t4s.cz/products/jr7259/adidas-adizero-adios-pro-evo-2-924161-jr7259.png"
+  },
+  {
+   "shoe": "adios-pro",
+   "shop": "Top4Running",
+   "model": "Adios Pro Evo 3",
+   "name": "adidas Adizero Adios Pro Evo 3",
+   "colour": "white",
+   "gender": "men",
+   "price": 500.0,
+   "was": null,
+   "sizes": [
+    "7.5"
+   ],
+   "url": "https://top4running.ie/p/adidas-adizero-adios-pro-e-ftwwht-cblack-soltur-kh7678",
+   "image": "https://i1.t4s.cz/products/kh7678/adidas-adizero-adios-pro-e-ftwwht-cblack-soltur-1122239-kh76781.png"
   },
   {
    "shoe": "metaspeed",
@@ -2355,6 +2369,7 @@
    "price": 220.3,
    "was": null,
    "sizes": [
+    "9.5",
     "11.5"
    ],
    "url": "https://top4running.ie/p/on-running-cloudboom-strike-2-3ug30055076",
@@ -2474,23 +2489,6 @@
   {
    "shoe": "on-cloudboom",
    "shop": "Top4Running",
-   "model": "Cloudboom Strike",
-   "name": "shoes On Running Cloudboom Strike LightSpray",
-   "colour": "white",
-   "gender": "men",
-   "price": 266.4,
-   "was": null,
-   "sizes": [
-    "6",
-    "7",
-    "10"
-   ],
-   "url": "https://top4running.ie/p/on-running-cloudboom-strike-ls-3ue30014849",
-   "image": "https://i1.t4s.cz/products/3ue30014849/on-running-cloudboom-strike-lightspray-1094987-3ue300148491.png"
-  },
-  {
-   "shoe": "on-cloudboom",
-   "shop": "Top4Running",
    "model": "Cloudboom Strike 2",
    "name": "shoes On Running Cloudboom Strike 2 LightSpray",
    "colour": "white",
@@ -2503,6 +2501,22 @@
    ],
    "url": "https://top4running.ie/p/on-running-cloudboom-strike-2-ls-3ug30022929",
    "image": "https://i1.t4s.cz/products/3ug30022929/on-running-cloudboom-strike-2-ls-1148867-3ug300229291.png"
+  },
+  {
+   "shoe": "on-cloudboom",
+   "shop": "Top4Running",
+   "model": "Cloudboom Strike",
+   "name": "shoes On Running Cloudboom Strike LightSpray",
+   "colour": "white",
+   "gender": "men",
+   "price": 266.4,
+   "was": null,
+   "sizes": [
+    "6",
+    "7"
+   ],
+   "url": "https://top4running.ie/p/on-running-cloudboom-strike-ls-3ue30014849",
+   "image": "https://i1.t4s.cz/products/3ue30014849/on-running-cloudboom-strike-lightspray-1094987-3ue300148491.png"
   },
   {
    "shoe": "on-cloudboom",
