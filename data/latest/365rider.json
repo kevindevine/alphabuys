@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-03T11:15:06+00:00",
+ "checked": "2026-12-03T15:15:06+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -142,8 +142,8 @@
    "name": "ASICS Metaspeed Edge Tokyo Unisex Sneakers Blue White AW26",
    "colour": "",
    "gender": "men",
-   "price": 203.27,
-   "was": 274.46,
+   "price": 279.0,
+   "was": null,
    "sizes": [
     "7",
     "8.5",
@@ -162,8 +162,8 @@
    "name": "Asics Metaspeed Sky Tokyo Blue White AW26 Unisex Shoes",
    "colour": "",
    "gender": "men",
-   "price": 203.27,
-   "was": 274.46,
+   "price": 279.0,
+   "was": null,
    "sizes": [
     "4.5",
     "7",
@@ -184,8 +184,8 @@
    "name": "Asics Metaspeed Sky Tokyo White Red AW26 Unisex Shoes",
    "colour": "",
    "gender": "men",
-   "price": 233.76,
-   "was": 274.46,
+   "price": 279.0,
+   "was": null,
    "sizes": [
     "4",
     "4.5",
@@ -214,8 +214,8 @@
    "name": "ASICS Metaspeed Edge Tokyo Unisex Sneakers White Coral AW26",
    "colour": "",
    "gender": "men",
-   "price": 233.76,
-   "was": 274.46,
+   "price": 279.0,
+   "was": null,
    "sizes": [
     "4",
     "4.5",
@@ -836,7 +836,6 @@
    "sizes": [
     "7.5",
     "8",
-    "8.5",
     "9"
    ],
    "url": "https://www.365rider.com/en/men-running-shoes/21127-saucony-endorphin-elite-2-blue-yellow-ss26-unisex-sneakers.html",
@@ -1103,7 +1102,6 @@
    "was": 274.46,
    "sizes": [
     "5",
-    "5.5",
     "6",
     "6.5",
     "7.5"
