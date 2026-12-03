@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-02T03:08:21+00:00",
+ "checked": "2026-12-03T02:43:23+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -189,16 +189,41 @@
    "name": "Nike Alphafly Next% 3",
    "colour": "Chalk/Purple Dynasty/Hyper Crimson",
    "gender": "women",
-   "price": 187.5,
+   "price": 214.9,
    "was": 309.99,
    "sizes": [
+    "4",
+    "4.5",
     "5",
     "5.5",
+    "6",
     "6.5",
-    "7.5"
+    "7.5",
+    "8",
+    "8.5"
    ],
    "url": "https://www.misterrunning.com/en/nike-alphafly-next-3-womens-running-shoes-chalk-fd8315-105.html",
    "image": "https://www.misterrunning.com/media/products/2026-media-05/FD8315-105_A-600x600.jpg"
+  },
+  {
+   "shoe": "alphafly",
+   "shop": "Mister Running",
+   "model": "Alphafly 3",
+   "name": "Nike Alphafly Next% 3",
+   "colour": "Racer Blue/White/Atomic Pink",
+   "gender": "men",
+   "price": 214.9,
+   "was": 309.99,
+   "sizes": [
+    "6.5",
+    "8",
+    "8.5",
+    "10.5",
+    "11",
+    "11.5"
+   ],
+   "url": "https://www.misterrunning.com/en/nike-alphafly-next-3-mens-running-shoes-racer-blue-white-fd8311-402.html",
+   "image": "https://www.misterrunning.com/media/products/2026-media-05/FD8311-402_A-600x600.jpg"
   },
   {
    "shoe": "adios-pro",
@@ -207,10 +232,11 @@
    "name": "adidas Adizero Adios Pro 5",
    "colour": "Solar Turbo/Core Black/Lucid Red",
    "gender": "men",
-   "price": 260.0,
-   "was": null,
+   "price": 259.99,
+   "was": 260.0,
    "sizes": [
     "7",
+    "7.5",
     "8",
     "8.5",
     "9",
@@ -218,23 +244,11 @@
     "10",
     "11",
     "11.5",
-    "12"
+    "12",
+    "12.5"
    ],
    "url": "https://www.misterrunning.com/en/adidas-adizero-adios-pro-5-mens-running-shoes-solar-turbo-ki8294.html",
    "image": "https://www.misterrunning.com/media/products/2026-media-09/adidas-adizero-adios-pro-5-scarpe-da-running-uomo-solar-turbo-ki8294-A-600x600.jpg"
-  },
-  {
-   "shoe": "adios-pro",
-   "shop": "Mister Running",
-   "model": "Adios Pro 4",
-   "name": "adidas Adizero Adios Pro 4",
-   "colour": "Solar Yellow/Aurora Plum/Powder Plum",
-   "gender": "men",
-   "price": 149.9,
-   "was": 250.0,
-   "sizes": [],
-   "url": "https://www.misterrunning.com/en/adidas-adizero-adios-pro-4-mens-running-shoes-solar-yellow-jp6623.html",
-   "image": "https://www.misterrunning.com/media/products/2025-media-09/jp6623_A-600x600.jpg"
   },
   {
    "shoe": "adios-pro",
@@ -243,7 +257,7 @@
    "name": "adidas Adizero Adios Pro 5",
    "colour": "Clear Sky/Carbon/Silver Metallic",
    "gender": "men",
-   "price": 227.5,
+   "price": 259.99,
    "was": 260.0,
    "sizes": [
     "7",
@@ -282,21 +296,6 @@
   {
    "shoe": "adios-pro",
    "shop": "Mister Running",
-   "model": "Adios Pro Evo 3",
-   "name": "adidas Adizero Adios Pro Evo 3",
-   "colour": "Cloud White/Core Black/Solar Turbo",
-   "gender": "men",
-   "price": 500.0,
-   "was": null,
-   "sizes": [
-    "10.5"
-   ],
-   "url": "https://www.misterrunning.com/en/adidas-adizero-adios-pro-evo-3-running-shoes-cloud-white-kh7678.html",
-   "image": "https://www.misterrunning.com/media/products/2026-media-05/KH7678-A-600x600.jpg"
-  },
-  {
-   "shoe": "adios-pro",
-   "shop": "Mister Running",
    "model": "Adios Pro 5",
    "name": "adidas Adizero Adios Pro 5",
    "colour": "Off White/Shadow Red/Team Royal Blue",
@@ -319,30 +318,21 @@
   {
    "shoe": "adios-pro",
    "shop": "Mister Running",
-   "model": "Adios Pro 4",
-   "name": "adidas Adizero Adios Pro 4",
-   "colour": "Ftwr White/Beam Orange/Lucid Red",
-   "gender": "women",
-   "price": 177.5,
-   "was": 250.0,
-   "sizes": [],
-   "url": "https://www.misterrunning.com/en/adidas-adizero-adios-pro-4-womens-running-shoes-ftwr-white-js2580.html",
-   "image": "https://www.misterrunning.com/media/products/2025-media-10/js2580_A-600x600.jpg"
-  },
-  {
-   "shoe": "adios-pro",
-   "shop": "Mister Running",
    "model": "Adios Pro 5",
    "name": "adidas Adizero Adios Pro 5",
    "colour": "Solar Turbo/Core Black/Lucid Red",
    "gender": "women",
-   "price": 260.0,
-   "was": null,
+   "price": 259.99,
+   "was": 260.0,
    "sizes": [
+    "4",
     "4.5",
     "5",
+    "5.5",
     "6",
-    "6.5"
+    "6.5",
+    "7",
+    "7.5"
    ],
    "url": "https://www.misterrunning.com/en/adidas-adizero-adios-pro-5-womens-running-shoes-solar-turbo-ki8293.html",
    "image": "https://www.misterrunning.com/media/products/2026-media-09/adidas-adizero-adios-pro-5-scarpe-da-running-donna-solar-turbo-ki8293-A-600x600.jpg"
@@ -449,21 +439,6 @@
   {
    "shoe": "adios-pro",
    "shop": "Mister Running",
-   "model": "Adios Pro 4",
-   "name": "adidas Adizero Adios Pro 4",
-   "colour": "Ftwr White/Beam Orange/Lucid Red",
-   "gender": "women",
-   "price": 137.9,
-   "was": 250.0,
-   "sizes": [
-    "5"
-   ],
-   "url": "https://www.misterrunning.com/en/adidas-adizero-adios-pro-4-womens-running-shoes-ftwr-white-jr7087.html",
-   "image": "https://www.misterrunning.com/media/products/2025-media-10/jr7087-A-600x600.jpg"
-  },
-  {
-   "shoe": "adios-pro",
-   "shop": "Mister Running",
    "model": "Adios Pro 5",
    "name": "adidas Adizero Adios Pro 5",
    "colour": "Off White/Collegiate Green/Team Royal Blue",
@@ -482,176 +457,19 @@
    "image": "https://www.misterrunning.com/media/products/2026-media-07/kj7039_A-600x600.jpg"
   },
   {
-   "shoe": "metaspeed",
+   "shoe": "adios-pro",
    "shop": "Mister Running",
-   "model": "Metaspeed Sky Tokyo",
-   "name": "Asics Metaspeed Sky Tokyo",
-   "colour": "Aquarium/White",
-   "gender": "men",
-   "price": 194.9,
-   "was": 270.0,
-   "sizes": [
-    "6",
-    "7",
-    "7.5",
-    "8",
-    "8.5",
-    "9"
-   ],
-   "url": "https://www.misterrunning.com/en/asics-metaspeed-sky-tokyo-running-shoes-aquarium-white-1013a162-400.html",
-   "image": "https://www.misterrunning.com/media/products/2026-media-06/asics-metaspeed-sky-tokyo-scarpe-da-running-aquarium-white-1013a162-400_A-600x600.jpg"
-  },
-  {
-   "shoe": "metaspeed",
-   "shop": "Mister Running",
-   "model": "Metaspeed Edge Tokyo",
-   "name": "Asics Metaspeed Edge Tokyo",
-   "colour": "Aquarium/White",
-   "gender": "men",
-   "price": 199.9,
-   "was": 270.0,
-   "sizes": [
-    "5.5",
-    "6.5",
-    "7",
-    "7.5",
-    "8",
-    "8.5",
-    "9",
-    "9.5",
-    "10",
-    "10.5",
-    "11",
-    "11.5"
-   ],
-   "url": "https://www.misterrunning.com/en/asics-metaspeed-edge-tokyo-running-shoes-aquarium-white-1013a163-400.html",
-   "image": "https://www.misterrunning.com/media/products/2026-media-06/asics-metaspeed-edge-tokyo-scarpe-da-running-aquarium-white-1013a163-400_A-600x600.jpg"
-  },
-  {
-   "shoe": "metaspeed",
-   "shop": "Mister Running",
-   "model": "Metaspeed Edge Tokyo",
-   "name": "Asics Metaspeed Edge Tokyo",
-   "colour": "White/Flash Coral",
-   "gender": "men",
-   "price": 270.0,
-   "was": null,
-   "sizes": [
-    "5",
-    "5.5",
-    "6",
-    "6.5",
-    "7",
-    "7.5",
-    "8",
-    "8.5",
-    "9",
-    "9.5",
-    "10",
-    "10.5",
-    "11",
-    "11.5",
-    "12"
-   ],
-   "url": "https://www.misterrunning.com/en/asics-metaspeed-edge-tokyo-running-shoes-white-flash-coral-1013a163-102.html",
-   "image": "https://www.misterrunning.com/media/products/2026-media-10/asics-metaspeed-edge-tokyo-scarpe-da-running-white-flash-coral-1013a163-102-A-600x600.jpg"
-  },
-  {
-   "shoe": "metaspeed",
-   "shop": "Mister Running",
-   "model": "Metaspeed Sky Tokyo",
-   "name": "Asics Metaspeed Sky Tokyo",
-   "colour": "White/Flash Coral",
-   "gender": "men",
-   "price": 270.0,
-   "was": null,
-   "sizes": [
-    "5",
-    "5.5",
-    "6",
-    "6.5",
-    "7",
-    "7.5",
-    "8",
-    "8.5",
-    "9",
-    "9.5",
-    "10",
-    "10.5",
-    "11",
-    "11.5",
-    "12"
-   ],
-   "url": "https://www.misterrunning.com/en/asics-metaspeed-sky-tokyo-running-shoes-white-flash-coral-1013a162-102.html",
-   "image": "https://www.misterrunning.com/media/products/2026-media-10/asics-metaspeed-sky-tokyo-scarpe-da-running-white-flash-coral-1013a162-102_A-600x600.jpg"
-  },
-  {
-   "shoe": "vaporfly",
-   "shop": "Mister Running",
-   "model": "Vaporfly 4",
-   "name": "Nike Vaporfly 4 Se",
-   "colour": "Multi Color/Black/Volt/White",
-   "gender": "men",
-   "price": 134.9,
-   "was": 269.99,
-   "sizes": [
-    "7.5"
-   ],
-   "url": "https://www.misterrunning.com/en/nike-vaporfly-4-se-mens-running-shoes-multi-color-black-volt-im8068-999.html",
-   "image": "https://www.misterrunning.com/media/products/2025-media-09/IM8068-999-A-600x600.jpg"
-  },
-  {
-   "shoe": "vaporfly",
-   "shop": "Mister Running",
-   "model": "Vaporfly 4",
-   "name": "Nike Vaporfly 4 Cm",
-   "colour": "White/Black/Racer Blue/Silt Red",
-   "gender": "men",
-   "price": 142.9,
-   "was": 259.99,
-   "sizes": [
-    "7.5"
-   ],
-   "url": "https://www.misterrunning.com/en/nike-vaporfly-4-cm-mens-running-shoes-white-black-racer-blue-ii7203-100.html",
-   "image": "https://www.misterrunning.com/media/products/2026-media-02/ii7203-100_A-600x600.jpg"
-  },
-  {
-   "shoe": "vaporfly",
-   "shop": "Mister Running",
-   "model": "Vaporfly 4",
-   "name": "Nike Vaporfly 4",
-   "colour": "Violet Mist/Purple Dynasty",
+   "model": "Adios Pro 4",
+   "name": "adidas Adizero Adios Pro 4",
+   "colour": "Ftwr White/Beam Orange/Lucid Red",
    "gender": "women",
-   "price": 129.9,
-   "was": 259.99,
+   "price": 137.9,
+   "was": 250.0,
    "sizes": [
-    "7.5"
+    "5"
    ],
-   "url": "https://www.misterrunning.com/en/nike-vaporfly-4-womens-running-shoes-violet-mist-purple-dynasty-hf6412-503.html",
-   "image": "https://www.misterrunning.com/media/products/2025-media-12/nike-vaporfly-4-scarpe-running-donna-violet-mist-purple-dynasty-hf6412-503_1_A-600x600.jpg"
-  },
-  {
-   "shoe": "vaporfly",
-   "shop": "Mister Running",
-   "model": "Vaporfly 4",
-   "name": "Nike Vaporfly 4 Se",
-   "colour": "Team Red/Barely Green/Atomic Pink",
-   "gender": "women",
-   "price": 142.9,
-   "was": 259.99,
-   "sizes": [
-    "4",
-    "4.5",
-    "5",
-    "5.5",
-    "6",
-    "6.5",
-    "7",
-    "7.5",
-    "8"
-   ],
-   "url": "https://www.misterrunning.com/en/nike-vaporfly-4-se-womens-running-shoes-team-red-barely-green-ir2311-600.html",
-   "image": "https://www.misterrunning.com/media/products/2026-media-02/ir2311-600_A-600x600.jpg"
+   "url": "https://www.misterrunning.com/en/adidas-adizero-adios-pro-4-womens-running-shoes-ftwr-white-jr7087.html",
+   "image": "https://www.misterrunning.com/media/products/2025-media-10/jr7087-A-600x600.jpg"
   },
   {
    "shoe": "vaporfly",
@@ -663,7 +481,8 @@
    "price": 129.9,
    "was": 259.99,
    "sizes": [
-    "4.5"
+    "4.5",
+    "6.5"
    ],
    "url": "https://www.misterrunning.com/en/nike-vaporfly-4-womens-running-shoes-citron-pulse-indigo-burst-hf6412-800.html",
    "image": "https://www.misterrunning.com/media/products/2025-media-11/nike-vaporfly-4-scarpe-running-donna-citron-pulse-indigo-burst-hf6412-800_1_A-600x600.jpg"
@@ -717,7 +536,7 @@
    "name": "Nike Vaporfly 4",
    "colour": "Spruce Aura/Dark Obsidian/Grey Fog",
    "gender": "men",
-   "price": 167.5,
+   "price": 182.5,
    "was": 259.99,
    "sizes": [
     "6.5",
@@ -742,8 +561,8 @@
    "name": "Nike Vaporfly 4",
    "colour": "White/Anthracite/Lemon Venom",
    "gender": "men",
-   "price": 212.5,
-   "was": 259.99,
+   "price": 259.99,
+   "was": null,
    "sizes": [
     "6.5",
     "7",
@@ -760,6 +579,30 @@
    ],
    "url": "https://www.misterrunning.com/en/nike-vaporfly-4-mens-running-shoes-white-anthracite-hf6414-106.html",
    "image": "https://www.misterrunning.com/media/products/2026-media-09/nike-vaporfly-4-scarpe-da-running-uomo-white-anthracite-hf6414-106_A-600x600.jpg"
+  },
+  {
+   "shoe": "vaporfly",
+   "shop": "Mister Running",
+   "model": "Vaporfly 4",
+   "name": "Nike Vaporfly 4",
+   "colour": "White/True Berry/Energy/Vivid Purple",
+   "gender": "women",
+   "price": 259.99,
+   "was": null,
+   "sizes": [
+    "4",
+    "4.5",
+    "5",
+    "5.5",
+    "6",
+    "6.5",
+    "7",
+    "7.5",
+    "8",
+    "8.5"
+   ],
+   "url": "https://www.misterrunning.com/en/nike-vaporfly-4-womens-running-shoes-white-true-berry-energy-hf6412-102.html",
+   "image": "https://www.misterrunning.com/media/products/2026-media-09/nike-vaporfly-4-scarpe-da-running-donna-white-true-berry-energy-hf6412-102_A-600x600.jpg"
   },
   {
    "shoe": "vaporfly",
@@ -812,28 +655,6 @@
    ],
    "url": "https://www.misterrunning.com/en/nike-vaporfly-4-se-running-shoes-black-white-smoke-grey-iv4079-001.html",
    "image": "https://www.misterrunning.com/media/products/2026-media-09/IV4079-001_A-600x600.jpg"
-  },
-  {
-   "shoe": "vaporfly",
-   "shop": "Mister Running",
-   "model": "Vaporfly 4",
-   "name": "Nike Vaporfly 4",
-   "colour": "White/True Berry/Energy/Vivid Purple",
-   "gender": "women",
-   "price": 212.5,
-   "was": 259.99,
-   "sizes": [
-    "4",
-    "4.5",
-    "5",
-    "5.5",
-    "6",
-    "6.5",
-    "7",
-    "7.5"
-   ],
-   "url": "https://www.misterrunning.com/en/nike-vaporfly-4-womens-running-shoes-white-true-berry-energy-hf6412-102.html",
-   "image": "https://www.misterrunning.com/media/products/2026-media-09/nike-vaporfly-4-scarpe-da-running-donna-white-true-berry-energy-hf6412-102_A-600x600.jpg"
   },
   {
    "shoe": "vaporfly",
@@ -898,6 +719,7 @@
     "7",
     "7.5",
     "8.5",
+    "9",
     "9.5",
     "10",
     "10.5",
@@ -934,14 +756,18 @@
    "name": "Puma Deviate Nitro Elite 4",
    "colour": "Sunny Lime/Black",
    "gender": "men",
-   "price": 184.9,
+   "price": 212.5,
    "was": 250.0,
    "sizes": [
     "7",
+    "7.5",
+    "8",
     "8.5",
     "9",
     "9.5",
     "10",
+    "10.5",
+    "11",
     "11.5",
     "12"
    ],
@@ -992,10 +818,11 @@
    "name": "Puma Deviate Nitro Elite 4",
    "colour": "Sunny Lime/Black",
    "gender": "women",
-   "price": 184.9,
+   "price": 224.89,
    "was": 250.0,
    "sizes": [
     "4",
+    "4.5",
     "5",
     "5.5",
     "6",
@@ -1013,15 +840,17 @@
    "name": "Puma Fast-r Nitro Elite 3",
    "colour": "Light Lavender/Ultra Red",
    "gender": "men",
-   "price": 219.9,
+   "price": 239.9,
    "was": 300.0,
    "sizes": [
     "7",
     "7.5",
+    "8",
     "9",
     "9.5",
     "10",
-    "10.5"
+    "10.5",
+    "11"
    ],
    "url": "https://www.misterrunning.com/en/puma-fast-r-nitro-elite-3-mens-running-shoes-light-lavender-312060-12.html",
    "image": "https://www.misterrunning.com/media/products/2026-media-06/puma-fast-r-nitro-elite-3-scarpe-da-running-uomo-light-lavender-312060-12_A-600x600.jpg"
@@ -1038,7 +867,6 @@
    "sizes": [
     "7",
     "7.5",
-    "8",
     "9",
     "9.5",
     "10",
@@ -1064,6 +892,21 @@
    ],
    "url": "https://www.misterrunning.com/en/saucony-endorphin-elite-3-running-shoes-white-multi-s100981-1021.html",
    "image": "https://www.misterrunning.com/media/products/2026-media-06/saucony-endorphin-elite-3-scarpe-da-running-white-multi-s100981-1021_A-600x600.jpg"
+  },
+  {
+   "shoe": "saucony-endorphin",
+   "shop": "Mister Running",
+   "model": "Endorphin Elite 2",
+   "name": "Saucony Endorphin Elite 2",
+   "colour": "White/Crimson",
+   "gender": "men",
+   "price": 149.9,
+   "was": 300.0,
+   "sizes": [
+    "8"
+   ],
+   "url": "https://www.misterrunning.com/en/saucony-endorphin-elite-2-running-shoes-white-crimson-s30994-172.html",
+   "image": "https://www.misterrunning.com/media/products/2026-media-01/saucony-endorphin-elite-2-scarpe-da-running-white-crimson-s30994-172-A-600x600.jpg"
   },
   {
    "shoe": "saucony-endorphin",
@@ -1164,29 +1007,15 @@
   {
    "shoe": "saucony-endorphin",
    "shop": "Mister Running",
-   "model": "Endorphin Elite 2",
-   "name": "Saucony Endorphin Elite 2",
-   "colour": "Coral/White",
-   "gender": "men",
-   "price": 149.9,
-   "was": 300.0,
-   "sizes": [
-    "3.5"
-   ],
-   "url": "https://www.misterrunning.com/en/saucony-endorphin-elite-2-running-shoes-coral-white-s30994-344.html",
-   "image": "https://www.misterrunning.com/media/products/2025-media-07/saucony-endorphin-elite-2-scarpe-da-running-coral-white-s30994-344-A-600x600.jpg"
-  },
-  {
-   "shoe": "saucony-endorphin",
-   "shop": "Mister Running",
    "model": "Endorphin Elite 3",
    "name": "Saucony Endorphin Elite 3",
    "colour": "Vizired",
    "gender": "men",
-   "price": 234.9,
+   "price": 284.89,
    "was": 320.0,
    "sizes": [
     "6",
+    "6.5",
     "7",
     "7.5",
     "8",
@@ -1201,6 +1030,21 @@
    ],
    "url": "https://www.misterrunning.com/en/saucony-endorphin-elite-3-running-shoes-vizired-s100981-1019.html",
    "image": "https://www.misterrunning.com/media/products/2026-media-07/s100981-1019_A-600x600.jpg"
+  },
+  {
+   "shoe": "saucony-endorphin",
+   "shop": "Mister Running",
+   "model": "Endorphin Elite 2",
+   "name": "Saucony Endorphin Elite 2",
+   "colour": "Coral/White",
+   "gender": "men",
+   "price": 149.9,
+   "was": 300.0,
+   "sizes": [
+    "3.5"
+   ],
+   "url": "https://www.misterrunning.com/en/saucony-endorphin-elite-2-running-shoes-coral-white-s30994-344.html",
+   "image": "https://www.misterrunning.com/media/products/2025-media-07/saucony-endorphin-elite-2-scarpe-da-running-coral-white-s30994-344-A-600x600.jpg"
   },
   {
    "shoe": "saucony-endorphin",
@@ -1343,7 +1187,7 @@
    "name": "Saucony Endorphin Pro 5",
    "colour": "Vizired",
    "gender": "women",
-   "price": 187.5,
+   "price": 229.9,
    "was": 270.0,
    "sizes": [
     "4",
@@ -1353,6 +1197,7 @@
     "6",
     "6.5",
     "7",
+    "7.5",
     "8"
    ],
    "url": "https://www.misterrunning.com/en/saucony-endorphin-pro-5-womens-running-shoes-vizired-s101308-1005.html",
@@ -1388,7 +1233,7 @@
    "name": "Saucony Endorphin Pro 5",
    "colour": "Vizired/Black",
    "gender": "men",
-   "price": 184.9,
+   "price": 212.5,
    "was": 270.0,
    "sizes": [
     "6.5",
@@ -1500,16 +1345,19 @@
    "name": "New Balance Supercomp Elite V6",
    "colour": "Fresh Air/Alkaline Green",
    "gender": "men",
-   "price": 202.5,
+   "price": 249.9,
    "was": 280.0,
    "sizes": [
+    "7",
     "8",
     "8.5",
     "9",
     "9.5",
     "10",
+    "10.5",
     "11",
-    "11.5"
+    "11.5",
+    "12"
    ],
    "url": "https://www.misterrunning.com/en/new-balance-supercomp-elite-v6-mens-running-shoes-fresh-air-mrcel598.html",
    "image": "https://www.misterrunning.com/media/products/2026-media-07/mrcel598_A-600x600.jpg"
@@ -1538,10 +1386,11 @@
    "name": "New Balance Supercomp Elite V6",
    "colour": "Satsuma Orange/Digital Mist",
    "gender": "men",
-   "price": 202.5,
+   "price": 249.9,
    "was": 280.0,
    "sizes": [
     "7",
+    "7.5",
     "8",
     "8.5",
     "9",
@@ -1653,15 +1502,17 @@
    "name": "New Balance Supercomp Elite V6",
    "colour": "Fresh Air/Alkaline Green",
    "gender": "women",
-   "price": 204.9,
+   "price": 249.9,
    "was": 280.0,
    "sizes": [
     "4",
     "4.5",
     "5",
+    "5.5",
     "6",
     "6.5",
     "7",
+    "7.5",
     "8"
    ],
    "url": "https://www.misterrunning.com/en/new-balance-supercomp-elite-v6-womens-running-shoes-fresh-air-wrcel91c.html",
@@ -1678,6 +1529,7 @@
    "was": 280.0,
    "sizes": [
     "7",
+    "7.5",
     "8",
     "8.5",
     "9",
@@ -1735,7 +1587,7 @@
    "name": "Hoka Rocket X 3",
    "colour": "Black/Neon Nebula",
    "gender": "men",
-   "price": 157.5,
+   "price": 209.9,
    "was": 250.0,
    "sizes": [
     "6",
@@ -1762,7 +1614,7 @@
    "name": "Hoka Rocket X 3",
    "colour": "Frost/Electric Lime",
    "gender": "men",
-   "price": 162.5,
+   "price": 209.9,
    "was": 250.0,
    "sizes": [
     "6",

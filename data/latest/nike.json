@@ -1,6 +1,19 @@
 {
- "checked": "2026-12-02T03:08:21+00:00",
+ "checked": "2026-12-03T02:43:23+00:00",
  "offers": [
+  {
+   "shoe": "alphafly",
+   "shop": "Nike",
+   "model": "Alphafly 4",
+   "name": "Air Zoom Alphafly Next% 4 x Gyakusou",
+   "colour": "Sail/University Red/Sequoia",
+   "gender": "men",
+   "price": 274.99,
+   "was": null,
+   "sizes": [],
+   "url": "https://www.nike.com/ie/launch/r/IZ1246-100",
+   "image": "https://static.nike.com/a/images/t_default/99c7d0c0-183d-4713-b9c8-e99ea60da826/AIR+ZOOM+ALPHAFLY+NEXT%25+4+SP.png"
+  },
   {
    "shoe": "alphafly",
    "shop": "Nike",
@@ -16,6 +29,7 @@
     "6.5",
     "7",
     "7.5",
+    "9",
     "10",
     "10.5",
     "11",
@@ -93,7 +107,6 @@
    "price": 259.99,
    "was": null,
    "sizes": [
-    "5.5",
     "6",
     "6.5",
     "7",
@@ -187,7 +200,6 @@
     "7",
     "7.5",
     "8",
-    "8.5",
     "9",
     "9.5",
     "10.5",
@@ -240,10 +252,17 @@
    "was": null,
    "sizes": [
     "5.5",
+    "6",
     "6.5",
     "7",
     "7.5",
+    "8",
+    "8.5",
+    "9",
+    "9.5",
+    "10",
     "10.5",
+    "11",
     "11.5",
     "12",
     "13"
