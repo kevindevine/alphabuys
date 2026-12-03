@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-03T15:15:06+00:00",
+ "checked": "2026-12-03T19:15:04+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -1234,6 +1234,21 @@
    "shop": "Top4Running",
    "model": "Fast-R Nitro Elite 3",
    "name": "Puma Fast-R Nitro Elite 3",
+   "colour": "black",
+   "gender": "men",
+   "price": 224.2,
+   "was": null,
+   "sizes": [
+    "8"
+   ],
+   "url": "https://top4running.ie/p/puma-fast-r-nitro-elite-3-312060-13",
+   "image": "https://i1.t4s.cz/products/312060-13/puma-fast-r-nitro-elite-3-1148908-312060-131.png"
+  },
+  {
+   "shoe": "puma-elite",
+   "shop": "Top4Running",
+   "model": "Fast-R Nitro Elite 3",
+   "name": "Puma Fast-R Nitro Elite 3",
    "colour": "blue",
    "gender": "women",
    "price": 244.0,
@@ -1377,8 +1392,7 @@
    "sizes": [
     "4",
     "5",
-    "6",
-    "9"
+    "6"
    ],
    "url": "https://top4running.ie/p/saucony-endorphin-elite-3-s100981-1021",
    "image": "https://i1.t4s.cz/products/s100981-1021/saucony-endorphin-elite-3-1124725-s100981-10211.png"
@@ -2407,7 +2421,6 @@
    "was": null,
    "sizes": [
     "7",
-    "7.5",
     "8",
     "8.5",
     "9",
@@ -2417,6 +2430,21 @@
    ],
    "url": "https://top4running.ie/p/on-running-cloudboom-strike-2-ls-3ug30025363",
    "image": "https://i1.t4s.cz/products/3ug30025363/on-running-cloudboom-strike-2-ls-1148872-3ug300253631.png"
+  },
+  {
+   "shoe": "on-cloudboom",
+   "shop": "Top4Running",
+   "model": "Cloudboom Strike 2",
+   "name": "shoes On Running Cloudboom Strike 2",
+   "colour": "white",
+   "gender": "men",
+   "price": 207.6,
+   "was": null,
+   "sizes": [
+    "7"
+   ],
+   "url": "https://top4running.ie/p/on-running-cloudboom-strike-2-3ug30052929",
+   "image": "https://i1.t4s.cz/products/3ug30052929/on-running-cloudboom-strike-2-1148862-3ug300529291.png"
   },
   {
    "shoe": "on-cloudboom",
