@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-03T19:15:04+00:00",
+ "checked": "2026-12-04T07:18:17+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -43,6 +43,25 @@
   {
    "shoe": "alphafly",
    "shop": "365rider",
+   "model": "Alphafly 4",
+   "name": "Nike Alphafly 4 Orange Red",
+   "colour": "",
+   "gender": "men",
+   "price": 289.32,
+   "was": null,
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10",
+    "11.5"
+   ],
+   "url": "https://www.365rider.com/en/men-running-shoes/27416-nike-alphafly-4-orange-red-running-shoes-ss27.html",
+   "image": "https://www.365rider.com/123392-home_default/nike-alphafly-4-orange-red-running-shoes-ss27.jpg"
+  },
+  {
+   "shoe": "alphafly",
+   "shop": "365rider",
    "model": "Alphafly 3",
    "name": "Nike Alphafly 3 Pink Purple Women\u2019s",
    "colour": "",
@@ -59,25 +78,6 @@
    ],
    "url": "https://www.365rider.com/en/women-s-running-shoes/23707-nike-alphafly-3-pink-purple-womens-running-shoes.html",
    "image": "https://www.365rider.com/113898-home_default/nike-alphafly-3-pink-purple-womens-running-shoes.jpg"
-  },
-  {
-   "shoe": "alphafly",
-   "shop": "365rider",
-   "model": "Alphafly 4",
-   "name": "Nike Alphafly 4 Orange Red",
-   "colour": "",
-   "gender": "men",
-   "price": 289.32,
-   "was": null,
-   "sizes": [
-    "7",
-    "8",
-    "9",
-    "10",
-    "11.5"
-   ],
-   "url": "https://www.365rider.com/en/men-running-shoes/27416-nike-alphafly-4-orange-red-running-shoes-ss27.html",
-   "image": "https://www.365rider.com/123392-home_default/nike-alphafly-4-orange-red-running-shoes-ss27.jpg"
   },
   {
    "shoe": "alphafly",
@@ -138,26 +138,6 @@
   {
    "shoe": "metaspeed",
    "shop": "365rider",
-   "model": "Metaspeed Edge Tokyo",
-   "name": "ASICS Metaspeed Edge Tokyo Unisex Sneakers Blue White AW26",
-   "colour": "",
-   "gender": "men",
-   "price": 279.0,
-   "was": null,
-   "sizes": [
-    "7",
-    "8.5",
-    "9.5",
-    "10",
-    "10.5",
-    "11"
-   ],
-   "url": "https://www.365rider.com/en/running/22326-asics-metaspeed-edge-tokyo-unisex-sneakers-blue-white-aw26.html",
-   "image": "https://www.365rider.com/108723-home_default/asics-metaspeed-edge-tokyo-unisex-sneakers-blue-white-aw26.jpg"
-  },
-  {
-   "shoe": "metaspeed",
-   "shop": "365rider",
    "model": "Metaspeed Sky Tokyo",
    "name": "Asics Metaspeed Sky Tokyo Blue White AW26 Unisex Shoes",
    "colour": "",
@@ -176,6 +156,26 @@
    ],
    "url": "https://www.365rider.com/en/running/22324-asics-metaspeed-sky-tokyo-blue-white-aw26-unisex-shoes.html",
    "image": "https://www.365rider.com/108716-home_default/asics-metaspeed-sky-tokyo-blue-white-aw26-unisex-shoes.jpg"
+  },
+  {
+   "shoe": "metaspeed",
+   "shop": "365rider",
+   "model": "Metaspeed Edge Tokyo",
+   "name": "ASICS Metaspeed Edge Tokyo Unisex Sneakers Blue White AW26",
+   "colour": "",
+   "gender": "men",
+   "price": 279.0,
+   "was": null,
+   "sizes": [
+    "7",
+    "8.5",
+    "9.5",
+    "10",
+    "10.5",
+    "11"
+   ],
+   "url": "https://www.365rider.com/en/running/22326-asics-metaspeed-edge-tokyo-unisex-sneakers-blue-white-aw26.html",
+   "image": "https://www.365rider.com/108723-home_default/asics-metaspeed-edge-tokyo-unisex-sneakers-blue-white-aw26.jpg"
   },
   {
    "shoe": "metaspeed",
@@ -281,6 +281,19 @@
    "shoe": "vaporfly",
    "shop": "365rider",
    "model": "Vaporfly 4",
+   "name": "Nike Vaporfly 4 Pink Black Women's Shoes",
+   "colour": "",
+   "gender": "women",
+   "price": 268.66,
+   "was": null,
+   "sizes": [],
+   "url": "https://www.365rider.com/en/women-s-running-shoes/24593-nike-vaporfly-4-pink-black-women-s-shoes.html",
+   "image": "https://www.365rider.com/117806-home_default/nike-vaporfly-4-pink-black-women-s-shoes.jpg"
+  },
+  {
+   "shoe": "vaporfly",
+   "shop": "365rider",
+   "model": "Vaporfly 4",
    "name": "Nike Vaporfly 4 SE White Black Shoes",
    "colour": "",
    "gender": "men",
@@ -302,19 +315,6 @@
    "sizes": [],
    "url": "https://www.365rider.com/en/women-s-running-shoes/24595-women-s-nike-vaporfly-4-white-purple-shoes.html",
    "image": "https://www.365rider.com/117829-home_default/women-s-nike-vaporfly-4-white-purple-shoes.jpg"
-  },
-  {
-   "shoe": "vaporfly",
-   "shop": "365rider",
-   "model": "Vaporfly 4",
-   "name": "Nike Vaporfly 4 Pink Black Women's Shoes",
-   "colour": "",
-   "gender": "women",
-   "price": 268.66,
-   "was": null,
-   "sizes": [],
-   "url": "https://www.365rider.com/en/women-s-running-shoes/24593-nike-vaporfly-4-pink-black-women-s-shoes.html",
-   "image": "https://www.365rider.com/117806-home_default/nike-vaporfly-4-pink-black-women-s-shoes.jpg"
   },
   {
    "shoe": "puma-elite",
@@ -554,24 +554,9 @@
    "gender": "women",
    "price": 134.54,
    "was": 254.12,
-   "sizes": [
-    "6"
-   ],
+   "sizes": [],
    "url": "https://www.365rider.com/en/women-s-running-shoes/21712-puma-deviate-nitro-elite-4-blue-yellow-ss26-women-s.html",
    "image": "https://www.365rider.com/103004-home_default/puma-deviate-nitro-elite-4-blue-yellow-ss26-women-s.jpg"
-  },
-  {
-   "shoe": "puma-elite",
-   "shop": "365rider",
-   "model": "Deviate Nitro Elite 4",
-   "name": "Puma Deviate NITRO Elite 4 RC Blue Orange SS26",
-   "colour": "",
-   "gender": "men",
-   "price": 126.62,
-   "was": 254.12,
-   "sizes": [],
-   "url": "https://www.365rider.com/en/men-running-shoes/21216-puma-deviate-nitro-elite-4-rc-blue-orange-ss26-running-shoes.html",
-   "image": "https://www.365rider.com/105554-home_default/puma-deviate-nitro-elite-4-rc-blue-orange-ss26-running-shoes.jpg"
   },
   {
    "shoe": "puma-elite",
@@ -607,6 +592,26 @@
    "sizes": [],
    "url": "https://www.365rider.com/en/men-running-shoes/21192-puma-fast-r-nitro-elite-3-shoes-yellow-black-ss26.html",
    "image": "https://www.365rider.com/100995-home_default/puma-fast-r-nitro-elite-3-shoes-yellow-black-ss26.jpg"
+  },
+  {
+   "shoe": "puma-elite",
+   "shop": "365rider",
+   "model": "Fast-R Nitro Elite 3",
+   "name": "Puma FAST-R Nitro Elite 3 Shoes White Blue AW26",
+   "colour": "",
+   "gender": "men",
+   "price": 189.02,
+   "was": 304.95,
+   "sizes": [
+    "6.5",
+    "8",
+    "8.5",
+    "9",
+    "9.5",
+    "10"
+   ],
+   "url": "https://www.365rider.com/en/men-running-shoes/22371-puma-fast-r-nitro-elite-3-shoes-white-blue-aw26.html",
+   "image": "https://www.365rider.com/107884-home_default/puma-fast-r-nitro-elite-3-shoes-white-blue-aw26.jpg"
   },
   {
    "shoe": "puma-elite",
@@ -654,21 +659,20 @@
    "shoe": "puma-elite",
    "shop": "365rider",
    "model": "Fast-R Nitro Elite 3",
-   "name": "Puma FAST-R Nitro Elite 3 Shoes White Blue AW26",
+   "name": "Puma FAST-R Nitro Elite 3 Black Red",
    "colour": "",
    "gender": "men",
    "price": 189.02,
    "was": 304.95,
    "sizes": [
-    "6.5",
     "8",
     "8.5",
     "9",
     "9.5",
     "10"
    ],
-   "url": "https://www.365rider.com/en/men-running-shoes/22371-puma-fast-r-nitro-elite-3-shoes-white-blue-aw26.html",
-   "image": "https://www.365rider.com/107884-home_default/puma-fast-r-nitro-elite-3-shoes-white-blue-aw26.jpg"
+   "url": "https://www.365rider.com/en/men-running-shoes/22370-puma-fast-r-nitro-elite-3-black-red-running-shoes-aw26.html",
+   "image": "https://www.365rider.com/107890-home_default/puma-fast-r-nitro-elite-3-black-red-running-shoes-aw26.jpg"
   },
   {
    "shoe": "puma-elite",
@@ -692,25 +696,6 @@
    ],
    "url": "https://www.365rider.com/en/men-running-shoes/22372-puma-fast-r-nitro-elite-3-green-black-running-shoes-aw26.html",
    "image": "https://www.365rider.com/107878-home_default/puma-fast-r-nitro-elite-3-green-black-running-shoes-aw26.jpg"
-  },
-  {
-   "shoe": "puma-elite",
-   "shop": "365rider",
-   "model": "Fast-R Nitro Elite 3",
-   "name": "Puma FAST-R Nitro Elite 3 Black Red",
-   "colour": "",
-   "gender": "men",
-   "price": 189.02,
-   "was": 304.95,
-   "sizes": [
-    "8",
-    "8.5",
-    "9",
-    "9.5",
-    "10"
-   ],
-   "url": "https://www.365rider.com/en/men-running-shoes/22370-puma-fast-r-nitro-elite-3-black-red-running-shoes-aw26.html",
-   "image": "https://www.365rider.com/107890-home_default/puma-fast-r-nitro-elite-3-black-red-running-shoes-aw26.jpg"
   },
   {
    "shoe": "puma-elite",
@@ -771,21 +756,6 @@
   {
    "shoe": "saucony-endorphin",
    "shop": "365rider",
-   "model": "Endorphin Elite 2",
-   "name": "Saucony Endorphin Elite 2 Shoes White Black SS26 Unisex",
-   "colour": "",
-   "gender": "men",
-   "price": 148.36,
-   "was": 304.96,
-   "sizes": [
-    "8"
-   ],
-   "url": "https://www.365rider.com/en/men-running-shoes/21125-saucony-endorphin-elite-2-shoes-white-black-ss26-unisex.html",
-   "image": "https://www.365rider.com/99409-home_default/saucony-endorphin-elite-2-shoes-white-black-ss26-unisex.jpg"
-  },
-  {
-   "shoe": "saucony-endorphin",
-   "shop": "365rider",
    "model": "Endorphin Elite 3",
    "name": "Saucony Endorphin Elite 3 Shoes White Black AW26 Unisex",
    "colour": "",
@@ -803,6 +773,21 @@
    ],
    "url": "https://www.365rider.com/en/running/22693-saucony-endorphin-elite-3-shoes-white-black-aw26-unisex.html",
    "image": "https://www.365rider.com/108710-home_default/saucony-endorphin-elite-3-shoes-white-black-aw26-unisex.jpg"
+  },
+  {
+   "shoe": "saucony-endorphin",
+   "shop": "365rider",
+   "model": "Endorphin Elite 2",
+   "name": "Saucony Endorphin Elite 2 Shoes White Black SS26 Unisex",
+   "colour": "",
+   "gender": "men",
+   "price": 148.36,
+   "was": 304.96,
+   "sizes": [
+    "8"
+   ],
+   "url": "https://www.365rider.com/en/men-running-shoes/21125-saucony-endorphin-elite-2-shoes-white-black-ss26-unisex.html",
+   "image": "https://www.365rider.com/99409-home_default/saucony-endorphin-elite-2-shoes-white-black-ss26-unisex.jpg"
   },
   {
    "shoe": "saucony-endorphin",
@@ -1156,26 +1141,6 @@
    "shoe": "saucony-endorphin",
    "shop": "365rider",
    "model": "Endorphin Pro 5",
-   "name": "Saucony Endorphin Pro 5 White Green AW26 Women's Shoes",
-   "colour": "",
-   "gender": "women",
-   "price": 173.78,
-   "was": 274.46,
-   "sizes": [
-    "5",
-    "5.5",
-    "6",
-    "6.5",
-    "7",
-    "8"
-   ],
-   "url": "https://www.365rider.com/en/running/22757-saucony-endorphin-pro-5-white-green-aw26-women-s-shoes.html",
-   "image": "https://www.365rider.com/109007-home_default/saucony-endorphin-pro-5-white-green-aw26-women-s-shoes.jpg"
-  },
-  {
-   "shoe": "saucony-endorphin",
-   "shop": "365rider",
-   "model": "Endorphin Pro 5",
    "name": "Saucony Endorphin Pro 5 Orange Purple SS26",
    "colour": "",
    "gender": "women",
@@ -1196,14 +1161,21 @@
    "shoe": "saucony-endorphin",
    "shop": "365rider",
    "model": "Endorphin Pro 5",
-   "name": "Saucony Endorphin Pro 5 Shoes Black White SS26",
+   "name": "Saucony Endorphin Pro 5 White Green AW26 Women's Shoes",
    "colour": "",
-   "gender": "men",
-   "price": 154.33,
+   "gender": "women",
+   "price": 173.78,
    "was": 274.46,
-   "sizes": [],
-   "url": "https://www.365rider.com/en/men-running-shoes/20541-116645-saucony-endorphin-pro-5-shoes-black-white-ss26.html#/114-size-43_eur",
-   "image": "https://www.365rider.com/104727-home_default/saucony-endorphin-pro-5-shoes-black-white-ss26.jpg"
+   "sizes": [
+    "5",
+    "5.5",
+    "6",
+    "6.5",
+    "7",
+    "8"
+   ],
+   "url": "https://www.365rider.com/en/running/22757-saucony-endorphin-pro-5-white-green-aw26-women-s-shoes.html",
+   "image": "https://www.365rider.com/109007-home_default/saucony-endorphin-pro-5-white-green-aw26-women-s-shoes.jpg"
   },
   {
    "shoe": "nb-sc-elite",
@@ -1281,7 +1253,7 @@
    "name": "New Balance FuelCell SuperComp Elite v5 Shoes White Red AW25",
    "colour": "",
    "gender": "men",
-   "price": 158.52,
+   "price": 160.56,
    "was": 284.63,
    "sizes": [
     "8",
@@ -1352,19 +1324,6 @@
    "shoe": "hoka-rocket-x",
    "shop": "365rider",
    "model": "Rocket X 3",
-   "name": "Hoka Rocket X 3 White Red SS26 Unisex Shoes",
-   "colour": "",
-   "gender": "men",
-   "price": 172.76,
-   "was": 254.13,
-   "sizes": [],
-   "url": "https://www.365rider.com/en/men-running-shoes/21864-hoka-rocket-x-3-white-red-ss26-unisex-shoes.html",
-   "image": "https://www.365rider.com/104276-home_default/hoka-rocket-x-3-white-red-ss26-unisex-shoes.jpg"
-  },
-  {
-   "shoe": "hoka-rocket-x",
-   "shop": "365rider",
-   "model": "Rocket X 3",
    "name": "Hoka Rocket X 3 Black Green AW26 Unisex",
    "colour": "",
    "gender": "men",
@@ -1373,6 +1332,19 @@
    "sizes": [],
    "url": "https://www.365rider.com/en/men-running-shoes/23396-hoka-rocket-x-3-black-green-aw26-unisex-running-shoes.html",
    "image": "https://www.365rider.com/112101-home_default/hoka-rocket-x-3-black-green-aw26-unisex-running-shoes.jpg"
+  },
+  {
+   "shoe": "hoka-rocket-x",
+   "shop": "365rider",
+   "model": "Rocket X 3",
+   "name": "Hoka Rocket X 3 White Red SS26 Unisex Shoes",
+   "colour": "",
+   "gender": "men",
+   "price": 172.76,
+   "was": 254.13,
+   "sizes": [],
+   "url": "https://www.365rider.com/en/men-running-shoes/21864-hoka-rocket-x-3-white-red-ss26-unisex-shoes.html",
+   "image": "https://www.365rider.com/104276-home_default/hoka-rocket-x-3-white-red-ss26-unisex-shoes.jpg"
   },
   {
    "shoe": "hoka-rocket-x",
