@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-03T02:43:23+00:00",
+ "checked": "2026-12-04T04:35:47+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -80,8 +80,7 @@
    "price": 216.99,
    "was": 309.99,
    "sizes": [
-    "6",
-    "13"
+    "6"
    ],
    "url": "https://www.sportsshoes.com/product/nik25686/nike-air-zoom-alphafly-next%25-3-men's-running-shoes---fa26",
    "image": "https://cdn.sportsshoes.com/product/N/NIK25686/NIK25686_800_1.jpg"
@@ -116,19 +115,6 @@
    "shop": "SportsShoes",
    "model": "Alphafly 3",
    "name": "Air Zoom Alphafly Next% 3",
-   "colour": "Barely Green/Volt Tint/Volt Ice/Black Spruce",
-   "gender": "men",
-   "price": 169.99,
-   "was": 309.99,
-   "sizes": [],
-   "url": "https://www.sportsshoes.com/product/nik25252/nike-air-zoom-alphafly-next%25-3-men's-running-shoes",
-   "image": "https://cdn.sportsshoes.com/product/N/NIK25252/NIK25252_800_1.jpg"
-  },
-  {
-   "shoe": "alphafly",
-   "shop": "SportsShoes",
-   "model": "Alphafly 3",
-   "name": "Air Zoom Alphafly Next% 3",
    "colour": "Laser Orange / Indigo Burst / Alabaster / Sail",
    "gender": "women",
    "price": 169.99,
@@ -140,7 +126,7 @@
     "6.5",
     "7"
    ],
-   "url": "https://www.sportsshoes.com/product/nik25070/nike-air-zoom-alphafly-next%25-3-women's-running-shoes---fa26",
+   "url": "https://www.sportsshoes.com/product/nik25070/nike-air-zoom-alphafly-next%25-3-women's-running-shoes",
    "image": "https://cdn.sportsshoes.com/product/N/NIK25070/NIK25070_800_1.jpg"
   },
   {
@@ -168,10 +154,9 @@
    "price": 169.99,
    "was": 309.99,
    "sizes": [
-    "6",
-    "7"
+    "6"
    ],
-   "url": "https://www.sportsshoes.com/product/nik25069/nike-air-zoom-alphafly-next%25-3-women's-running-shoes---fa26",
+   "url": "https://www.sportsshoes.com/product/nik25069/nike-air-zoom-alphafly-next%25-3-women's-running-shoes",
    "image": "https://cdn.sportsshoes.com/product/N/NIK25069/NIK25069_800_1.jpg"
   },
   {
@@ -186,7 +171,7 @@
    "sizes": [
     "6"
    ],
-   "url": "https://www.sportsshoes.com/product/nik24583/nike-air-zoom-alphafly-next%25-3-men's-running-shoes---fa26",
+   "url": "https://www.sportsshoes.com/product/nik24583/nike-air-zoom-alphafly-next%25-3-men's-running-shoes",
    "image": "https://cdn.sportsshoes.com/product/N/NIK24583/NIK24583_800_1.png"
   },
   {
@@ -241,9 +226,7 @@
     "6",
     "6.5",
     "7.5",
-    "8",
-    "8.5",
-    "9"
+    "8"
    ],
    "url": "https://www.sportsshoes.com/product/nik24605/nike-air-zoom-alphafly-next%25-3-women's-running-shoes",
    "image": "https://cdn.sportsshoes.com/product/N/NIK24605/NIK24605_800_1.jpg"
@@ -292,7 +275,6 @@
    "price": 169.99,
    "was": 309.99,
    "sizes": [
-    "5",
     "6"
    ],
    "url": "https://www.sportsshoes.com/product/nik23978/nike-air-zoom-alphafly-next%25-3-women's-running-shoes",
@@ -314,7 +296,7 @@
     "7",
     "7.5"
    ],
-   "url": "https://www.sportsshoes.com/product/nik23777/nike-air-zoom-alphafly-next%25-3-women's-running-shoes---fa26",
+   "url": "https://www.sportsshoes.com/product/nik23777/nike-air-zoom-alphafly-next%25-3-women's-running-shoes",
    "image": "https://cdn.sportsshoes.com/product/N/NIK23777/NIK23777_800_1.jpg"
   },
   {
@@ -1324,6 +1306,7 @@
     "6.5",
     "7",
     "7.5",
+    "8.5",
     "12.5"
    ],
    "url": "https://www.sportsshoes.com/product/adi17714/adidas-adizero-adios-pro-4-men's-running-shoes",
@@ -1563,6 +1546,21 @@
   {
    "shoe": "metaspeed",
    "shop": "SportsShoes",
+   "model": "Metaspeed Edge Tokyo",
+   "name": "Metaspeed Edge Tokyo",
+   "colour": "WHITE/COBALT BURST",
+   "gender": "men",
+   "price": 194.99,
+   "was": 269.99,
+   "sizes": [
+    "3.5"
+   ],
+   "url": "https://www.sportsshoes.com/product/asi16466/asics-metaspeed-edge-tokyo-running-shoes---ss26",
+   "image": "https://cdn.sportsshoes.com/product/A/ASI16466/ASI16466_800_1.jpg"
+  },
+  {
+   "shoe": "metaspeed",
+   "shop": "SportsShoes",
    "model": "Metaspeed Sky Tokyo",
    "name": "Metaspeed Sky Tokyo",
    "colour": "WHITE/COBALT BURST",
@@ -1590,21 +1588,6 @@
   {
    "shoe": "metaspeed",
    "shop": "SportsShoes",
-   "model": "Metaspeed Edge Tokyo",
-   "name": "Metaspeed Edge Tokyo",
-   "colour": "WHITE/COBALT BURST",
-   "gender": "men",
-   "price": 194.99,
-   "was": 269.99,
-   "sizes": [
-    "3.5"
-   ],
-   "url": "https://www.sportsshoes.com/product/asi16466/asics-metaspeed-edge-tokyo-running-shoes---ss26",
-   "image": "https://cdn.sportsshoes.com/product/A/ASI16466/ASI16466_800_1.jpg"
-  },
-  {
-   "shoe": "metaspeed",
-   "shop": "SportsShoes",
    "model": "Metaspeed Ray Tokyo",
    "name": "Metaspeed Ray Tokyo",
    "colour": "White / Flash Red",
@@ -1628,23 +1611,6 @@
   {
    "shoe": "metaspeed",
    "shop": "SportsShoes",
-   "model": "Metaspeed Sky Paris",
-   "name": "Metaspeed Sky Paris",
-   "colour": "Safety Yellow/ Black",
-   "gender": "men",
-   "price": 180.99,
-   "was": 249.99,
-   "sizes": [
-    "2.5",
-    "3",
-    "3.5"
-   ],
-   "url": "https://www.sportsshoes.com/product/asi14881/asics-metaspeed-sky-paris-running-shoes",
-   "image": "https://cdn.sportsshoes.com/product/A/ASI14881/ASI14881_800_1.jpg"
-  },
-  {
-   "shoe": "metaspeed",
-   "shop": "SportsShoes",
    "model": "Metaspeed Edge Paris",
    "name": "Metaspeed Edge Paris",
    "colour": "Safety Yellow/ Black",
@@ -1658,6 +1624,23 @@
    ],
    "url": "https://www.sportsshoes.com/product/asi14882/asics-metaspeed-edge-paris-running-shoes",
    "image": "https://cdn.sportsshoes.com/product/A/ASI14882/ASI14882_800_8.jpg"
+  },
+  {
+   "shoe": "metaspeed",
+   "shop": "SportsShoes",
+   "model": "Metaspeed Sky Paris",
+   "name": "Metaspeed Sky Paris",
+   "colour": "Safety Yellow/ Black",
+   "gender": "men",
+   "price": 180.99,
+   "was": 249.99,
+   "sizes": [
+    "2.5",
+    "3",
+    "3.5"
+   ],
+   "url": "https://www.sportsshoes.com/product/asi14881/asics-metaspeed-sky-paris-running-shoes",
+   "image": "https://cdn.sportsshoes.com/product/A/ASI14881/ASI14881_800_1.jpg"
   },
   {
    "shoe": "vaporfly",
@@ -1870,10 +1853,10 @@
    "was": 259.99,
    "sizes": [
     "6",
-    "10.5",
+    "7.5",
     "12"
    ],
-   "url": "https://www.sportsshoes.com/product/nik24920/nike-zoomx-vaporfly-next%25-4-men's-running-shoes---fa26",
+   "url": "https://www.sportsshoes.com/product/nik24920/nike-zoomx-vaporfly-next%25-4-men's-running-shoes",
    "image": "https://cdn.sportsshoes.com/product/N/NIK24920/NIK24920_800_1.jpg"
   },
   {
@@ -2000,7 +1983,8 @@
     "6",
     "6.5",
     "7",
-    "7.5"
+    "7.5",
+    "12"
    ],
    "url": "https://www.sportsshoes.com/product/nik24529/nike-zoomx-vaporfly-next%25-4-men's-running-shoes",
    "image": "https://cdn.sportsshoes.com/product/N/NIK24529/NIK24529_800_1.jpg"
@@ -2405,6 +2389,27 @@
    "shop": "SportsShoes",
    "model": "Fast-R Nitro Elite 3",
    "name": "Fast-R Nitro Elite 3",
+   "colour": "Sunny Lim",
+   "gender": "women",
+   "price": 299.99,
+   "was": null,
+   "sizes": [
+    "5",
+    "5.5",
+    "6",
+    "6.5",
+    "7",
+    "7.5",
+    "8"
+   ],
+   "url": "https://www.sportsshoes.com/product/pum3208/puma-fast-r-nitro-elite-3-women's-running-shoes---aw26",
+   "image": "https://cdn.sportsshoes.com/product/P/PUM3208/PUM3208_800_1.png"
+  },
+  {
+   "shoe": "puma-elite",
+   "shop": "SportsShoes",
+   "model": "Fast-R Nitro Elite 3",
+   "name": "Fast-R Nitro Elite 3",
    "colour": "Ultra Red-Inky Depths-PUMA White",
    "gender": "women",
    "price": 299.99,
@@ -2422,27 +2427,6 @@
    ],
    "url": "https://www.sportsshoes.com/product/pum3205/puma-fast-r-nitro-elite-3-women's-running-shoes---aw26",
    "image": "https://cdn.sportsshoes.com/product/P/PUM3205/PUM3205_800_1.jpg"
-  },
-  {
-   "shoe": "puma-elite",
-   "shop": "SportsShoes",
-   "model": "Fast-R Nitro Elite 3",
-   "name": "Fast-R Nitro Elite 3",
-   "colour": "Sunny Lim",
-   "gender": "women",
-   "price": 299.99,
-   "was": null,
-   "sizes": [
-    "5",
-    "5.5",
-    "6",
-    "6.5",
-    "7",
-    "7.5",
-    "8"
-   ],
-   "url": "https://www.sportsshoes.com/product/pum3208/puma-fast-r-nitro-elite-3-women's-running-shoes---aw26",
-   "image": "https://cdn.sportsshoes.com/product/P/PUM3208/PUM3208_800_1.png"
   },
   {
    "shoe": "puma-elite",
@@ -2468,6 +2452,27 @@
   {
    "shoe": "puma-elite",
    "shop": "SportsShoes",
+   "model": "Fast-R Nitro Elite 1",
+   "name": "Fast-R Nitro Elite",
+   "colour": "Black/ Yellow Blaze/ Strawberry Burst",
+   "gender": "men",
+   "price": 148.59,
+   "was": 285.19,
+   "sizes": [
+    "6.5",
+    "7",
+    "7.5",
+    "8",
+    "8.5",
+    "9",
+    "9.5"
+   ],
+   "url": "https://www.sportsshoes.com/product/pum3287/puma-fast-r-nitro-elite-men's-running-shoes",
+   "image": "https://cdn.sportsshoes.com/product/P/PUM3287/PUM3287_800_1.jpg"
+  },
+  {
+   "shoe": "puma-elite",
+   "shop": "SportsShoes",
    "model": "Fast-R Nitro Elite 2",
    "name": "Fast-R Nitro Elite 2",
    "colour": "puma white-pure magenta-yellow alert",
@@ -2485,28 +2490,6 @@
    ],
    "url": "https://www.sportsshoes.com/product/pum2633/puma-fast-r-nitro-elite-2-running-shoes",
    "image": "https://cdn.sportsshoes.com/product/P/PUM2633/PUM2633_800_1.jpg"
-  },
-  {
-   "shoe": "puma-elite",
-   "shop": "SportsShoes",
-   "model": "Fast-R Nitro Elite 1",
-   "name": "Fast-R Nitro Elite",
-   "colour": "Black/ Yellow Blaze/ Strawberry Burst",
-   "gender": "men",
-   "price": 148.59,
-   "was": 285.19,
-   "sizes": [
-    "6.5",
-    "7",
-    "7.5",
-    "8",
-    "8.5",
-    "9",
-    "9.5",
-    "10"
-   ],
-   "url": "https://www.sportsshoes.com/product/pum3287/puma-fast-r-nitro-elite-men's-running-shoes",
-   "image": "https://cdn.sportsshoes.com/product/P/PUM3287/PUM3287_800_1.jpg"
   },
   {
    "shoe": "puma-elite",
@@ -2886,6 +2869,9 @@
    "price": 215.99,
    "was": 299.99,
    "sizes": [
+    "2.5",
+    "3",
+    "4",
     "5",
     "5.5",
     "6",
@@ -2903,7 +2889,7 @@
     "12",
     "13"
    ],
-   "url": "https://www.sportsshoes.com/product/sau5430/saucony-endorphin-elite-2-running-shoes---ss26",
+   "url": "https://www.sportsshoes.com/product/sau5430/saucony-endorphin-elite-2-running-shoes",
    "image": "https://cdn.sportsshoes.com/product/S/SAU5430/SAU5430_800_1.jpg"
   },
   {
@@ -2916,6 +2902,8 @@
    "price": 215.99,
    "was": 299.99,
    "sizes": [
+    "2.5",
+    "3",
     "4",
     "4.5",
     "5",
@@ -2935,7 +2923,7 @@
     "12",
     "13"
    ],
-   "url": "https://www.sportsshoes.com/product/sau5367/saucony-endorphin-elite-2-running-shoes---ss26",
+   "url": "https://www.sportsshoes.com/product/sau5367/saucony-endorphin-elite-2-running-shoes",
    "image": "https://cdn.sportsshoes.com/product/S/SAU5367/SAU5367_800_1.jpg"
   },
   {
@@ -2948,36 +2936,9 @@
    "price": 215.99,
    "was": 299.99,
    "sizes": [
-    "4",
-    "4.5",
-    "5",
-    "5.5",
-    "6.5",
-    "7",
-    "7.5",
-    "8",
-    "8.5",
-    "9",
-    "9.5",
-    "10",
-    "10.5",
-    "11",
-    "11.5",
-    "12"
-   ],
-   "url": "https://www.sportsshoes.com/product/sau5366/saucony-endorphin-elite-2-running-shoes---ss26",
-   "image": "https://cdn.sportsshoes.com/product/S/SAU5366/SAU5366_800_1.jpg"
-  },
-  {
-   "shoe": "saucony-endorphin",
-   "shop": "SportsShoes",
-   "model": "Endorphin Elite 2",
-   "name": "Endorphin Elite 2",
-   "colour": "White | Crimson",
-   "gender": "men",
-   "price": 215.99,
-   "was": 299.99,
-   "sizes": [
+    "2.5",
+    "3",
+    "3.5",
     "4",
     "4.5",
     "5",
@@ -2994,9 +2955,45 @@
     "10.5",
     "11",
     "11.5",
-    "12"
+    "12",
+    "13"
    ],
-   "url": "https://www.sportsshoes.com/product/sau5368/saucony-endorphin-elite-2-running-shoes---ss26",
+   "url": "https://www.sportsshoes.com/product/sau5366/saucony-endorphin-elite-2-running-shoes",
+   "image": "https://cdn.sportsshoes.com/product/S/SAU5366/SAU5366_800_1.jpg"
+  },
+  {
+   "shoe": "saucony-endorphin",
+   "shop": "SportsShoes",
+   "model": "Endorphin Elite 2",
+   "name": "Endorphin Elite 2",
+   "colour": "White | Crimson",
+   "gender": "men",
+   "price": 215.99,
+   "was": 299.99,
+   "sizes": [
+    "2.5",
+    "3",
+    "3.5",
+    "4",
+    "4.5",
+    "5",
+    "5.5",
+    "6",
+    "6.5",
+    "7",
+    "7.5",
+    "8",
+    "8.5",
+    "9",
+    "9.5",
+    "10",
+    "10.5",
+    "11",
+    "11.5",
+    "12",
+    "13"
+   ],
+   "url": "https://www.sportsshoes.com/product/sau5368/saucony-endorphin-elite-2-running-shoes",
    "image": "https://cdn.sportsshoes.com/product/S/SAU5368/SAU5368_800_1.jpg"
   },
   {
@@ -3009,7 +3006,20 @@
    "price": 155.99,
    "was": 299.99,
    "sizes": [
-    "3.5"
+    "2.5",
+    "3.5",
+    "5",
+    "5.5",
+    "6",
+    "6.5",
+    "7",
+    "7.5",
+    "8",
+    "8.5",
+    "9",
+    "9.5",
+    "10",
+    "12"
    ],
    "url": "https://www.sportsshoes.com/product/sau5342/saucony-endorphin-elite-2-running-shoes",
    "image": "https://cdn.sportsshoes.com/product/S/SAU5342/SAU5342_800_1.jpg"
@@ -3058,11 +3068,19 @@
    "price": 185.99,
    "was": 299.99,
    "sizes": [
+    "5",
+    "6",
+    "6.5",
+    "7",
     "7.5",
     "8",
     "8.5",
     "9",
-    "9.5"
+    "9.5",
+    "10",
+    "10.5",
+    "11",
+    "13"
    ],
    "url": "https://www.sportsshoes.com/product/sau5228/saucony-endorphin-elite-2-running-shoes",
    "image": "https://cdn.sportsshoes.com/product/S/SAU5228/SAU5228_800_1.jpg"
@@ -3095,6 +3113,7 @@
     "10",
     "10.5",
     "11",
+    "12",
     "13"
    ],
    "url": "https://www.sportsshoes.com/product/sau5230/saucony-endorphin-elite-2-running-shoes",
@@ -3507,6 +3526,32 @@
    "shop": "SportsShoes",
    "model": "Endorphin Pro 5",
    "name": "Endorphin Pro 5",
+   "colour": "Birch / Black",
+   "gender": "men",
+   "price": 269.99,
+   "was": null,
+   "sizes": [
+    "7",
+    "7.5",
+    "8",
+    "8.5",
+    "9",
+    "9.5",
+    "10",
+    "10.5",
+    "11",
+    "11.5",
+    "12",
+    "13"
+   ],
+   "url": "https://www.sportsshoes.com/product/sau5477/saucony-endorphin-pro-5-men's-running-shoes---aw26",
+   "image": "https://cdn.sportsshoes.com/product/S/SAU5477/SAU5477_800_1.jpg"
+  },
+  {
+   "shoe": "saucony-endorphin",
+   "shop": "SportsShoes",
+   "model": "Endorphin Pro 5",
+   "name": "Endorphin Pro 5",
    "colour": "White / Splash",
    "gender": "women",
    "price": 269.99,
@@ -3552,6 +3597,32 @@
    ],
    "url": "https://www.sportsshoes.com/product/sau5473/saucony-endorphin-pro-5-men's-running-shoes---aw26",
    "image": "https://cdn.sportsshoes.com/product/S/SAU5473/SAU5473_800_1.jpg"
+  },
+  {
+   "shoe": "saucony-endorphin",
+   "shop": "SportsShoes",
+   "model": "Endorphin Pro 5",
+   "name": "Endorphin Pro 5",
+   "colour": "White / Crimson",
+   "gender": "men",
+   "price": 269.99,
+   "was": null,
+   "sizes": [
+    "7",
+    "7.5",
+    "8",
+    "8.5",
+    "9",
+    "9.5",
+    "10",
+    "10.5",
+    "11",
+    "11.5",
+    "12",
+    "13"
+   ],
+   "url": "https://www.sportsshoes.com/product/sau5478/saucony-endorphin-pro-5-men's-running-shoes---aw26",
+   "image": "https://cdn.sportsshoes.com/product/S/SAU5478/SAU5478_800_1.jpg"
   },
   {
    "shoe": "saucony-endorphin",
@@ -3614,7 +3685,19 @@
    "was": 249.99,
    "sizes": [
     "3",
+    "3.5",
+    "4",
+    "4.5",
+    "5",
+    "5.5",
+    "6",
+    "6.5",
+    "7",
+    "7.5",
+    "8",
+    "8.5",
     "9",
+    "9.5",
     "10"
    ],
    "url": "https://www.sportsshoes.com/product/sau5256/saucony-endorphin-pro-4-women's-running-shoes",
@@ -3659,14 +3742,19 @@
    "was": 249.99,
    "sizes": [
     "6",
+    "6.5",
     "7",
+    "7.5",
     "8",
+    "8.5",
     "9",
     "9.5",
     "10",
     "10.5",
     "11",
     "11.5",
+    "12",
+    "13",
     "14"
    ],
    "url": "https://www.sportsshoes.com/product/sau5233/saucony-endorphin-pro-4-men's-running-shoes",
@@ -3683,7 +3771,6 @@
    "was": 249.99,
    "sizes": [
     "6",
-    "9",
     "9.5"
    ],
    "url": "https://www.sportsshoes.com/product/sau5234/saucony-endorphin-pro-4-men's-running-shoes",
@@ -3726,6 +3813,8 @@
     "4",
     "4.5",
     "5",
+    "5.5",
+    "6",
     "6.5",
     "7",
     "7.5",
@@ -3774,6 +3863,13 @@
    "price": 155.99,
    "was": 249.99,
    "sizes": [
+    "3",
+    "5",
+    "5.5",
+    "6",
+    "7.5",
+    "8",
+    "8.5",
     "9",
     "9.5",
     "10"
@@ -4100,6 +4196,31 @@
    "shop": "SportsShoes",
    "model": "SC Elite v6",
    "name": "SuperComp Elite v6",
+   "colour": "GREY MATTER with NEO FLAME",
+   "gender": "women",
+   "price": 285.19,
+   "was": null,
+   "sizes": [
+    "4",
+    "4.5",
+    "5",
+    "5.5",
+    "6",
+    "6.5",
+    "7",
+    "7.5",
+    "8",
+    "8.5",
+    "9"
+   ],
+   "url": "https://www.sportsshoes.com/product/new696794/new-balance-supercomp-elite-v6-women's-running-shoes---aw26",
+   "image": "https://cdn.sportsshoes.com/product/N/NEW696794/NEW696794_800_1.jpg"
+  },
+  {
+   "shoe": "nb-sc-elite",
+   "shop": "SportsShoes",
+   "model": "SC Elite v6",
+   "name": "SuperComp Elite v6",
    "colour": "Orange",
    "gender": "women",
    "price": 285.19,
@@ -4173,6 +4294,33 @@
    "model": "SC Elite v6",
    "name": "SuperComp Elite v6",
    "colour": "Pink Granite/Field Green",
+   "gender": "men",
+   "price": 279.99,
+   "was": null,
+   "sizes": [
+    "7",
+    "7.5",
+    "8",
+    "8.5",
+    "9",
+    "9.5",
+    "10",
+    "10.5",
+    "11",
+    "11.5",
+    "12",
+    "12.5",
+    "13.5"
+   ],
+   "url": "https://www.sportsshoes.com/product/new696874/new-balance-supercomp-elite-v6-men's-running-shoes",
+   "image": "https://cdn.sportsshoes.com/product/N/NEW696874/NEW696874_800_1.png"
+  },
+  {
+   "shoe": "nb-sc-elite",
+   "shop": "SportsShoes",
+   "model": "SC Elite v6",
+   "name": "SuperComp Elite v6",
+   "colour": "Pink Granite/Field Green",
    "gender": "women",
    "price": 279.99,
    "was": null,
@@ -4197,27 +4345,24 @@
    "shop": "SportsShoes",
    "model": "SC Elite v6",
    "name": "SuperComp Elite v6",
-   "colour": "Pink Granite/Field Green",
+   "colour": "Fresh Air with Alkaline Green",
    "gender": "men",
    "price": 279.99,
    "was": null,
    "sizes": [
-    "7",
     "7.5",
     "8",
     "8.5",
     "9",
     "9.5",
-    "10",
     "10.5",
     "11",
     "11.5",
     "12",
-    "12.5",
     "13.5"
    ],
-   "url": "https://www.sportsshoes.com/product/new696874/new-balance-supercomp-elite-v6-men's-running-shoes",
-   "image": "https://cdn.sportsshoes.com/product/N/NEW696874/NEW696874_800_1.png"
+   "url": "https://www.sportsshoes.com/product/new696740/new-balance-supercomp-elite-v6-men's-running-shoes-(2e-width)---aw26",
+   "image": "https://cdn.sportsshoes.com/product/N/NEW696740/NEW696740_800_1.jpg"
   },
   {
    "shoe": "nb-sc-elite",
@@ -4251,24 +4396,27 @@
    "shop": "SportsShoes",
    "model": "SC Elite v6",
    "name": "SuperComp Elite v6",
-   "colour": "Fresh Air with Alkaline Green",
+   "colour": "SATSUMA ORANGE with DIGITAL MIST",
    "gender": "men",
    "price": 279.99,
    "was": null,
    "sizes": [
+    "6.5",
+    "7",
     "7.5",
     "8",
     "8.5",
     "9",
     "9.5",
+    "10",
     "10.5",
     "11",
     "11.5",
     "12",
-    "13.5"
+    "12.5"
    ],
-   "url": "https://www.sportsshoes.com/product/new696740/new-balance-supercomp-elite-v6-men's-running-shoes-(2e-width)---aw26",
-   "image": "https://cdn.sportsshoes.com/product/N/NEW696740/NEW696740_800_1.jpg"
+   "url": "https://www.sportsshoes.com/product/new696895/new-balance-supercomp-elite-v6-men's-running-shoes---aw26",
+   "image": "https://cdn.sportsshoes.com/product/N/NEW696895/NEW696895_800_1.jpg"
   },
   {
    "shoe": "nb-sc-elite",
@@ -4294,33 +4442,6 @@
    ],
    "url": "https://www.sportsshoes.com/product/new696806/new-balance-supercomp-elite-v6-women's-running-shoes---aw26",
    "image": "https://cdn.sportsshoes.com/product/N/NEW696806/NEW696806_800_1.jpg"
-  },
-  {
-   "shoe": "nb-sc-elite",
-   "shop": "SportsShoes",
-   "model": "SC Elite v6",
-   "name": "SuperComp Elite v6",
-   "colour": "SATSUMA ORANGE with DIGITAL MIST",
-   "gender": "men",
-   "price": 279.99,
-   "was": null,
-   "sizes": [
-    "6.5",
-    "7",
-    "7.5",
-    "8",
-    "8.5",
-    "9",
-    "9.5",
-    "10",
-    "10.5",
-    "11",
-    "11.5",
-    "12",
-    "12.5"
-   ],
-   "url": "https://www.sportsshoes.com/product/new696895/new-balance-supercomp-elite-v6-men's-running-shoes---aw26",
-   "image": "https://cdn.sportsshoes.com/product/N/NEW696895/NEW696895_800_1.jpg"
   },
   {
    "shoe": "nb-sc-elite",
@@ -4390,7 +4511,7 @@
     "6",
     "7"
    ],
-   "url": "https://www.sportsshoes.com/product/new696360/new-balance-fuelcell-supercomp-elite-v5-women's-running-shoes---aw26",
+   "url": "https://www.sportsshoes.com/product/new696360/new-balance-fuelcell-supercomp-elite-v5-women's-running-shoes",
    "image": "https://cdn.sportsshoes.com/product/N/NEW696360/NEW696360_800_1.jpg"
   },
   {
@@ -4416,7 +4537,7 @@
     "12",
     "12.5"
    ],
-   "url": "https://www.sportsshoes.com/product/new696590/new-balance-fuelcell-supercomp-elite-v5-london-edition-men's-running-shoes---aw26",
+   "url": "https://www.sportsshoes.com/product/new696590/new-balance-fuelcell-supercomp-elite-v5-london-edition-men's-running-shoes",
    "image": "https://cdn.sportsshoes.com/product/N/NEW696590/NEW696590_800_6.png"
   },
   {
@@ -4437,7 +4558,7 @@
     "6",
     "9"
    ],
-   "url": "https://www.sportsshoes.com/product/new696601/new-balance-fuelcell-supercomp-elite-v5-london-edition-women's-running-shoes---aw26",
+   "url": "https://www.sportsshoes.com/product/new696601/new-balance-fuelcell-supercomp-elite-v5-london-edition-women's-running-shoes",
    "image": "https://cdn.sportsshoes.com/product/N/NEW696601/NEW696601_800_6.png"
   },
   {
@@ -4608,7 +4729,8 @@
     "3",
     "3.5",
     "4",
-    "6"
+    "6",
+    "7.5"
    ],
    "url": "https://www.sportsshoes.com/product/new696141/new-balance-fuelcell-supercomp-elite-v5-new-york-edition-women's-running-shoes",
    "image": "https://cdn.sportsshoes.com/product/N/NEW696141/NEW696141_800_1.jpg"
@@ -4631,7 +4753,7 @@
     "9",
     "9.5"
    ],
-   "url": "https://www.sportsshoes.com/product/new695999/new-balance-fuelcell-supercomp-elite-v5-men's-running-shoes---aw26",
+   "url": "https://www.sportsshoes.com/product/new695999/new-balance-fuelcell-supercomp-elite-v5-men's-running-shoes",
    "image": "https://cdn.sportsshoes.com/product/N/NEW695999/NEW695999_800_1.jpg"
   },
   {
