@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04T11:15:06+00:00",
+ "checked": "2026-12-04T15:15:05+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -226,7 +226,8 @@
     "10",
     "10.5",
     "11",
-    "11.5"
+    "11.5",
+    "12"
    ],
    "url": "https://top4running.ie/p/adidas-adizero-adios-pro-5-m-kj7040",
    "image": "https://i1.t4s.cz/products/kj7040/adidas-adizero-adios-pro-5-m-1194273-kj70401.png"
@@ -316,7 +317,7 @@
    "was": null,
    "sizes": [
     "8.5",
-    "9"
+    "11.5"
    ],
    "url": "https://top4running.ie/p/adidas-adizero-adios-pro-4-running-shoe-jp6624",
    "image": "https://i1.t4s.cz/products/jp6624/adidas-adizero-adios-pro-4-1073762-jp66241.png"
@@ -399,6 +400,7 @@
    "price": 175.0,
    "was": null,
    "sizes": [
+    "6",
     "6.5"
    ],
    "url": "https://top4running.ie/p/adidas-adizero-adios-pro-4-w-ki4781",
@@ -569,7 +571,8 @@
     "9.5",
     "10",
     "10.5",
-    "11"
+    "11",
+    "11.5"
    ],
    "url": "https://top4running.ie/p/asics-metaspeed-sky-tokyo-1013a162-400",
    "image": "https://i1.t4s.cz/products/1013a162-400/asics-metaspeed-sky-tokyo-1131425-1013a162-4005.png"
@@ -587,8 +590,12 @@
     "4",
     "4.5",
     "5",
+    "6.5",
+    "7.5",
     "8.5",
-    "9"
+    "9",
+    "9.5",
+    "11.5"
    ],
    "url": "https://top4running.ie/p/asics-metaspeed-sky-tokyo-1013a162-300",
    "image": "https://i1.t4s.cz/products/1013a162-300/asics-metaspeed-sky-tokyo-ekiden-1035106-1013a162-3005.png"
@@ -609,11 +616,13 @@
     "5.5",
     "7",
     "7.5",
+    "8",
     "8.5",
     "9",
     "9.5",
     "10",
-    "10.5"
+    "10.5",
+    "11"
    ],
    "url": "https://top4running.ie/p/asics-metaspeed-edge-tokyo-1013a163-400",
    "image": "https://i1.t4s.cz/products/1013a163-400/asics-metaspeed-edge-tokyo-1130377-1013a163-4005.png"
@@ -631,6 +640,7 @@
     "3.5",
     "5",
     "10",
+    "10.5",
     "11"
    ],
    "url": "https://top4running.ie/p/asics-metaspeed-edge-tokyo-1013a163-101",
@@ -1629,6 +1639,7 @@
    "price": 191.7,
    "was": null,
    "sizes": [
+    "7.5",
     "8",
     "8.5",
     "9",
@@ -2186,7 +2197,8 @@
    "sizes": [
     "7.5",
     "8",
-    "8.5"
+    "8.5",
+    "9"
    ],
    "url": "https://top4running.ie/p/new-balance-fuelcell-supercomp-elite-v5-running-shoe-mrcelld5-mrcelld5",
    "image": "https://i1.t4s.cz/products/mrcelld5-mrcelld5/new-balance-fuelcell-supercomp-elite-v5-986346-mrcelld5-mrcelld5.png"
@@ -2399,7 +2411,9 @@
    "price": 220.2,
    "was": null,
    "sizes": [
+    "5.5",
     "7.5",
+    "8.5",
     "11.5"
    ],
    "url": "https://top4running.ie/p/on-running-cloudboom-strike-2-3ug30055076",
@@ -2416,9 +2430,11 @@
    "was": null,
    "sizes": [
     "4.5",
+    "8",
     "8.5",
     "9",
     "9.5",
+    "10.5",
     "11.5",
     "12"
    ],
@@ -2441,8 +2457,7 @@
     "9",
     "10",
     "10.5",
-    "11",
-    "11.5"
+    "11"
    ],
    "url": "https://top4running.ie/p/on-running-cloudboom-strike-2-ls-3ug30025363",
    "image": "https://i1.t4s.cz/products/3ug30025363/on-running-cloudboom-strike-2-ls-1148872-3ug300253631.png"
@@ -2475,7 +2490,8 @@
    "price": 207.6,
    "was": null,
    "sizes": [
-    "7"
+    "7",
+    "12"
    ],
    "url": "https://top4running.ie/p/on-running-cloudboom-strike-2-3ug30052929",
    "image": "https://i1.t4s.cz/products/3ug30052929/on-running-cloudboom-strike-2-1148862-3ug300529291.png"
