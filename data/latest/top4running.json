@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-05T19:15:06+00:00",
+ "checked": "2026-12-06T07:15:07+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -8,7 +8,7 @@
    "name": "Nike Alphafly 3",
    "colour": "",
    "gender": "women",
-   "price": 214.4,
+   "price": 211.2,
    "was": null,
    "sizes": [
     "3.5",
@@ -291,7 +291,6 @@
    "was": null,
    "sizes": [
     "7.5",
-    "9.5",
     "11.5"
    ],
    "url": "https://top4running.ie/p/adidas-adizero-adios-pro-4-running-shoe-js2579",
@@ -474,7 +473,7 @@
    "name": "adidas Adizero Adios Pro 4",
    "colour": "blue",
    "gender": "women",
-   "price": 175.0,
+   "price": 200.0,
    "was": null,
    "sizes": [
     "5",
@@ -615,15 +614,14 @@
    "name": "ASICS Metaspeed Sky Tokyo",
    "colour": "green",
    "gender": "men",
-   "price": 198.4,
+   "price": 194.4,
    "was": null,
    "sizes": [
     "4",
     "4.5",
     "5",
     "6.5",
-    "9",
-    "9.5"
+    "9"
    ],
    "url": "https://top4running.ie/p/asics-metaspeed-sky-tokyo-1013a162-300",
    "image": "https://i1.t4s.cz/products/1013a162-300/asics-metaspeed-sky-tokyo-ekiden-1035106-1013a162-3005.png"
@@ -635,7 +633,7 @@
    "name": "ASICS Metaspeed Edge Tokyo",
    "colour": "blue",
    "gender": "men",
-   "price": 207.5,
+   "price": 203.4,
    "was": null,
    "sizes": [
     "3.5",
@@ -661,7 +659,7 @@
    "name": "ASICS Metaspeed Edge Tokyo",
    "colour": "white",
    "gender": "men",
-   "price": 243.0,
+   "price": 238.1,
    "was": null,
    "sizes": [
     "3.5",
@@ -680,7 +678,7 @@
    "name": "ASICS Metaspeed Edge Tokyo",
    "colour": "green",
    "gender": "men",
-   "price": 202.5,
+   "price": 206.6,
    "was": null,
    "sizes": [
     "4.5",
@@ -824,7 +822,7 @@
    "name": "Nike Vaporfly 4",
    "colour": "",
    "gender": "men",
-   "price": 198.4,
+   "price": 194.4,
    "was": null,
    "sizes": [
     "7",
@@ -914,7 +912,7 @@
    "name": "Puma Deviate Nitro Elite 4",
    "colour": "red",
    "gender": "men",
-   "price": 199.2,
+   "price": 195.2,
    "was": null,
    "sizes": [
     "8.5",
@@ -932,7 +930,7 @@
    "name": "Puma Deviate Nitro Elite 4",
    "colour": "white",
    "gender": "men",
-   "price": 204.2,
+   "price": 211.6,
    "was": null,
    "sizes": [
     "10",
@@ -1323,7 +1321,6 @@
    "price": 234.3,
    "was": null,
    "sizes": [
-    "10",
     "10.5"
    ],
    "url": "https://top4running.ie/p/puma-fast-r-nitro-elite-3-st-313615-01",
@@ -1703,9 +1700,28 @@
    "shop": "Top4Running",
    "model": "Endorphin Pro 5",
    "name": "Saucony Endorphin Pro 5",
+   "colour": "black",
+   "gender": "men",
+   "price": 200.4,
+   "was": null,
+   "sizes": [
+    "7.5",
+    "8.5",
+    "9",
+    "9.5",
+    "10"
+   ],
+   "url": "https://top4running.ie/p/saucony-endorphin-pro-5-s21064-130",
+   "image": "https://i1.t4s.cz/products/s21064-130/saucony-endorphin-pro-5-1084708-s21064-1301.png"
+  },
+  {
+   "shoe": "saucony-endorphin",
+   "shop": "Top4Running",
+   "model": "Endorphin Pro 5",
+   "name": "Saucony Endorphin Pro 5",
    "colour": "white",
    "gender": "men",
-   "price": 195.5,
+   "price": 194.4,
    "was": null,
    "sizes": [
     "8",
@@ -1757,25 +1773,6 @@
    ],
    "url": "https://top4running.ie/p/saucony-endorphin-pro-5-s101360-1001",
    "image": "https://i1.t4s.cz/products/s101360-1001/saucony-endorphin-pro-5-1193431-s101360-10011.png"
-  },
-  {
-   "shoe": "saucony-endorphin",
-   "shop": "Top4Running",
-   "model": "Endorphin Pro 5",
-   "name": "Saucony Endorphin Pro 5",
-   "colour": "black",
-   "gender": "men",
-   "price": 204.5,
-   "was": null,
-   "sizes": [
-    "7.5",
-    "8.5",
-    "9",
-    "9.5",
-    "10"
-   ],
-   "url": "https://top4running.ie/p/saucony-endorphin-pro-5-s21064-130",
-   "image": "https://i1.t4s.cz/products/s21064-130/saucony-endorphin-pro-5-1084708-s21064-1301.png"
   },
   {
    "shoe": "saucony-endorphin",
@@ -1850,7 +1847,7 @@
    "name": "Saucony Endorphin Pro 5",
    "colour": "black",
    "gender": "women",
-   "price": 234.1,
+   "price": 229.5,
    "was": null,
    "sizes": [
     "4",
@@ -2154,7 +2151,7 @@
    "name": "New Balance SuperComp Elite v6",
    "colour": "yellow",
    "gender": "men",
-   "price": 280.0,
+   "price": 266.0,
    "was": null,
    "sizes": [
     "7"
@@ -2239,7 +2236,7 @@
    "name": "New Balance FuelCell SuperComp Elite v5",
    "colour": "blue",
    "gender": "men",
-   "price": 184.8,
+   "price": 182.0,
    "was": null,
    "sizes": [
     "7",
@@ -2260,7 +2257,7 @@
    "name": "New Balance FuelCell SuperComp Elite v5",
    "colour": "white",
    "gender": "men",
-   "price": 162.4,
+   "price": 159.2,
    "was": null,
    "sizes": [
     "7.5",
@@ -2476,7 +2473,7 @@
    "name": "shoes On Running Cloudboom Strike 2",
    "colour": "white",
    "gender": "men",
-   "price": 215.8,
+   "price": 212.5,
    "was": null,
    "sizes": [
     "5.5",
@@ -2494,7 +2491,7 @@
    "name": "shoes On Running Cloudboom Strike 2",
    "colour": "green",
    "gender": "men",
-   "price": 224.9,
+   "price": 220.4,
    "was": null,
    "sizes": [
     "4.5",
@@ -2537,7 +2534,7 @@
    "name": "shoes On Running Cloudboom Strike",
    "colour": "",
    "gender": "men",
-   "price": 201.7,
+   "price": 197.7,
    "was": null,
    "sizes": [
     "8.5",
@@ -2605,7 +2602,7 @@
    "name": "shoes On Running Cloudboom Strike LightSpray",
    "colour": "white",
    "gender": "men",
-   "price": 250.8,
+   "price": 245.8,
    "was": null,
    "sizes": [
     "6",
