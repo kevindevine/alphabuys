@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-06T11:15:07+00:00",
+ "checked": "2026-12-06T15:15:06+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -132,11 +132,9 @@
    "name": "Nike Alphafly 3",
    "colour": "pink",
    "gender": "men",
-   "price": 245.9,
+   "price": 319.99,
    "was": null,
-   "sizes": [
-    "8"
-   ],
+   "sizes": [],
    "url": "https://top4running.ie/p/nike-air-zoom-alphafly-next-3-ek-running-shoe-hj7041-600",
    "image": "https://i1.t4s.cz/products/hj7041-600/nike-alphafly-3-eliud-kipchoge-1016106-hj7041-6003.png"
   },
@@ -166,8 +164,7 @@
    "price": 223.9,
    "was": null,
    "sizes": [
-    "3.5",
-    "5"
+    "3.5"
    ],
    "url": "https://top4running.ie/p/nike-air-zoom-alphafly-next-3-running-shoe-women-im6365-600",
    "image": "https://i1.t4s.cz/products/im6365-600/nike-alphafly-3-eliud-kipchoge-1016112-im6365-6003.png"
@@ -2478,7 +2475,6 @@
    "sizes": [
     "5.5",
     "7.5",
-    "8.5",
     "11.5"
    ],
    "url": "https://top4running.ie/p/on-running-cloudboom-strike-2-3ug30055076",
