@@ -1,27 +1,6 @@
 {
- "checked": "2026-12-06T07:52:25+00:00",
+ "checked": "2026-12-06T18:00:48+00:00",
  "offers": [
-  {
-   "shoe": "alphafly",
-   "shop": "Elverys",
-   "model": "Alphafly 3",
-   "name": "Nike Alphafly 3 Womens Road Racing Shoes",
-   "colour": "pink",
-   "gender": "women",
-   "price": 248.0,
-   "was": 310.0,
-   "sizes": [
-    "5",
-    "5.5",
-    "6",
-    "6.5",
-    "7",
-    "7.5",
-    "8"
-   ],
-   "url": "https://www.elverys.ie/products/nike-alphafly-3-womens-pink-1175564",
-   "image": "https://cdn.shopify.com/s/files/1/0841/2109/2412/files/C1-1175564-636Wx636H.jpg?v=1781525537"
-  },
   {
    "shoe": "alphafly",
    "shop": "Elverys",
@@ -71,6 +50,42 @@
    "image": "https://cdn.shopify.com/s/files/1/0841/2109/2412/files/C1-1170155-636Wx636H.jpg?v=1765906525"
   },
   {
+   "shoe": "alphafly",
+   "shop": "Elverys",
+   "model": "Alphafly 3",
+   "name": "Nike Alphafly 3 Womens Road Racing Shoes",
+   "colour": "pink",
+   "gender": "women",
+   "price": 248.0,
+   "was": 310.0,
+   "sizes": [
+    "5",
+    "5.5",
+    "6",
+    "6.5",
+    "7",
+    "7.5",
+    "8"
+   ],
+   "url": "https://www.elverys.ie/products/nike-alphafly-3-womens-pink-1175564",
+   "image": "https://cdn.shopify.com/s/files/1/0841/2109/2412/files/C1-1175564-636Wx636H.jpg?v=1781525537"
+  },
+  {
+   "shoe": "adios-pro",
+   "shop": "Elverys",
+   "model": "Adios Pro 4",
+   "name": "adidas Adizero Adios Pro 4 Mens Running Shoes",
+   "colour": "black",
+   "gender": "men",
+   "price": 150.0,
+   "was": 250.0,
+   "sizes": [
+    "6"
+   ],
+   "url": "https://www.elverys.ie/products/adidas-adizero-adios-pro-4-mens-black-1170137",
+   "image": "https://cdn.shopify.com/s/files/1/0841/2109/2412/files/C1-1170137-636Wx636H.jpg?v=1765819849"
+  },
+  {
    "shoe": "adios-pro",
    "shop": "Elverys",
    "model": "Adios Pro 4",
@@ -98,16 +113,17 @@
    "shoe": "adios-pro",
    "shop": "Elverys",
    "model": "Adios Pro 4",
-   "name": "adidas Adizero Adios Pro 4 Mens Running Shoes",
-   "colour": "black",
-   "gender": "men",
+   "name": "adidas Adizero Adios Pro 4 Womens Lightweight Running Shoes",
+   "colour": "white",
+   "gender": "women",
    "price": 150.0,
    "was": 250.0,
    "sizes": [
+    "4",
     "6"
    ],
-   "url": "https://www.elverys.ie/products/adidas-adizero-adios-pro-4-mens-black-1170137",
-   "image": "https://cdn.shopify.com/s/files/1/0841/2109/2412/files/C1-1170137-636Wx636H.jpg?v=1765819849"
+   "url": "https://www.elverys.ie/products/adidas-adizero-adios-pro-4-womens-white-1170122",
+   "image": "https://cdn.shopify.com/s/files/1/0841/2109/2412/files/C1-1170122-636Wx636H.jpg?v=1765819874"
   },
   {
    "shoe": "adios-pro",
@@ -123,22 +139,6 @@
    ],
    "url": "https://www.elverys.ie/products/adidas-adizero-adios-pro-4-mens-white-1170136",
    "image": "https://cdn.shopify.com/s/files/1/0841/2109/2412/files/C1-1170136-636Wx636H.jpg?v=1765819855"
-  },
-  {
-   "shoe": "adios-pro",
-   "shop": "Elverys",
-   "model": "Adios Pro 4",
-   "name": "adidas Adizero Adios Pro 4 Womens Lightweight Running Shoes",
-   "colour": "white",
-   "gender": "women",
-   "price": 150.0,
-   "was": 250.0,
-   "sizes": [
-    "4",
-    "6"
-   ],
-   "url": "https://www.elverys.ie/products/adidas-adizero-adios-pro-4-womens-white-1170122",
-   "image": "https://cdn.shopify.com/s/files/1/0841/2109/2412/files/C1-1170122-636Wx636H.jpg?v=1765819874"
   },
   {
    "shoe": "vaporfly",
@@ -197,23 +197,20 @@
    "shoe": "puma-elite",
    "shop": "Elverys",
    "model": "Deviate Nitro Elite 4",
-   "name": "Puma x Hyrox Deviate Nitro Elite 4 Mens Running Shoes",
-   "colour": "grn",
+   "name": "Puma Deviate Nitro Elite 4 Mens Road Running Shoes",
+   "colour": "green",
    "gender": "men",
-   "price": 200.0,
-   "was": 250.0,
+   "price": 250.0,
+   "was": null,
    "sizes": [
-    "7",
     "8",
     "9",
     "9.5",
     "10",
-    "10.5",
-    "11",
-    "12"
+    "11"
    ],
-   "url": "https://www.elverys.ie/products/puma-deviate-nitro-elite-4-hyrox-men-grn-1175603",
-   "image": "https://cdn.shopify.com/s/files/1/0841/2109/2412/files/C1-1175603-636Wx636H.jpg?v=1782212646"
+   "url": "https://www.elverys.ie/products/puma-deviate-nitro-elite-4-mens-green-1175604",
+   "image": "https://cdn.shopify.com/s/files/1/0841/2109/2412/files/C1-1175604-636Wx636H.jpg?v=1790942168"
   },
   {
    "shoe": "puma-elite",
@@ -234,6 +231,28 @@
    ],
    "url": "https://www.elverys.ie/products/puma-deviate-nitro-elite-4-womens-purple-1175624",
    "image": "https://cdn.shopify.com/s/files/1/0841/2109/2412/files/C1-1175624-636Wx636H.jpg?v=1786374727"
+  },
+  {
+   "shoe": "puma-elite",
+   "shop": "Elverys",
+   "model": "Deviate Nitro Elite 4",
+   "name": "Puma x Hyrox Deviate Nitro Elite 4 Mens Running Shoes",
+   "colour": "grn",
+   "gender": "men",
+   "price": 200.0,
+   "was": 250.0,
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "9.5",
+    "10",
+    "10.5",
+    "11",
+    "12"
+   ],
+   "url": "https://www.elverys.ie/products/puma-deviate-nitro-elite-4-hyrox-men-grn-1175603",
+   "image": "https://cdn.shopify.com/s/files/1/0841/2109/2412/files/C1-1175603-636Wx636H.jpg?v=1782212646"
   },
   {
    "shoe": "puma-elite",
@@ -277,21 +296,22 @@
   {
    "shoe": "puma-elite",
    "shop": "Elverys",
-   "model": "Deviate Nitro Elite 4",
-   "name": "Puma Deviate Nitro Elite 4 Mens Road Running Shoes",
+   "model": "Fast-R Nitro Elite 3",
+   "name": "Puma Fast-R Nitro Elite 3 Mens Max-Cushion Running Shoes",
    "colour": "green",
    "gender": "men",
-   "price": 250.0,
+   "price": 300.0,
    "was": null,
    "sizes": [
-    "8",
-    "9",
+    "7.5",
+    "8.5",
     "9.5",
     "10",
+    "10.5",
     "11"
    ],
-   "url": "https://www.elverys.ie/products/puma-deviate-nitro-elite-4-mens-green-1175604",
-   "image": "https://cdn.shopify.com/s/files/1/0841/2109/2412/files/C1-1175604-636Wx636H.jpg?v=1790942168"
+   "url": "https://www.elverys.ie/products/puma-fastr-nitro-elite-3-mens-green-1175601",
+   "image": "https://cdn.shopify.com/s/files/1/0841/2109/2412/files/C1-1175601-636Wx636H.jpg?v=1788188412"
   },
   {
    "shoe": "puma-elite",
@@ -314,26 +334,6 @@
    ],
    "url": "https://www.elverys.ie/products/puma-fastr-nitro-elite-3-womens-green-1175623",
    "image": "https://cdn.shopify.com/s/files/1/0841/2109/2412/files/C1-1175623-636Wx636H.jpg?v=1788188424"
-  },
-  {
-   "shoe": "puma-elite",
-   "shop": "Elverys",
-   "model": "Fast-R Nitro Elite 3",
-   "name": "Puma Fast-R Nitro Elite 3 Mens Max-Cushion Running Shoes",
-   "colour": "green",
-   "gender": "men",
-   "price": 300.0,
-   "was": null,
-   "sizes": [
-    "7.5",
-    "8.5",
-    "9.5",
-    "10",
-    "10.5",
-    "11"
-   ],
-   "url": "https://www.elverys.ie/products/puma-fastr-nitro-elite-3-mens-green-1175601",
-   "image": "https://cdn.shopify.com/s/files/1/0841/2109/2412/files/C1-1175601-636Wx636H.jpg?v=1788188412"
   },
   {
    "shoe": "puma-elite",
@@ -437,24 +437,6 @@
    "shoe": "hoka-rocket-x",
    "shop": "Elverys",
    "model": "Rocket X 3",
-   "name": "HOKA Rocket X 3 Adults Running Shoes",
-   "colour": "white",
-   "gender": "men",
-   "price": 250.0,
-   "was": null,
-   "sizes": [
-    "8",
-    "9",
-    "10",
-    "11"
-   ],
-   "url": "https://www.elverys.ie/products/hoka-u-rocket-x-3-mens-frost-lime-white-1175474",
-   "image": "https://cdn.shopify.com/s/files/1/0841/2109/2412/files/C1-1175474-636Wx636H.jpg?v=1782915390"
-  },
-  {
-   "shoe": "hoka-rocket-x",
-   "shop": "Elverys",
-   "model": "Rocket X 3",
    "name": "HOKA Rocket X 3 Adults Cushioned Race Ready Running Shoes",
    "colour": "neon",
    "gender": "men",
@@ -488,20 +470,22 @@
    "image": "https://cdn.shopify.com/s/files/1/0841/2109/2412/files/C1-1169784-636Wx636H.jpg?v=1768302032"
   },
   {
-   "shoe": "brooks-hyperion-elite",
+   "shoe": "hoka-rocket-x",
    "shop": "Elverys",
-   "model": "Hyperion Elite 5",
-   "name": "Brooks Hyperion Elite 5 Mens Road Running Shoes",
-   "colour": "blue",
+   "model": "Rocket X 3",
+   "name": "HOKA Rocket X 3 Adults Running Shoes",
+   "colour": "white",
    "gender": "men",
-   "price": 165.0,
-   "was": 275.0,
+   "price": 250.0,
+   "was": null,
    "sizes": [
     "8",
-    "9"
+    "9",
+    "10",
+    "11"
    ],
-   "url": "https://www.elverys.ie/products/brooks-mens-hyperion-elite-5-blue-1169279",
-   "image": "https://cdn.shopify.com/s/files/1/0841/2109/2412/files/C1-1169279-636Wx636H.jpg?v=1767887736"
+   "url": "https://www.elverys.ie/products/hoka-u-rocket-x-3-mens-frost-lime-white-1175474",
+   "image": "https://cdn.shopify.com/s/files/1/0841/2109/2412/files/C1-1175474-636Wx636H.jpg?v=1782915390"
   },
   {
    "shoe": "brooks-hyperion-elite",
@@ -523,6 +507,22 @@
    ],
    "url": "https://www.elverys.ie/products/brooks-hyperion-elite-6-mens-red-1174978",
    "image": "https://cdn.shopify.com/s/files/1/0841/2109/2412/files/C1-1174978-636Wx636H.jpg?v=1781536088"
+  },
+  {
+   "shoe": "brooks-hyperion-elite",
+   "shop": "Elverys",
+   "model": "Hyperion Elite 5",
+   "name": "Brooks Hyperion Elite 5 Mens Road Running Shoes",
+   "colour": "blue",
+   "gender": "men",
+   "price": 165.0,
+   "was": 275.0,
+   "sizes": [
+    "8",
+    "9"
+   ],
+   "url": "https://www.elverys.ie/products/brooks-mens-hyperion-elite-5-blue-1169279",
+   "image": "https://cdn.shopify.com/s/files/1/0841/2109/2412/files/C1-1169279-636Wx636H.jpg?v=1767887736"
   },
   {
    "shoe": "brooks-hyperion-elite",
