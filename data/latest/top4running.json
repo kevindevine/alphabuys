@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-07T07:15:22+00:00",
+ "checked": "2026-12-07T11:15:04+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -130,21 +130,6 @@
    "shop": "Top4Running",
    "model": "Alphafly 3",
    "name": "Nike Alphafly 3",
-   "colour": "yellow",
-   "gender": "men",
-   "price": 221.3,
-   "was": null,
-   "sizes": [
-    "9.5"
-   ],
-   "url": "https://top4running.ie/p/nike-alphafly-3-running-shoe-fd8311-800",
-   "image": "https://i1.t4s.cz/products/fd8311-800/nike-alphafly-3-1063105-fd8311-8003.png"
-  },
-  {
-   "shoe": "alphafly",
-   "shop": "Top4Running",
-   "model": "Alphafly 3",
-   "name": "Nike Alphafly 3",
    "colour": "pink",
    "gender": "women",
    "price": 223.9,
@@ -154,6 +139,21 @@
    ],
    "url": "https://top4running.ie/p/nike-air-zoom-alphafly-next-3-running-shoe-women-im6365-600",
    "image": "https://i1.t4s.cz/products/im6365-600/nike-alphafly-3-eliud-kipchoge-1016112-im6365-6003.png"
+  },
+  {
+   "shoe": "alphafly",
+   "shop": "Top4Running",
+   "model": "Alphafly 3",
+   "name": "Nike Alphafly 3",
+   "colour": "yellow",
+   "gender": "men",
+   "price": 221.3,
+   "was": null,
+   "sizes": [
+    "9.5"
+   ],
+   "url": "https://top4running.ie/p/nike-alphafly-3-running-shoe-fd8311-800",
+   "image": "https://i1.t4s.cz/products/fd8311-800/nike-alphafly-3-1063105-fd8311-8003.png"
   },
   {
    "shoe": "alphafly",
@@ -2116,7 +2116,7 @@
    "name": "New Balance SuperComp Elite v6",
    "colour": "yellow",
    "gender": "men",
-   "price": 266.0,
+   "price": 280.0,
    "was": null,
    "sizes": [
     "7"
@@ -2695,7 +2695,7 @@
    "name": "Brooks Hyperion Elite 5",
    "colour": "yellow",
    "gender": "men",
-   "price": 164.9,
+   "price": 137.9,
    "was": null,
    "sizes": [
     "4",
