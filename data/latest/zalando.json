@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-06T18:00:48+00:00",
+ "checked": "2026-12-07T00:25:06+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -518,6 +518,7 @@
    "price": 250.0,
    "was": null,
    "sizes": [
+    "3.5",
     "4",
     "5.5"
    ],
@@ -588,7 +589,8 @@
    "price": 250.0,
    "was": null,
    "sizes": [
-    "8"
+    "8",
+    "11.5"
    ],
    "url": "https://www.zalando.ie/adidas-performance-adizero-adios-pro-4-road-running-shoes-sandrich-purplegold-coloured-metallic-ad542a5rt-b11.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/c6a7b41a877941daad38f673952acbd5/eec929b614b34933b234c0fde5589ddc.jpg?imwidth=400&filter=packshot"
@@ -986,7 +988,6 @@
     "5.5",
     "6",
     "7",
-    "7.5",
     "8",
     "8.5"
    ],
@@ -1208,28 +1209,6 @@
    "shop": "Zalando",
    "model": "Endorphin Elite 3",
    "name": "Endorphin Elite 3 Unisex",
-   "colour": "white/eggplant",
-   "gender": "men",
-   "price": 271.95,
-   "was": 320.0,
-   "sizes": [
-    "3",
-    "5.5",
-    "7.5",
-    "9",
-    "9.5",
-    "10",
-    "12",
-    "13"
-   ],
-   "url": "https://www.zalando.ie/saucony-endorphin-elite-3-unisex-road-running-shoes-whiteeggplant-s2344a00e-a11.html",
-   "image": "https://img01.ztat.net/article/spp-media-p1/948c80ecea874cfda7906db0bf4d5f3e/aec8b51bc5e54dbba7802b995252c9e7.jpg?imwidth=400&filter=packshot"
-  },
-  {
-   "shoe": "saucony-endorphin",
-   "shop": "Zalando",
-   "model": "Endorphin Elite 3",
-   "name": "Endorphin Elite 3 Unisex",
    "colour": "vizired",
    "gender": "men",
    "price": 239.95,
@@ -1266,6 +1245,27 @@
    ],
    "url": "https://www.zalando.ie/saucony-endorphin-elite-unisex-road-running-shoes-whitemulti-s2344a00e-a13.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/f7bcc531bbc14b1c8cf5a0349c64391e/9a338fb64cb446ef80256c78e6a001b2.jpg?imwidth=400&filter=packshot"
+  },
+  {
+   "shoe": "saucony-endorphin",
+   "shop": "Zalando",
+   "model": "Endorphin Elite 3",
+   "name": "Endorphin Elite 3 Unisex",
+   "colour": "white/eggplant",
+   "gender": "men",
+   "price": 271.95,
+   "was": 320.0,
+   "sizes": [
+    "3",
+    "5.5",
+    "7.5",
+    "9",
+    "9.5",
+    "12",
+    "13"
+   ],
+   "url": "https://www.zalando.ie/saucony-endorphin-elite-3-unisex-road-running-shoes-whiteeggplant-s2344a00e-a11.html",
+   "image": "https://img01.ztat.net/article/spp-media-p1/948c80ecea874cfda7906db0bf4d5f3e/aec8b51bc5e54dbba7802b995252c9e7.jpg?imwidth=400&filter=packshot"
   },
   {
    "shoe": "saucony-endorphin",
@@ -1457,8 +1457,7 @@
     "4.5",
     "5",
     "6",
-    "6.5",
-    "8"
+    "6.5"
    ],
    "url": "https://www.zalando.ie/saucony-endorphin-pro-5-road-running-shoes-vizired-s2341a09w-g11.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/af005f9f9ab140b6a3015f48a5c0dc27/cd38ac1a732744e3aae40e6cacc6ef2b.jpg?imwidth=400&filter=packshot"
@@ -1671,8 +1670,7 @@
     "8.5",
     "9.5",
     "11.5",
-    "12.5",
-    "13.5"
+    "12.5"
    ],
    "url": "https://www.zalando.ie/hoka-rocket-x-3-unisex-road-running-shoes-frostelectric-lime-h1x44a00e-a12.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/a6b6e4db0a60467489bc0e74f9604b3b/89daabd4190a48eeb6f0082d63fb1f4f.jpg?imwidth=400&filter=packshot"
@@ -1717,7 +1715,6 @@
     "5",
     "6",
     "7",
-    "7.5",
     "8",
     "11.5",
     "12"
