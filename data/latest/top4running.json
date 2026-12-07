@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-07T11:15:04+00:00",
+ "checked": "2026-12-07T15:25:24+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -130,21 +130,6 @@
    "shop": "Top4Running",
    "model": "Alphafly 3",
    "name": "Nike Alphafly 3",
-   "colour": "pink",
-   "gender": "women",
-   "price": 223.9,
-   "was": null,
-   "sizes": [
-    "3.5"
-   ],
-   "url": "https://top4running.ie/p/nike-air-zoom-alphafly-next-3-running-shoe-women-im6365-600",
-   "image": "https://i1.t4s.cz/products/im6365-600/nike-alphafly-3-eliud-kipchoge-1016112-im6365-6003.png"
-  },
-  {
-   "shoe": "alphafly",
-   "shop": "Top4Running",
-   "model": "Alphafly 3",
-   "name": "Nike Alphafly 3",
    "colour": "yellow",
    "gender": "men",
    "price": 221.3,
@@ -154,6 +139,21 @@
    ],
    "url": "https://top4running.ie/p/nike-alphafly-3-running-shoe-fd8311-800",
    "image": "https://i1.t4s.cz/products/fd8311-800/nike-alphafly-3-1063105-fd8311-8003.png"
+  },
+  {
+   "shoe": "alphafly",
+   "shop": "Top4Running",
+   "model": "Alphafly 3",
+   "name": "Nike Alphafly 3",
+   "colour": "pink",
+   "gender": "women",
+   "price": 223.9,
+   "was": null,
+   "sizes": [
+    "3.5"
+   ],
+   "url": "https://top4running.ie/p/nike-air-zoom-alphafly-next-3-running-shoe-women-im6365-600",
+   "image": "https://i1.t4s.cz/products/im6365-600/nike-alphafly-3-eliud-kipchoge-1016112-im6365-6003.png"
   },
   {
    "shoe": "alphafly",
@@ -267,22 +267,6 @@
   {
    "shoe": "adios-pro",
    "shop": "Top4Running",
-   "model": "Adios Pro 4",
-   "name": "adidas Adizero Adios Pro 4",
-   "colour": "blue",
-   "gender": "men",
-   "price": 177.5,
-   "was": null,
-   "sizes": [
-    "7.5",
-    "11.5"
-   ],
-   "url": "https://top4running.ie/p/adidas-adizero-adios-pro-4-running-shoe-js2579",
-   "image": "https://i1.t4s.cz/products/js2579/adidas-adizero-adios-pro-4-1054720-js25791.png"
-  },
-  {
-   "shoe": "adios-pro",
-   "shop": "Top4Running",
    "model": "Adios Pro 5",
    "name": "adidas Adizero Adios Pro 5",
    "colour": "pink",
@@ -304,6 +288,22 @@
    ],
    "url": "https://top4running.ie/p/adidas-adizero-adios-pro-5-w-ki8293",
    "image": "https://i1.t4s.cz/products/ki8293/adidas-adizero-adios-pro-5-w-1184088-ki82931.png"
+  },
+  {
+   "shoe": "adios-pro",
+   "shop": "Top4Running",
+   "model": "Adios Pro 4",
+   "name": "adidas Adizero Adios Pro 4",
+   "colour": "blue",
+   "gender": "men",
+   "price": 177.5,
+   "was": null,
+   "sizes": [
+    "7.5",
+    "11.5"
+   ],
+   "url": "https://top4running.ie/p/adidas-adizero-adios-pro-4-running-shoe-js2579",
+   "image": "https://i1.t4s.cz/products/js2579/adidas-adizero-adios-pro-4-1054720-js25791.png"
   },
   {
    "shoe": "adios-pro",
@@ -378,8 +378,7 @@
    "price": 175.0,
    "was": null,
    "sizes": [
-    "6",
-    "6.5"
+    "6"
    ],
    "url": "https://top4running.ie/p/adidas-adizero-adios-pro-4-w-ki4781",
    "image": "https://i1.t4s.cz/products/ki4781/adidas-adizero-adios-pro-4-w-1138869-ki47811.png"
@@ -603,7 +602,8 @@
    "sizes": [
     "4",
     "4.5",
-    "5"
+    "5",
+    "8.5"
    ],
    "url": "https://top4running.ie/p/asics-metaspeed-sky-tokyo-1013a162-300",
    "image": "https://i1.t4s.cz/products/1013a162-300/asics-metaspeed-sky-tokyo-ekiden-1035106-1013a162-3005.png"
@@ -777,7 +777,8 @@
    "price": 182.0,
    "was": null,
    "sizes": [
-    "4.5"
+    "4.5",
+    "5.5"
    ],
    "url": "https://top4running.ie/p/nike-vaporfly-4-running-shoe-women-hf6412-800",
    "image": "https://i1.t4s.cz/products/hf6412-800/nike-vaporfly-4-1071048-hf6412-8003.png"
@@ -935,27 +936,6 @@
    "model": "Deviate Nitro Elite 4",
    "name": "Puma Deviate Nitro Elite 4",
    "colour": "black",
-   "gender": "women",
-   "price": 194.9,
-   "was": null,
-   "sizes": [
-    "5",
-    "5.5",
-    "6",
-    "6.5",
-    "7",
-    "7.5",
-    "8"
-   ],
-   "url": "https://top4running.ie/p/puma-deviate-nitro-elite-4-saysky-wns-313943-01",
-   "image": "https://i1.t4s.cz/products/313943-01/puma-deviate-nitro-elite-4-saysky-wns-1159423-313943-011.png"
-  },
-  {
-   "shoe": "puma-elite",
-   "shop": "Top4Running",
-   "model": "Deviate Nitro Elite 4",
-   "name": "Puma Deviate Nitro Elite 4",
-   "colour": "black",
    "gender": "men",
    "price": 220.9,
    "was": null,
@@ -973,6 +953,27 @@
    ],
    "url": "https://top4running.ie/p/puma-deviate-nitro-elite-4-saysky-313942-01",
    "image": "https://i1.t4s.cz/products/313942-01/puma-deviate-nitro-elite-4-saysky-1159417-313942-011.png"
+  },
+  {
+   "shoe": "puma-elite",
+   "shop": "Top4Running",
+   "model": "Deviate Nitro Elite 4",
+   "name": "Puma Deviate Nitro Elite 4",
+   "colour": "black",
+   "gender": "women",
+   "price": 194.9,
+   "was": null,
+   "sizes": [
+    "5",
+    "5.5",
+    "6",
+    "6.5",
+    "7",
+    "7.5",
+    "8"
+   ],
+   "url": "https://top4running.ie/p/puma-deviate-nitro-elite-4-saysky-wns-313943-01",
+   "image": "https://i1.t4s.cz/products/313943-01/puma-deviate-nitro-elite-4-saysky-wns-1159423-313943-011.png"
   },
   {
    "shoe": "puma-elite",
@@ -1444,6 +1445,7 @@
    "sizes": [
     "5",
     "6",
+    "7",
     "7.5",
     "8",
     "8.5",
@@ -1973,8 +1975,7 @@
     "6",
     "6.5",
     "7",
-    "7.5",
-    "8.5"
+    "7.5"
    ],
    "url": "https://top4running.ie/p/saucony-endorphin-pro-5-s101308-1003",
    "image": "https://i1.t4s.cz/products/s101308-1003/saucony-endorphin-pro-5-1194323-s101308-10031.png"
@@ -2236,28 +2237,6 @@
   {
    "shoe": "nb-sc-elite",
    "shop": "Top4Running",
-   "model": "SC Elite v5",
-   "name": "New Balance FuelCell SuperComp Elite v5",
-   "colour": "orange",
-   "gender": "women",
-   "price": 184.8,
-   "was": null,
-   "sizes": [
-    "3.5",
-    "4",
-    "4.5",
-    "5",
-    "5.5",
-    "6",
-    "6.5",
-    "7"
-   ],
-   "url": "https://top4running.ie/p/new-balance-fuelcell-supercomp-elite-v5-wrcel4jm",
-   "image": "https://i1.t4s.cz/products/wrcel4jm/new-balance-fuelcell-supercomp-elite-v5-1073111-wrcel4jm1.png"
-  },
-  {
-   "shoe": "nb-sc-elite",
-   "shop": "Top4Running",
    "model": "SC Elite v6",
    "name": "New Balance SuperComp Elite v6",
    "colour": "",
@@ -2278,6 +2257,28 @@
    ],
    "url": "https://top4running.ie/p/new-balance-supercomp-elite-v6-running-shoe-mrcel598-598",
    "image": "https://i1.t4s.cz/products/mrcel598-598/new-balance-new-balance-supercomp-elite-v6-running-shoe-1149503-mrcel598-5981.png"
+  },
+  {
+   "shoe": "nb-sc-elite",
+   "shop": "Top4Running",
+   "model": "SC Elite v5",
+   "name": "New Balance FuelCell SuperComp Elite v5",
+   "colour": "orange",
+   "gender": "women",
+   "price": 184.8,
+   "was": null,
+   "sizes": [
+    "3.5",
+    "4",
+    "4.5",
+    "5",
+    "5.5",
+    "6",
+    "6.5",
+    "7"
+   ],
+   "url": "https://top4running.ie/p/new-balance-fuelcell-supercomp-elite-v5-wrcel4jm",
+   "image": "https://i1.t4s.cz/products/wrcel4jm/new-balance-fuelcell-supercomp-elite-v5-1073111-wrcel4jm1.png"
   },
   {
    "shoe": "nb-sc-elite",
@@ -2486,7 +2487,8 @@
     "9",
     "10",
     "10.5",
-    "11"
+    "11",
+    "11.5"
    ],
    "url": "https://top4running.ie/p/on-running-cloudboom-strike-2-ls-3ug30025363",
    "image": "https://i1.t4s.cz/products/3ug30025363/on-running-cloudboom-strike-2-ls-1148872-3ug300253631.png"
