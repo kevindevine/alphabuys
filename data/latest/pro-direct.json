@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-07T00:25:06+00:00",
+ "checked": "2026-12-08T04:29:56+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -1730,136 +1730,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0781/2900/4760/files/205595_main.jpg?v=1795648866"
   },
   {
-   "shoe": "puma-elite",
-   "shop": "Pro:Direct",
-   "model": "Deviate Nitro Elite 2",
-   "name": "Puma Deviate Nitro Elite 2",
-   "colour": "Fire Orchid Ultra Blue Puma White",
-   "gender": "men",
-   "price": 145.0,
-   "was": 206.0,
-   "sizes": [],
-   "url": "https://www.prodirectsport.ie/products/puma-deviate-nitro-elite-2-fire-orchid-ultra-blue-puma-white-mens-shoes-288326",
-   "image": null
-  },
-  {
-   "shoe": "puma-elite",
-   "shop": "Pro:Direct",
-   "model": "Deviate Nitro Elite 2",
-   "name": "Puma Deviate Nitro Elite 2",
-   "colour": "Fizzy Lime Royal Sapphire Puma Black",
-   "gender": "men",
-   "price": 131.0,
-   "was": 210.0,
-   "sizes": [],
-   "url": "https://www.prodirectsport.ie/products/puma-deviate-nitro-elite-2-fizzy-lime-royal-sapphire-puma-black-mens-shoes-276089",
-   "image": "https://cdn.shopify.com/s/files/1/0781/2900/4760/files/276089_main.jpg?v=1793146214"
-  },
-  {
-   "shoe": "puma-elite",
-   "shop": "Pro:Direct",
-   "model": "Deviate Nitro Elite 2",
-   "name": "Puma Deviate Nitro Elite 2 Marathon Series",
-   "colour": "Puma Black Puma Silver Yellow Blaze",
-   "gender": "men",
-   "price": 217.0,
-   "was": null,
-   "sizes": [],
-   "url": "https://www.prodirectsport.ie/products/puma-deviate-nitro-elite-2-marathon-series-puma-black-puma-silver-yellow-blaze-mens-shoes-288314",
-   "image": null
-  },
-  {
-   "shoe": "puma-elite",
-   "shop": "Pro:Direct",
-   "model": "Deviate Nitro Elite 2",
-   "name": "Puma Deviate Nitro Elite 2",
-   "colour": "Puma Black Sun Stream Sunset Glow",
-   "gender": "men",
-   "price": 204.0,
-   "was": null,
-   "sizes": [],
-   "url": "https://www.prodirectsport.ie/products/puma-deviate-nitro-elite-2-puma-black-sun-stream-sunset-glow-mens-shoes-1009080",
-   "image": "https://cdn.shopify.com/s/files/1/0781/2900/4760/files/1009080_main.jpg?v=1792702417"
-  },
-  {
-   "shoe": "puma-elite",
-   "shop": "Pro:Direct",
-   "model": "Deviate Nitro Elite 3",
-   "name": "Puma Deviate Nitro Elite 3",
-   "colour": "Puma White Pure Magenta",
-   "gender": "men",
-   "price": 229.0,
-   "was": null,
-   "sizes": [],
-   "url": "https://www.prodirectsport.ie/products/puma-deviate-nitro-elite-3-puma-white-pure-magenta-mens-shoes-1027487",
-   "image": "https://cdn.shopify.com/s/files/1/0781/2900/4760/files/1027487_main.jpg?v=1793995570"
-  },
-  {
-   "shoe": "puma-elite",
-   "shop": "Pro:Direct",
-   "model": "Deviate Nitro Elite 1",
-   "name": "Puma Deviate Nitro Elite Ekiden",
-   "colour": "Lime Black",
-   "gender": "men",
-   "price": 148.0,
-   "was": 207.0,
-   "sizes": [],
-   "url": "https://www.prodirectsport.ie/products/puma-deviate-nitro-elite-ekiden-lime-black-mens-shoes-1010299",
-   "image": "https://cdn.shopify.com/s/files/1/0781/2900/4760/files/1010299_main.jpg?v=1795006966"
-  },
-  {
-   "shoe": "puma-elite",
-   "shop": "Pro:Direct",
-   "model": "Deviate Nitro Elite 1",
-   "name": "Puma Deviate Nitro Elite Fireglow",
-   "colour": "Sun Stream Sunset Glow",
-   "gender": "men",
-   "price": 204.0,
-   "was": null,
-   "sizes": [],
-   "url": "https://www.prodirectsport.ie/products/puma-deviate-nitro-elite-fireglow-sun-stream-sunset-glow-mens-shoes-264568",
-   "image": "https://cdn.shopify.com/s/files/1/0781/2900/4760/files/264568_main.jpg?v=1793996291"
-  },
-  {
-   "shoe": "puma-elite",
-   "shop": "Pro:Direct",
-   "model": "Deviate Nitro Elite 2",
-   "name": "Puma Womens Deviate Nitro Elite 2",
-   "colour": "Lime Pow Puma White Puma Black",
-   "gender": "women",
-   "price": 204.0,
-   "was": null,
-   "sizes": [],
-   "url": "https://www.prodirectsport.ie/products/puma-womens-deviate-nitro-elite-2-lime-pow-puma-white-puma-black-womens-shoes-1009083",
-   "image": "https://cdn.shopify.com/s/files/1/0781/2900/4760/files/1009083_main.jpg?v=1792700079"
-  },
-  {
-   "shoe": "puma-elite",
-   "shop": "Pro:Direct",
-   "model": "Deviate Nitro Elite 2",
-   "name": "Puma Womens Deviate Nitro Elite 2",
-   "colour": "Puma Black Sun Stream Sunset Glow",
-   "gender": "women",
-   "price": 204.0,
-   "was": null,
-   "sizes": [],
-   "url": "https://www.prodirectsport.ie/products/puma-womens-deviate-nitro-elite-2-puma-black-sun-stream-sunset-glow-womens-shoes-1009085",
-   "image": "https://cdn.shopify.com/s/files/1/0781/2900/4760/files/1009085_main.jpg?v=1792706238"
-  },
-  {
-   "shoe": "puma-elite",
-   "shop": "Pro:Direct",
-   "model": "Deviate Nitro Elite 1",
-   "name": "PUMA Womens Deviate Nitro Elite Racer SP",
-   "colour": "Puma White Lava Blast",
-   "gender": "women",
-   "price": 56.0,
-   "was": 179.2,
-   "sizes": [],
-   "url": "https://www.prodirectsport.ie/products/puma-womens-deviate-nitro-elite-racer-sp-puma-white-lava-blast-womens-shoes-244480",
-   "image": "https://cdn.shopify.com/s/files/1/0781/2900/4760/files/244480_main.jpg?v=1793139530"
-  },
-  {
    "shoe": "saucony-endorphin",
    "shop": "Pro:Direct",
    "model": "Endorphin Pro 2",
@@ -2261,19 +2131,6 @@
    "sizes": [],
    "url": "https://www.prodirectsport.ie/products/hoka-rocket-x-eggshell-blue-black-mens-shoes-239860",
    "image": null
-  },
-  {
-   "shoe": "hoka-rocket-x",
-   "shop": "Pro:Direct",
-   "model": "Rocket X 2",
-   "name": "Hoka Unisex Rocket X 2",
-   "colour": "Ceramic Evening Primrose",
-   "gender": "men",
-   "price": 253.0,
-   "was": null,
-   "sizes": [],
-   "url": "https://www.prodirectsport.ie/products/hoka-unisex-rocket-x-2-ceramic-evening-primrose-mens-shoes-275271",
-   "image": "https://cdn.shopify.com/s/files/1/0781/2900/4760/files/275271_main.jpg?v=1795022887"
   },
   {
    "shoe": "on-cloudboom",
