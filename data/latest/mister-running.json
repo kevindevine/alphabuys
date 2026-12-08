@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08T04:29:56+00:00",
+ "checked": "2026-12-08T18:49:51+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -109,6 +109,22 @@
   {
    "shoe": "alphafly",
    "shop": "Mister Running",
+   "model": "Alphafly 3",
+   "name": "Nike Alphafly Next% 3 Glam",
+   "colour": "Orange Pulse/Black/Purple Dynasty",
+   "gender": "women",
+   "price": 175.9,
+   "was": 319.99,
+   "sizes": [
+    "4.5",
+    "5.5"
+   ],
+   "url": "https://www.misterrunning.com/en/nike-alphafly-next-3-glam-womens-running-shoes-orange-pulse-io9559-800.html",
+   "image": "https://www.misterrunning.com/media/products/2026-media-01/io9559-800_A-600x600.jpg"
+  },
+  {
+   "shoe": "alphafly",
+   "shop": "Mister Running",
    "model": "Alphafly 4",
    "name": "Nike Alphafly 4",
    "colour": "Hyper Pink/Black/Fuchsia Blast",
@@ -130,22 +146,6 @@
    ],
    "url": "https://www.misterrunning.com/en/nike-alphafly-4-womens-running-shoes-hyper-pink-black-im5547-600.html",
    "image": "https://www.misterrunning.com/media/products/2026-media-10/IM5547-600_A-600x600.jpg"
-  },
-  {
-   "shoe": "alphafly",
-   "shop": "Mister Running",
-   "model": "Alphafly 3",
-   "name": "Nike Alphafly Next% 3 Glam",
-   "colour": "Orange Pulse/Black/Purple Dynasty",
-   "gender": "women",
-   "price": 175.9,
-   "was": 319.99,
-   "sizes": [
-    "4.5",
-    "5.5"
-   ],
-   "url": "https://www.misterrunning.com/en/nike-alphafly-next-3-glam-womens-running-shoes-orange-pulse-io9559-800.html",
-   "image": "https://www.misterrunning.com/media/products/2026-media-01/io9559-800_A-600x600.jpg"
   },
   {
    "shoe": "alphafly",
@@ -648,21 +648,6 @@
    "shop": "Mister Running",
    "model": "Vaporfly 4",
    "name": "Nike Vaporfly 4",
-   "colour": "Violet Mist/Purple Dynasty",
-   "gender": "women",
-   "price": 129.9,
-   "was": 259.99,
-   "sizes": [
-    "7.5"
-   ],
-   "url": "https://www.misterrunning.com/en/nike-vaporfly-4-womens-running-shoes-violet-mist-purple-dynasty-hf6412-503.html",
-   "image": "https://www.misterrunning.com/media/products/2025-media-12/nike-vaporfly-4-scarpe-running-donna-violet-mist-purple-dynasty-hf6412-503_1_A-600x600.jpg"
-  },
-  {
-   "shoe": "vaporfly",
-   "shop": "Mister Running",
-   "model": "Vaporfly 4",
-   "name": "Nike Vaporfly 4",
    "colour": "Sea Glass/Sequoia/Ultralime/Phantom",
    "gender": "men",
    "price": 129.9,
@@ -672,6 +657,23 @@
    ],
    "url": "https://www.misterrunning.com/en/nike-vaporfly-4-mens-running-shoes-sea-glass-sequoia-hf6414-004.html",
    "image": "https://www.misterrunning.com/media/products/2025-media-11/nike-vaporfly-4-scarpe-da-running-uomo-sea-glass-sequoia-hf6414-004_A-600x600.jpg"
+  },
+  {
+   "shoe": "vaporfly",
+   "shop": "Mister Running",
+   "model": "Vaporfly 4",
+   "name": "Nike Vaporfly 4 Glam",
+   "colour": "Dark Obsidian/Black/Purple Dynasty",
+   "gender": "women",
+   "price": 134.9,
+   "was": 269.99,
+   "sizes": [
+    "4.5",
+    "6",
+    "7"
+   ],
+   "url": "https://www.misterrunning.com/en/nike-vaporfly-4-glam-womens-running-shoes-dark-obsidian-black-io9560-400.html",
+   "image": "https://www.misterrunning.com/media/products/2025-media-11/io9560-400_A-600x600.jpg"
   },
   {
    "shoe": "vaporfly",
@@ -695,23 +697,6 @@
    ],
    "url": "https://www.misterrunning.com/en/nike-vaporfly-4-se-womens-running-shoes-team-red-barely-green-ir2311-600.html",
    "image": "https://www.misterrunning.com/media/products/2026-media-02/ir2311-600_A-600x600.jpg"
-  },
-  {
-   "shoe": "vaporfly",
-   "shop": "Mister Running",
-   "model": "Vaporfly 4",
-   "name": "Nike Vaporfly 4 Glam",
-   "colour": "Dark Obsidian/Black/Purple Dynasty",
-   "gender": "women",
-   "price": 134.9,
-   "was": 269.99,
-   "sizes": [
-    "4.5",
-    "6",
-    "7"
-   ],
-   "url": "https://www.misterrunning.com/en/nike-vaporfly-4-glam-womens-running-shoes-dark-obsidian-black-io9560-400.html",
-   "image": "https://www.misterrunning.com/media/products/2025-media-11/io9560-400_A-600x600.jpg"
   },
   {
    "shoe": "vaporfly",
@@ -835,6 +820,30 @@
    "shoe": "vaporfly",
    "shop": "Mister Running",
    "model": "Vaporfly 4",
+   "name": "Nike Vaporfly 4",
+   "colour": "White/True Berry/Energy/Vivid Purple",
+   "gender": "women",
+   "price": 194.9,
+   "was": 259.99,
+   "sizes": [
+    "4",
+    "4.5",
+    "5",
+    "5.5",
+    "6",
+    "6.5",
+    "7",
+    "7.5",
+    "8",
+    "8.5"
+   ],
+   "url": "https://www.misterrunning.com/en/nike-vaporfly-4-womens-running-shoes-white-true-berry-energy-hf6412-102.html",
+   "image": "https://www.misterrunning.com/media/products/2026-media-09/nike-vaporfly-4-scarpe-da-running-donna-white-true-berry-energy-hf6412-102_A-600x600.jpg"
+  },
+  {
+   "shoe": "vaporfly",
+   "shop": "Mister Running",
+   "model": "Vaporfly 4",
    "name": "Nike Vaporfly 4 Se",
    "colour": "Black/White/Smoke Grey/Grey Fog",
    "gender": "men",
@@ -856,30 +865,6 @@
    ],
    "url": "https://www.misterrunning.com/en/nike-vaporfly-4-se-running-shoes-black-white-smoke-grey-iv4079-001.html",
    "image": "https://www.misterrunning.com/media/products/2026-media-09/IV4079-001_A-600x600.jpg"
-  },
-  {
-   "shoe": "vaporfly",
-   "shop": "Mister Running",
-   "model": "Vaporfly 4",
-   "name": "Nike Vaporfly 4",
-   "colour": "White/True Berry/Energy/Vivid Purple",
-   "gender": "women",
-   "price": 194.9,
-   "was": 259.99,
-   "sizes": [
-    "4",
-    "4.5",
-    "5",
-    "5.5",
-    "6",
-    "6.5",
-    "7",
-    "7.5",
-    "8",
-    "8.5"
-   ],
-   "url": "https://www.misterrunning.com/en/nike-vaporfly-4-womens-running-shoes-white-true-berry-energy-hf6412-102.html",
-   "image": "https://www.misterrunning.com/media/products/2026-media-09/nike-vaporfly-4-scarpe-da-running-donna-white-true-berry-energy-hf6412-102_A-600x600.jpg"
   },
   {
    "shoe": "vaporfly",
@@ -965,8 +950,7 @@
     "7",
     "8",
     "9.5",
-    "10.5",
-    "11.5"
+    "10.5"
    ],
    "url": "https://www.misterrunning.com/en/puma-deviate-nitro-elite-4-mens-running-shoes-light-lavender-312127-08.html",
    "image": "https://www.misterrunning.com/media/products/2026-media-06/puma-deviate-nitro-elite-4-scarpe-da-running-uomo-light-lavender-312127-08_A-600x600.jpg"
@@ -1092,8 +1076,7 @@
     "9",
     "9.5",
     "10",
-    "10.5",
-    "11"
+    "10.5"
    ],
    "url": "https://www.misterrunning.com/en/puma-fast-r-nitro-elite-3-mens-running-shoes-light-lavender-312060-12.html",
    "image": "https://www.misterrunning.com/media/products/2026-media-06/puma-fast-r-nitro-elite-3-scarpe-da-running-uomo-light-lavender-312060-12_A-600x600.jpg"
@@ -1150,6 +1133,23 @@
   {
    "shoe": "saucony-endorphin",
    "shop": "Mister Running",
+   "model": "Endorphin Elite 2",
+   "name": "Saucony Endorphin Elite 2",
+   "colour": "White/Mutant",
+   "gender": "men",
+   "price": 149.9,
+   "was": 300.0,
+   "sizes": [
+    "4",
+    "4.5",
+    "5"
+   ],
+   "url": "https://www.misterrunning.com/en/saucony-endorphin-elite-2-running-shoes-white-mutant-s30994-97.html",
+   "image": "https://www.misterrunning.com/media/products/2025-media-06/S30994-97_A-600x600.jpg"
+  },
+  {
+   "shoe": "saucony-endorphin",
+   "shop": "Mister Running",
    "model": "Endorphin Elite 3",
    "name": "Saucony Endorphin Elite 3",
    "colour": "White/Eggplant",
@@ -1172,23 +1172,6 @@
    ],
    "url": "https://www.misterrunning.com/en/saucony-endorphin-elite-3-running-shoes-white-eggplant-s100981-1024.html",
    "image": "https://www.misterrunning.com/media/products/2026-media-07/s100981-1024_A-600x600.jpg"
-  },
-  {
-   "shoe": "saucony-endorphin",
-   "shop": "Mister Running",
-   "model": "Endorphin Elite 2",
-   "name": "Saucony Endorphin Elite 2",
-   "colour": "White/Mutant",
-   "gender": "men",
-   "price": 149.9,
-   "was": 300.0,
-   "sizes": [
-    "4",
-    "4.5",
-    "5"
-   ],
-   "url": "https://www.misterrunning.com/en/saucony-endorphin-elite-2-running-shoes-white-mutant-s30994-97.html",
-   "image": "https://www.misterrunning.com/media/products/2025-media-06/S30994-97_A-600x600.jpg"
   },
   {
    "shoe": "saucony-endorphin",
@@ -1720,29 +1703,6 @@
    "shoe": "nb-sc-elite",
    "shop": "Mister Running",
    "model": "SC Elite v6",
-   "name": "New Balance Supercomp Elite V6",
-   "colour": "Fresh Air/Alkaline Green",
-   "gender": "women",
-   "price": 249.9,
-   "was": 280.0,
-   "sizes": [
-    "4",
-    "4.5",
-    "5",
-    "5.5",
-    "6",
-    "6.5",
-    "7",
-    "7.5",
-    "8"
-   ],
-   "url": "https://www.misterrunning.com/en/new-balance-supercomp-elite-v6-womens-running-shoes-fresh-air-wrcel91c.html",
-   "image": "https://www.misterrunning.com/media/products/2026-media-07/WRCEL91C-A-600x600.jpg"
-  },
-  {
-   "shoe": "nb-sc-elite",
-   "shop": "Mister Running",
-   "model": "SC Elite v6",
    "name": "New Balance Supercomp Elite V6 Nyc",
    "colour": "Blue/Yellow",
    "gender": "men",
@@ -1763,6 +1723,29 @@
    ],
    "url": "https://www.misterrunning.com/en/new-balance-supercomp-elite-v6-nyc-mens-running-shoes-blue-mrcel7rz.html",
    "image": "https://www.misterrunning.com/media/products/2026-media-08/new-balance-supercomp-elite-v6-nyc-scarpe-running-uomo-blue-mrcel7rz_A-600x600.jpg"
+  },
+  {
+   "shoe": "nb-sc-elite",
+   "shop": "Mister Running",
+   "model": "SC Elite v6",
+   "name": "New Balance Supercomp Elite V6",
+   "colour": "Fresh Air/Alkaline Green",
+   "gender": "women",
+   "price": 249.9,
+   "was": 280.0,
+   "sizes": [
+    "4",
+    "4.5",
+    "5",
+    "5.5",
+    "6",
+    "6.5",
+    "7",
+    "7.5",
+    "8"
+   ],
+   "url": "https://www.misterrunning.com/en/new-balance-supercomp-elite-v6-womens-running-shoes-fresh-air-wrcel91c.html",
+   "image": "https://www.misterrunning.com/media/products/2026-media-07/WRCEL91C-A-600x600.jpg"
   },
   {
    "shoe": "nb-sc-elite",
