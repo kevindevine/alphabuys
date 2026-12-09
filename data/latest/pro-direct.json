@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08T04:29:56+00:00",
+ "checked": "2026-12-09T05:56:16+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -71,7 +71,6 @@
    "was": 310.0,
    "sizes": [
     "7",
-    "7.5",
     "8",
     "8.5",
     "9.5",
@@ -422,7 +421,7 @@
     "8"
    ],
    "url": "https://www.prodirectsport.ie/products/nike-womens-air-zoom-alphafly-next-3-chalk-purple-dynasty-hyper-crimson-fennel-spruce-aura-palest-purple-womens-shoes-4002558",
-   "image": "https://cdn.shopify.com/s/files/1/0781/2900/4760/files/4002558_main.jpg?v=1795462862"
+   "image": "https://cdn.shopify.com/s/files/1/0781/2900/4760/files/4002558_main.jpg?v=1796725182"
   },
   {
    "shoe": "alphafly",
@@ -2083,32 +2082,6 @@
   {
    "shoe": "hoka-rocket-x",
    "shop": "Pro:Direct",
-   "model": "Rocket X 2",
-   "name": "Hoka Rocket X 2",
-   "colour": "Black Multi",
-   "gender": "men",
-   "price": 251.0,
-   "was": null,
-   "sizes": [],
-   "url": "https://www.prodirectsport.ie/products/hoka-rocket-x-2-black-multi-mens-shoes-288383",
-   "image": null
-  },
-  {
-   "shoe": "hoka-rocket-x",
-   "shop": "Pro:Direct",
-   "model": "Rocket X 2",
-   "name": "Hoka Rocket X 2",
-   "colour": "Lettuce Solar Flare",
-   "gender": "men",
-   "price": 253.0,
-   "was": null,
-   "sizes": [],
-   "url": "https://www.prodirectsport.ie/products/hoka-rocket-x-2-lettuce-solar-flare-mens-shoes-1014759",
-   "image": "https://cdn.shopify.com/s/files/1/0781/2900/4760/files/1014759_main.jpg?v=1792684572"
-  },
-  {
-   "shoe": "hoka-rocket-x",
-   "shop": "Pro:Direct",
    "model": "Rocket X",
    "name": "Hoka Rocket X",
    "colour": "Black Evening Primrose",
@@ -2118,19 +2091,6 @@
    "sizes": [],
    "url": "https://www.prodirectsport.ie/products/hoka-rocket-x-black-evening-primrose-mens-shoes-261056",
    "image": "https://cdn.shopify.com/s/files/1/0781/2900/4760/files/261056_main.jpg?v=1795009889"
-  },
-  {
-   "shoe": "hoka-rocket-x",
-   "shop": "Pro:Direct",
-   "model": "Rocket X",
-   "name": "Hoka Rocket X",
-   "colour": "Eggshell Blue Black",
-   "gender": "men",
-   "price": 85.0,
-   "was": 155.4,
-   "sizes": [],
-   "url": "https://www.prodirectsport.ie/products/hoka-rocket-x-eggshell-blue-black-mens-shoes-239860",
-   "image": null
   },
   {
    "shoe": "on-cloudboom",

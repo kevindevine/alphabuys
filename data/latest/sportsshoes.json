@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08T18:49:51+00:00",
+ "checked": "2026-12-09T05:56:16+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -1963,8 +1963,7 @@
     "6.5",
     "7",
     "7.5",
-    "11.5",
-    "12"
+    "11.5"
    ],
    "url": "https://www.sportsshoes.com/product/nik24529/nike-zoomx-vaporfly-next%25-4-men's-running-shoes",
    "image": "https://cdn.sportsshoes.com/product/N/NIK24529/NIK24529_800_1.jpg"
@@ -2043,8 +2042,7 @@
    "sizes": [
     "5",
     "6",
-    "6.5",
-    "7"
+    "6.5"
    ],
    "url": "https://www.sportsshoes.com/product/nik24337/nike-zoomx-vaporfly-next%25-4-women's-running-shoes",
    "image": "https://cdn.sportsshoes.com/product/N/NIK24337/NIK24337_800_1.jpg"
@@ -2356,9 +2354,7 @@
    "gender": "men",
    "price": 299.99,
    "was": null,
-   "sizes": [
-    "8"
-   ],
+   "sizes": [],
    "url": "https://www.sportsshoes.com/product/pum3112/puma-fast-r-nitro-elite-3-men's-running-shoes---aw26",
    "image": "https://cdn.sportsshoes.com/product/P/PUM3112/PUM3112_800_1.jpg"
   },
@@ -4276,29 +4272,6 @@
    "model": "SC Elite v6",
    "name": "TCS NYC Marathon SuperComp Elite v6",
    "colour": "Satsuma Orange / Streamsong",
-   "gender": "men",
-   "price": 279.99,
-   "was": null,
-   "sizes": [
-    "7",
-    "7.5",
-    "8",
-    "8.5",
-    "9",
-    "10",
-    "10.5",
-    "11.5",
-    "12.5"
-   ],
-   "url": "https://www.sportsshoes.com/product/new696912/new-balance-tcs-nyc-marathon-supercomp-elite-v6-men's-running-shoes---aw26",
-   "image": "https://cdn.sportsshoes.com/product/N/NEW696912/NEW696912_800_1.png"
-  },
-  {
-   "shoe": "nb-sc-elite",
-   "shop": "SportsShoes",
-   "model": "SC Elite v6",
-   "name": "TCS NYC Marathon SuperComp Elite v6",
-   "colour": "Satsuma Orange / Streamsong",
    "gender": "women",
    "price": 279.99,
    "was": null,
@@ -4316,6 +4289,29 @@
    ],
    "url": "https://www.sportsshoes.com/product/new696914/new-balance-tcs-nyc-marathon-supercomp-elite-v6-women's-running-shoes---aw26",
    "image": "https://cdn.sportsshoes.com/product/N/NEW696914/NEW696914_800_1.png"
+  },
+  {
+   "shoe": "nb-sc-elite",
+   "shop": "SportsShoes",
+   "model": "SC Elite v6",
+   "name": "TCS NYC Marathon SuperComp Elite v6",
+   "colour": "Satsuma Orange / Streamsong",
+   "gender": "men",
+   "price": 279.99,
+   "was": null,
+   "sizes": [
+    "7",
+    "7.5",
+    "8",
+    "8.5",
+    "9",
+    "10",
+    "10.5",
+    "11.5",
+    "12.5"
+   ],
+   "url": "https://www.sportsshoes.com/product/new696912/new-balance-tcs-nyc-marathon-supercomp-elite-v6-men's-running-shoes---aw26",
+   "image": "https://cdn.sportsshoes.com/product/N/NEW696912/NEW696912_800_1.png"
   },
   {
    "shoe": "nb-sc-elite",
@@ -4379,30 +4375,6 @@
    "price": 279.99,
    "was": null,
    "sizes": [
-    "7.5",
-    "8",
-    "8.5",
-    "9",
-    "9.5",
-    "10.5",
-    "11",
-    "11.5",
-    "12",
-    "13.5"
-   ],
-   "url": "https://www.sportsshoes.com/product/new696740/new-balance-supercomp-elite-v6-men's-running-shoes-(2e-width)---aw26",
-   "image": "https://cdn.sportsshoes.com/product/N/NEW696740/NEW696740_800_1.jpg"
-  },
-  {
-   "shoe": "nb-sc-elite",
-   "shop": "SportsShoes",
-   "model": "SC Elite v6",
-   "name": "SuperComp Elite v6",
-   "colour": "Fresh Air with Alkaline Green",
-   "gender": "men",
-   "price": 279.99,
-   "was": null,
-   "sizes": [
     "7",
     "7.5",
     "8",
@@ -4425,27 +4397,24 @@
    "shop": "SportsShoes",
    "model": "SC Elite v6",
    "name": "SuperComp Elite v6",
-   "colour": "SATSUMA ORANGE with DIGITAL MIST",
+   "colour": "Fresh Air with Alkaline Green",
    "gender": "men",
    "price": 279.99,
    "was": null,
    "sizes": [
-    "6.5",
-    "7",
     "7.5",
     "8",
     "8.5",
     "9",
     "9.5",
-    "10",
     "10.5",
     "11",
     "11.5",
     "12",
-    "12.5"
+    "13.5"
    ],
-   "url": "https://www.sportsshoes.com/product/new696895/new-balance-supercomp-elite-v6-men's-running-shoes---aw26",
-   "image": "https://cdn.sportsshoes.com/product/N/NEW696895/NEW696895_800_1.jpg"
+   "url": "https://www.sportsshoes.com/product/new696740/new-balance-supercomp-elite-v6-men's-running-shoes-(2e-width)---aw26",
+   "image": "https://cdn.sportsshoes.com/product/N/NEW696740/NEW696740_800_1.jpg"
   },
   {
    "shoe": "nb-sc-elite",
@@ -4496,6 +4465,33 @@
    ],
    "url": "https://www.sportsshoes.com/product/new696894/new-balance-supercomp-elite-v6-women's-running-shoes---aw26",
    "image": "https://cdn.sportsshoes.com/product/N/NEW696894/NEW696894_800_1.jpg"
+  },
+  {
+   "shoe": "nb-sc-elite",
+   "shop": "SportsShoes",
+   "model": "SC Elite v6",
+   "name": "SuperComp Elite v6",
+   "colour": "SATSUMA ORANGE with DIGITAL MIST",
+   "gender": "men",
+   "price": 279.99,
+   "was": null,
+   "sizes": [
+    "6.5",
+    "7",
+    "7.5",
+    "8",
+    "8.5",
+    "9",
+    "9.5",
+    "10",
+    "10.5",
+    "11",
+    "11.5",
+    "12",
+    "12.5"
+   ],
+   "url": "https://www.sportsshoes.com/product/new696895/new-balance-supercomp-elite-v6-men's-running-shoes---aw26",
+   "image": "https://cdn.sportsshoes.com/product/N/NEW696895/NEW696895_800_1.jpg"
   },
   {
    "shoe": "nb-sc-elite",
