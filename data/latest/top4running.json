@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T09:09:17+00:00",
+ "checked": "2026-12-10T11:15:03+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -220,7 +220,6 @@
    "was": null,
    "sizes": [
     "7",
-    "7.5",
     "8",
     "8.5",
     "9",
@@ -1163,11 +1162,9 @@
    "name": "Puma Fast-R Nitro Elite 3",
    "colour": "",
    "gender": "men",
-   "price": 234.3,
+   "price": 299.95,
    "was": null,
-   "sizes": [
-    "10.5"
-   ],
+   "sizes": [],
    "url": "https://top4running.ie/p/puma-fast-r-nitro-elite-3-st-313615-01",
    "image": "https://i1.t4s.cz/products/313615-01/puma-fast-r-nitro-elite-3-1096717-313615-011.png"
   },
@@ -1280,21 +1277,6 @@
    "shop": "Top4Running",
    "model": "Fast-R Nitro Elite 3",
    "name": "Puma Fast-R Nitro Elite 3",
-   "colour": "black",
-   "gender": "men",
-   "price": 224.2,
-   "was": null,
-   "sizes": [
-    "8"
-   ],
-   "url": "https://top4running.ie/p/puma-fast-r-nitro-elite-3-312060-13",
-   "image": "https://i1.t4s.cz/products/312060-13/puma-fast-r-nitro-elite-3-1148908-312060-131.png"
-  },
-  {
-   "shoe": "puma-elite",
-   "shop": "Top4Running",
-   "model": "Fast-R Nitro Elite 3",
-   "name": "Puma Fast-R Nitro Elite 3",
    "colour": "blue",
    "gender": "women",
    "price": 240.0,
@@ -1330,6 +1312,21 @@
    ],
    "url": "https://top4running.ie/p/puma-fast-r-nitro-elite-3-312060-11",
    "image": "https://i1.t4s.cz/products/312060-11/puma-fast-r-nitro-elite-3-1120115-312060-111.png"
+  },
+  {
+   "shoe": "puma-elite",
+   "shop": "Top4Running",
+   "model": "Fast-R Nitro Elite 3",
+   "name": "Puma Fast-R Nitro Elite 3",
+   "colour": "black",
+   "gender": "men",
+   "price": 224.2,
+   "was": null,
+   "sizes": [
+    "8"
+   ],
+   "url": "https://top4running.ie/p/puma-fast-r-nitro-elite-3-312060-13",
+   "image": "https://i1.t4s.cz/products/312060-13/puma-fast-r-nitro-elite-3-1148908-312060-131.png"
   },
   {
    "shoe": "puma-elite",
