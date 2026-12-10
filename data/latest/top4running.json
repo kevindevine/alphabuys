@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T11:15:03+00:00",
+ "checked": "2026-12-10T15:15:07+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -298,7 +298,8 @@
    "price": 195.8,
    "was": null,
    "sizes": [
-    "7.5"
+    "7.5",
+    "9.5"
    ],
    "url": "https://top4running.ie/p/adidas-adizero-adios-pro-4-running-shoe-jp6622",
    "image": "https://i1.t4s.cz/products/jp6622/adidas-adizero-adios-pro-4-1071207-jp66221.png"
@@ -504,7 +505,8 @@
    "price": 500.0,
    "was": null,
    "sizes": [
-    "7.5"
+    "7.5",
+    "8"
    ],
    "url": "https://top4running.ie/p/adidas-adizero-adios-pro-e-ftwwht-cblack-soltur-kh7678",
    "image": "https://i1.t4s.cz/products/kh7678/adidas-adizero-adios-pro-e-ftwwht-cblack-soltur-1122239-kh76781.png"
@@ -567,8 +569,7 @@
    "sizes": [
     "4",
     "4.5",
-    "5",
-    "8.5"
+    "5"
    ],
    "url": "https://top4running.ie/p/asics-metaspeed-sky-tokyo-1013a162-300",
    "image": "https://i1.t4s.cz/products/1013a162-300/asics-metaspeed-sky-tokyo-ekiden-1035106-1013a162-3005.png"
@@ -829,6 +830,7 @@
    "price": 149.9,
    "was": null,
    "sizes": [
+    "7.5",
     "8",
     "9",
     "9.5",
@@ -848,6 +850,7 @@
    "price": 204.2,
    "was": null,
    "sizes": [
+    "8",
     "10",
     "10.5"
    ],
@@ -1154,19 +1157,6 @@
    ],
    "url": "https://top4running.ie/p/puma-fast-r-nitro-elite-3-wns-312061-12",
    "image": "https://i1.t4s.cz/products/312061-12/puma-fast-r-nitro-elite-3-wns-1149025-312061-121.png"
-  },
-  {
-   "shoe": "puma-elite",
-   "shop": "Top4Running",
-   "model": "Fast-R Nitro Elite 3",
-   "name": "Puma Fast-R Nitro Elite 3",
-   "colour": "",
-   "gender": "men",
-   "price": 299.95,
-   "was": null,
-   "sizes": [],
-   "url": "https://top4running.ie/p/puma-fast-r-nitro-elite-3-st-313615-01",
-   "image": "https://i1.t4s.cz/products/313615-01/puma-fast-r-nitro-elite-3-1096717-313615-011.png"
   },
   {
    "shoe": "puma-elite",
@@ -1634,6 +1624,7 @@
    "price": 202.3,
    "was": null,
    "sizes": [
+    "7.5",
     "8",
     "8.5",
     "9",
