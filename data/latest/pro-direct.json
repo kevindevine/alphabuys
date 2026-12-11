@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T14:37:54+00:00",
+ "checked": "2026-12-11T07:41:41+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -364,7 +364,6 @@
     "6",
     "6.5",
     "7",
-    "7.5",
     "8"
    ],
    "url": "https://www.prodirectsport.ie/products/nike-womens-air-zoom-alphafly-next-3-chalk-purple-dynasty-hyper-crimson-fennel-spruce-aura-palest-purple-womens-shoes-4002558",
@@ -1721,32 +1720,6 @@
   {
    "shoe": "saucony-endorphin",
    "shop": "Pro:Direct",
-   "model": "Endorphin Pro 4",
-   "name": "Saucony Endorphin Pro 4",
-   "colour": "Citron Silver",
-   "gender": "men",
-   "price": 265.0,
-   "was": null,
-   "sizes": [],
-   "url": "https://www.prodirectsport.ie/products/saucony-endorphin-pro-4-citron-silver-mens-shoes-1015813",
-   "image": "https://cdn.shopify.com/s/files/1/0781/2900/4760/files/1015813_main.jpg?v=1793998132"
-  },
-  {
-   "shoe": "saucony-endorphin",
-   "shop": "Pro:Direct",
-   "model": "Endorphin Pro 4",
-   "name": "Saucony Endorphin Pro 4",
-   "colour": "Navy Citron",
-   "gender": "men",
-   "price": 265.0,
-   "was": null,
-   "sizes": [],
-   "url": "https://www.prodirectsport.ie/products/saucony-endorphin-pro-4-navy-citron-mens-shoes-1015812",
-   "image": "https://cdn.shopify.com/s/files/1/0781/2900/4760/files/1015812_main.jpg?v=1795000628"
-  },
-  {
-   "shoe": "saucony-endorphin",
-   "shop": "Pro:Direct",
    "model": "Endorphin Pro 2",
    "name": "Saucony Womens Endorphin Pro 2",
    "colour": "Campfire Stories",
@@ -1866,19 +1839,6 @@
    "shop": "Pro:Direct",
    "model": "Endorphin Pro 4",
    "name": "Saucony Womens Endorphin Pro 4",
-   "colour": "Citron Silver",
-   "gender": "women",
-   "price": 265.0,
-   "was": null,
-   "sizes": [],
-   "url": "https://www.prodirectsport.ie/products/saucony-womens-endorphin-pro-4-citron-silver-womens-shoes-1015830",
-   "image": "https://cdn.shopify.com/s/files/1/0781/2900/4760/files/1015830_main.jpg?v=1792702592"
-  },
-  {
-   "shoe": "saucony-endorphin",
-   "shop": "Pro:Direct",
-   "model": "Endorphin Pro 4",
-   "name": "Saucony Womens Endorphin Pro 4",
    "colour": "Mirage Citron",
    "gender": "women",
    "price": 265.0,
@@ -1990,19 +1950,6 @@
    "sizes": [],
    "url": "https://www.prodirectsport.ie/products/on-cloudboom-echo-white-mint-mens-shoes-269773",
    "image": "https://cdn.shopify.com/s/files/1/0781/2900/4760/files/269773_main.jpg?v=1793148254"
-  },
-  {
-   "shoe": "on-cloudboom",
-   "shop": "Pro:Direct",
-   "model": "Cloudboom Strike",
-   "name": "On Cloudboom Strike LS",
-   "colour": "",
-   "gender": "men",
-   "price": 280.0,
-   "was": 350.0,
-   "sizes": [],
-   "url": "https://www.prodirectsport.ie/products/on-cloudboom-strike-white-lime-mens-shoes-1031970",
-   "image": "https://cdn.shopify.com/s/files/1/0781/2900/4760/files/1031970_main.jpg?v=1793207170"
   },
   {
    "shoe": "on-cloudboom",
