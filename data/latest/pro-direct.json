@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-12T18:36:17+00:00",
+ "checked": "2026-12-13T09:10:50+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -679,9 +679,7 @@
    "gender": "men",
    "price": 175.0,
    "was": 250.0,
-   "sizes": [
-    "8"
-   ],
+   "sizes": [],
    "url": "https://www.prodirectsport.ie/products/adidas-adizero-adios-pro-4-core-black-iron-met-carbon-mens-shoes-1038305",
    "image": "https://cdn.shopify.com/s/files/1/0781/2900/4760/files/1038305_main.jpg?v=1796306321"
   },
@@ -1909,6 +1907,19 @@
    "sizes": [],
    "url": "https://www.prodirectsport.ie/products/hoka-rocket-x-eggshell-blue-black-mens-shoes-239860",
    "image": null
+  },
+  {
+   "shoe": "hoka-rocket-x",
+   "shop": "Pro:Direct",
+   "model": "Rocket X 2",
+   "name": "Hoka Unisex Rocket X 2",
+   "colour": "Ceramic Evening Primrose",
+   "gender": "men",
+   "price": 253.0,
+   "was": null,
+   "sizes": [],
+   "url": "https://www.prodirectsport.ie/products/hoka-unisex-rocket-x-2-ceramic-evening-primrose-mens-shoes-275271",
+   "image": "https://cdn.shopify.com/s/files/1/0781/2900/4760/files/275271_main.jpg?v=1795022887"
   },
   {
    "shoe": "on-cloudboom",

@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-12T18:36:17+00:00",
+ "checked": "2026-12-13T09:10:50+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -475,6 +475,26 @@
    ],
    "url": "https://www.sportsshoes.com/product/adi19468/adidas-adizero-adios-pro-5-women's-running-shoes---ss27",
    "image": "https://cdn.sportsshoes.com/product/A/ADI19468/ADI19468_800_1.png"
+  },
+  {
+   "shoe": "adios-pro",
+   "shop": "SportsShoes",
+   "model": "Adios Pro 5",
+   "name": "Adizero Adios Pro 5",
+   "colour": "Solar Turbo / Core Black / Lucid Red",
+   "gender": "men",
+   "price": 249.99,
+   "was": null,
+   "sizes": [
+    "7",
+    "8",
+    "10",
+    "10.5",
+    "12",
+    "12.5"
+   ],
+   "url": "https://www.sportsshoes.com/product/adi19450/adidas-adizero-adios-pro-5-men's-running-shoes---ss27",
+   "image": "https://cdn.sportsshoes.com/product/A/ADI19450/ADI19450_800_1.jpg"
   },
   {
    "shoe": "adios-pro",
@@ -1177,6 +1197,22 @@
    "shop": "SportsShoes",
    "model": "Adios Pro 4",
    "name": "Adizero Adios Pro 4",
+   "colour": "Crystal Sand/Flash Orange/Flash Aqua",
+   "gender": "women",
+   "price": 174.99,
+   "was": 249.99,
+   "sizes": [
+    "3.5",
+    "4"
+   ],
+   "url": "https://www.sportsshoes.com/product/adi18234/adidas-adizero-adios-pro-4-women's-running-shoes",
+   "image": "https://cdn.sportsshoes.com/product/A/ADI18234/ADI18234_800_1.jpg"
+  },
+  {
+   "shoe": "adios-pro",
+   "shop": "SportsShoes",
+   "model": "Adios Pro 4",
+   "name": "Adizero Adios Pro 4",
    "colour": "Flash Aqua / Lucid Lemon / Mint Ton",
    "gender": "men",
    "price": 174.99,
@@ -1843,8 +1879,7 @@
    "was": 259.99,
    "sizes": [
     "6",
-    "6.5",
-    "12"
+    "6.5"
    ],
    "url": "https://www.sportsshoes.com/product/nik24919/nike-zoomx-vaporfly-next%25-4-men's-running-shoes",
    "image": "https://cdn.sportsshoes.com/product/N/NIK24919/NIK24919_800_1.jpg"
@@ -2552,6 +2587,21 @@
    "shop": "SportsShoes",
    "model": "Fast-R Nitro Elite 1",
    "name": "Fast-R Nitro Elite",
+   "colour": "Puma Black-Green Gecko",
+   "gender": "men",
+   "price": 148.59,
+   "was": 285.19,
+   "sizes": [
+    "6.5"
+   ],
+   "url": "https://www.sportsshoes.com/product/pum3291/puma-fast-r-nitro-elite-men's-running-shoes",
+   "image": "https://cdn.sportsshoes.com/product/P/PUM3291/PUM3291_800_7.jpg"
+  },
+  {
+   "shoe": "puma-elite",
+   "shop": "SportsShoes",
+   "model": "Fast-R Nitro Elite 1",
+   "name": "Fast-R Nitro Elite",
    "colour": "Elektrocharged",
    "gender": "women",
    "price": 148.59,
@@ -2566,21 +2616,6 @@
    ],
    "url": "https://www.sportsshoes.com/product/pum3302/puma-fast-r-nitro-elite-women's-running-shoes",
    "image": "https://cdn.sportsshoes.com/product/P/PUM3302/PUM3302_800_1.jpg"
-  },
-  {
-   "shoe": "puma-elite",
-   "shop": "SportsShoes",
-   "model": "Fast-R Nitro Elite 1",
-   "name": "Fast-R Nitro Elite",
-   "colour": "Puma Black-Green Gecko",
-   "gender": "men",
-   "price": 148.59,
-   "was": 285.19,
-   "sizes": [
-    "6.5"
-   ],
-   "url": "https://www.sportsshoes.com/product/pum3291/puma-fast-r-nitro-elite-men's-running-shoes",
-   "image": "https://cdn.sportsshoes.com/product/P/PUM3291/PUM3291_800_7.jpg"
   },
   {
    "shoe": "puma-elite",
@@ -3385,32 +3420,6 @@
    "shop": "SportsShoes",
    "model": "Endorphin Pro 5",
    "name": "Endorphin Pro 5",
-   "colour": "White / Black",
-   "gender": "men",
-   "price": 269.99,
-   "was": null,
-   "sizes": [
-    "7",
-    "7.5",
-    "8",
-    "8.5",
-    "9",
-    "9.5",
-    "10",
-    "10.5",
-    "11",
-    "11.5",
-    "12",
-    "13"
-   ],
-   "url": "https://www.sportsshoes.com/product/sau5474/saucony-endorphin-pro-5-men's-running-shoes---aw26",
-   "image": "https://cdn.sportsshoes.com/product/S/SAU5474/SAU5474_800_1.jpg"
-  },
-  {
-   "shoe": "saucony-endorphin",
-   "shop": "SportsShoes",
-   "model": "Endorphin Pro 5",
-   "name": "Endorphin Pro 5",
    "colour": "Citron / Black",
    "gender": "men",
    "price": 269.99,
@@ -3431,6 +3440,32 @@
    ],
    "url": "https://www.sportsshoes.com/product/sau5475/saucony-endorphin-pro-5-men's-running-shoes---aw26",
    "image": "https://cdn.sportsshoes.com/product/S/SAU5475/SAU5475_800_1.jpg"
+  },
+  {
+   "shoe": "saucony-endorphin",
+   "shop": "SportsShoes",
+   "model": "Endorphin Pro 5",
+   "name": "Endorphin Pro 5",
+   "colour": "White / Black",
+   "gender": "men",
+   "price": 269.99,
+   "was": null,
+   "sizes": [
+    "7",
+    "7.5",
+    "8",
+    "8.5",
+    "9",
+    "9.5",
+    "10",
+    "10.5",
+    "11",
+    "11.5",
+    "12",
+    "13"
+   ],
+   "url": "https://www.sportsshoes.com/product/sau5474/saucony-endorphin-pro-5-men's-running-shoes---aw26",
+   "image": "https://cdn.sportsshoes.com/product/S/SAU5474/SAU5474_800_1.jpg"
   },
   {
    "shoe": "saucony-endorphin",
@@ -4194,6 +4229,29 @@
    "model": "SC Elite v6",
    "name": "TCS NYC Marathon SuperComp Elite v6",
    "colour": "Satsuma Orange / Streamsong",
+   "gender": "men",
+   "price": 279.99,
+   "was": null,
+   "sizes": [
+    "7",
+    "7.5",
+    "8",
+    "8.5",
+    "9",
+    "10",
+    "10.5",
+    "11.5",
+    "12.5"
+   ],
+   "url": "https://www.sportsshoes.com/product/new696912/new-balance-tcs-nyc-marathon-supercomp-elite-v6-men's-running-shoes---aw26",
+   "image": "https://cdn.sportsshoes.com/product/N/NEW696912/NEW696912_800_1.png"
+  },
+  {
+   "shoe": "nb-sc-elite",
+   "shop": "SportsShoes",
+   "model": "SC Elite v6",
+   "name": "TCS NYC Marathon SuperComp Elite v6",
+   "colour": "Satsuma Orange / Streamsong",
    "gender": "women",
    "price": 279.99,
    "was": null,
@@ -4211,29 +4269,6 @@
    ],
    "url": "https://www.sportsshoes.com/product/new696914/new-balance-tcs-nyc-marathon-supercomp-elite-v6-women's-running-shoes---aw26",
    "image": "https://cdn.sportsshoes.com/product/N/NEW696914/NEW696914_800_1.png"
-  },
-  {
-   "shoe": "nb-sc-elite",
-   "shop": "SportsShoes",
-   "model": "SC Elite v6",
-   "name": "TCS NYC Marathon SuperComp Elite v6",
-   "colour": "Satsuma Orange / Streamsong",
-   "gender": "men",
-   "price": 279.99,
-   "was": null,
-   "sizes": [
-    "7",
-    "7.5",
-    "8",
-    "8.5",
-    "9",
-    "10",
-    "10.5",
-    "11.5",
-    "12.5"
-   ],
-   "url": "https://www.sportsshoes.com/product/new696912/new-balance-tcs-nyc-marathon-supercomp-elite-v6-men's-running-shoes---aw26",
-   "image": "https://cdn.sportsshoes.com/product/N/NEW696912/NEW696912_800_1.png"
   },
   {
    "shoe": "nb-sc-elite",
@@ -4297,33 +4332,6 @@
    "price": 279.99,
    "was": null,
    "sizes": [
-    "7",
-    "7.5",
-    "8",
-    "8.5",
-    "9",
-    "9.5",
-    "10",
-    "10.5",
-    "11",
-    "11.5",
-    "12",
-    "12.5",
-    "13.5"
-   ],
-   "url": "https://www.sportsshoes.com/product/new696739/new-balance-supercomp-elite-v6-men's-running-shoes---aw26",
-   "image": "https://cdn.sportsshoes.com/product/N/NEW696739/NEW696739_800_1.jpg"
-  },
-  {
-   "shoe": "nb-sc-elite",
-   "shop": "SportsShoes",
-   "model": "SC Elite v6",
-   "name": "SuperComp Elite v6",
-   "colour": "Fresh Air with Alkaline Green",
-   "gender": "men",
-   "price": 279.99,
-   "was": null,
-   "sizes": [
     "7.5",
     "8",
     "8.5",
@@ -4345,24 +4353,26 @@
    "model": "SC Elite v6",
    "name": "SuperComp Elite v6",
    "colour": "Fresh Air with Alkaline Green",
-   "gender": "women",
+   "gender": "men",
    "price": 279.99,
    "was": null,
    "sizes": [
-    "4",
-    "4.5",
-    "5",
-    "5.5",
-    "6",
-    "6.5",
     "7",
     "7.5",
     "8",
     "8.5",
-    "9"
+    "9",
+    "9.5",
+    "10",
+    "10.5",
+    "11",
+    "11.5",
+    "12",
+    "12.5",
+    "13.5"
    ],
-   "url": "https://www.sportsshoes.com/product/new696806/new-balance-supercomp-elite-v6-women's-running-shoes---aw26",
-   "image": "https://cdn.sportsshoes.com/product/N/NEW696806/NEW696806_800_1.jpg"
+   "url": "https://www.sportsshoes.com/product/new696739/new-balance-supercomp-elite-v6-men's-running-shoes---aw26",
+   "image": "https://cdn.sportsshoes.com/product/N/NEW696739/NEW696739_800_1.jpg"
   },
   {
    "shoe": "nb-sc-elite",
@@ -4390,6 +4400,31 @@
    ],
    "url": "https://www.sportsshoes.com/product/new696895/new-balance-supercomp-elite-v6-men's-running-shoes---aw26",
    "image": "https://cdn.sportsshoes.com/product/N/NEW696895/NEW696895_800_1.jpg"
+  },
+  {
+   "shoe": "nb-sc-elite",
+   "shop": "SportsShoes",
+   "model": "SC Elite v6",
+   "name": "SuperComp Elite v6",
+   "colour": "Fresh Air with Alkaline Green",
+   "gender": "women",
+   "price": 279.99,
+   "was": null,
+   "sizes": [
+    "4",
+    "4.5",
+    "5",
+    "5.5",
+    "6",
+    "6.5",
+    "7",
+    "7.5",
+    "8",
+    "8.5",
+    "9"
+   ],
+   "url": "https://www.sportsshoes.com/product/new696806/new-balance-supercomp-elite-v6-women's-running-shoes---aw26",
+   "image": "https://cdn.sportsshoes.com/product/N/NEW696806/NEW696806_800_1.jpg"
   },
   {
    "shoe": "nb-sc-elite",
