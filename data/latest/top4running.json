@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-13T11:15:06+00:00",
+ "checked": "2026-12-13T15:15:05+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -733,9 +733,7 @@
     "4.5",
     "5",
     "6",
-    "8",
-    "8.5",
-    "9"
+    "8"
    ],
    "url": "https://top4running.ie/p/asics-metaspeed-sky-tokyo-1013a162-300",
    "image": "https://i1.t4s.cz/products/1013a162-300/asics-metaspeed-sky-tokyo-ekiden-1035106-1013a162-3005.png"
@@ -763,8 +761,7 @@
     "9",
     "9.5",
     "10",
-    "10.5",
-    "11"
+    "10.5"
    ],
    "url": "https://top4running.ie/p/asics-metaspeed-edge-tokyo-1013a163-400",
    "image": "https://i1.t4s.cz/products/1013a163-400/asics-metaspeed-edge-tokyo-1130377-1013a163-4005.png"
@@ -913,8 +910,7 @@
    "price": 300.0,
    "was": null,
    "sizes": [
-    "8",
-    "9"
+    "8"
    ],
    "url": "https://top4running.ie/p/asics-metaspeed-ray-1013a176-101",
    "image": "https://i1.t4s.cz/products/1013a176-101/asics-metaspeed-ray-1059201-1013a176-1015.png"
@@ -946,7 +942,6 @@
    "was": null,
    "sizes": [
     "7",
-    "10",
     "10.5"
    ],
    "url": "https://top4running.ie/p/nike-zoomx-vaporfly-next-4-glam-running-shoe-io9571-400",
@@ -1298,21 +1293,6 @@
   {
    "shoe": "puma-elite",
    "shop": "Top4Running",
-   "model": "Deviate Nitro Elite 3",
-   "name": "Puma Deviate Nitro Elite 3",
-   "colour": "orange",
-   "gender": "men",
-   "price": 184.0,
-   "was": null,
-   "sizes": [
-    "11.5"
-   ],
-   "url": "https://top4running.ie/p/puma-deviate-nitro-elite-3-running-shoe-309809-09",
-   "image": "https://i1.t4s.cz/products/309809-09/puma-deviate-nitro-elite-3-993232-309809-09.png"
-  },
-  {
-   "shoe": "puma-elite",
-   "shop": "Top4Running",
    "model": "Deviate Nitro Elite 4",
    "name": "Puma Deviate Nitro Elite 4",
    "colour": "white",
@@ -1333,6 +1313,21 @@
    ],
    "url": "https://top4running.ie/p/puma-deviate-nitro-elite-alpine-snow-bla-315048-01",
    "image": "https://i1.t4s.cz/products/315048-01/puma-deviate-nitro-elite-alpine-snow-bla-1282139-315048-011.png"
+  },
+  {
+   "shoe": "puma-elite",
+   "shop": "Top4Running",
+   "model": "Deviate Nitro Elite 3",
+   "name": "Puma Deviate Nitro Elite 3",
+   "colour": "orange",
+   "gender": "men",
+   "price": 184.0,
+   "was": null,
+   "sizes": [
+    "11.5"
+   ],
+   "url": "https://top4running.ie/p/puma-deviate-nitro-elite-3-running-shoe-309809-09",
+   "image": "https://i1.t4s.cz/products/309809-09/puma-deviate-nitro-elite-3-993232-309809-09.png"
   },
   {
    "shoe": "puma-elite",
@@ -2791,8 +2786,7 @@
    "sizes": [
     "8.5",
     "9",
-    "10",
-    "12"
+    "10"
    ],
    "url": "https://top4running.ie/p/on-running-cloudboom-strike-3me30484834",
    "image": "https://i1.t4s.cz/products/3me30484834/on-running-cloudboom-strike-1068785-3me304848341.png"
