@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-13T15:15:05+00:00",
+ "checked": "2026-12-13T19:15:04+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -761,7 +761,8 @@
     "9",
     "9.5",
     "10",
-    "10.5"
+    "10.5",
+    "11"
    ],
    "url": "https://top4running.ie/p/asics-metaspeed-edge-tokyo-1013a163-400",
    "image": "https://i1.t4s.cz/products/1013a163-400/asics-metaspeed-edge-tokyo-1130377-1013a163-4005.png"
@@ -1293,6 +1294,21 @@
   {
    "shoe": "puma-elite",
    "shop": "Top4Running",
+   "model": "Deviate Nitro Elite 3",
+   "name": "Puma Deviate Nitro Elite 3",
+   "colour": "orange",
+   "gender": "men",
+   "price": 184.0,
+   "was": null,
+   "sizes": [
+    "11.5"
+   ],
+   "url": "https://top4running.ie/p/puma-deviate-nitro-elite-3-running-shoe-309809-09",
+   "image": "https://i1.t4s.cz/products/309809-09/puma-deviate-nitro-elite-3-993232-309809-09.png"
+  },
+  {
+   "shoe": "puma-elite",
+   "shop": "Top4Running",
    "model": "Deviate Nitro Elite 4",
    "name": "Puma Deviate Nitro Elite 4",
    "colour": "white",
@@ -1313,21 +1329,6 @@
    ],
    "url": "https://top4running.ie/p/puma-deviate-nitro-elite-alpine-snow-bla-315048-01",
    "image": "https://i1.t4s.cz/products/315048-01/puma-deviate-nitro-elite-alpine-snow-bla-1282139-315048-011.png"
-  },
-  {
-   "shoe": "puma-elite",
-   "shop": "Top4Running",
-   "model": "Deviate Nitro Elite 3",
-   "name": "Puma Deviate Nitro Elite 3",
-   "colour": "orange",
-   "gender": "men",
-   "price": 184.0,
-   "was": null,
-   "sizes": [
-    "11.5"
-   ],
-   "url": "https://top4running.ie/p/puma-deviate-nitro-elite-3-running-shoe-309809-09",
-   "image": "https://i1.t4s.cz/products/309809-09/puma-deviate-nitro-elite-3-993232-309809-09.png"
   },
   {
    "shoe": "puma-elite",
@@ -2206,7 +2207,6 @@
     "9",
     "9.5",
     "10",
-    "11",
     "12"
    ],
    "url": "https://top4running.ie/p/new-balance-supercomp-elite-v6-running-shoe-mrcel-9n3",
@@ -2752,6 +2752,23 @@
    "shop": "Top4Running",
    "model": "Cloudboom Strike",
    "name": "shoes On Running Cloudboom Strike",
+   "colour": "",
+   "gender": "men",
+   "price": 182.0,
+   "was": null,
+   "sizes": [
+    "8.5",
+    "9",
+    "10"
+   ],
+   "url": "https://top4running.ie/p/on-running-cloudboom-strike-3me30484834",
+   "image": "https://i1.t4s.cz/products/3me30484834/on-running-cloudboom-strike-1068785-3me304848341.png"
+  },
+  {
+   "shoe": "on-cloudboom",
+   "shop": "Top4Running",
+   "model": "Cloudboom Strike",
+   "name": "shoes On Running Cloudboom Strike",
    "colour": "orange",
    "gender": "men",
    "price": 184.8,
@@ -2773,23 +2790,6 @@
    ],
    "url": "https://top4running.ie/p/on-running-cloudboom-strike-3me30484836",
    "image": "https://i1.t4s.cz/products/3me30484836/on-running-cloudboom-strike-1091109-3me304848361.png"
-  },
-  {
-   "shoe": "on-cloudboom",
-   "shop": "Top4Running",
-   "model": "Cloudboom Strike",
-   "name": "shoes On Running Cloudboom Strike",
-   "colour": "",
-   "gender": "men",
-   "price": 182.0,
-   "was": null,
-   "sizes": [
-    "8.5",
-    "9",
-    "10"
-   ],
-   "url": "https://top4running.ie/p/on-running-cloudboom-strike-3me30484834",
-   "image": "https://i1.t4s.cz/products/3me30484834/on-running-cloudboom-strike-1068785-3me304848341.png"
   },
   {
    "shoe": "on-cloudboom",
@@ -2929,7 +2929,6 @@
     "5.5",
     "7",
     "7.5",
-    "8.5",
     "9.5",
     "10",
     "10.5"
