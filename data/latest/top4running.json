@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16T07:15:16+00:00",
+ "checked": "2026-12-16T11:24:08+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -427,6 +427,21 @@
   {
    "shoe": "adios-pro",
    "shop": "Top4Running",
+   "model": "Adios Pro 4",
+   "name": "adidas Adizero Adios Pro 4",
+   "colour": "white",
+   "gender": "men",
+   "price": 187.9,
+   "was": null,
+   "sizes": [
+    "8.5"
+   ],
+   "url": "https://top4running.ie/p/adidas-adizero-adios-pro-4-running-shoe-jr7088",
+   "image": "https://i1.t4s.cz/products/jr7088/adidas-adizero-adios-pro-4-1037837-jr70882.png"
+  },
+  {
+   "shoe": "adios-pro",
+   "shop": "Top4Running",
    "model": "Adios Pro 5",
    "name": "adidas Adizero Adios Pro 5",
    "colour": "white",
@@ -560,21 +575,6 @@
    "model": "Adios Pro 4",
    "name": "adidas Adizero Adios Pro 4",
    "colour": "white",
-   "gender": "men",
-   "price": 187.9,
-   "was": null,
-   "sizes": [
-    "8.5"
-   ],
-   "url": "https://top4running.ie/p/adidas-adizero-adios-pro-4-running-shoe-jr7088",
-   "image": "https://i1.t4s.cz/products/jr7088/adidas-adizero-adios-pro-4-1037837-jr70882.png"
-  },
-  {
-   "shoe": "adios-pro",
-   "shop": "Top4Running",
-   "model": "Adios Pro 4",
-   "name": "adidas Adizero Adios Pro 4",
-   "colour": "white",
    "gender": "women",
    "price": 177.5,
    "was": null,
@@ -657,7 +657,6 @@
    "sizes": [
     "9",
     "9.5",
-    "10.5",
     "11",
     "11.5",
     "12"
@@ -925,19 +924,6 @@
    "image": "https://i1.t4s.cz/products/1013a162-101/asics-metaspeed-sky-tokyo-1060680-1013a162-1015.png"
   },
   {
-   "shoe": "metaspeed",
-   "shop": "Top4Running",
-   "model": "Metaspeed Ray",
-   "name": "ASICS Metaspeed Ray",
-   "colour": "white",
-   "gender": "men",
-   "price": 300.0,
-   "was": null,
-   "sizes": [],
-   "url": "https://top4running.ie/p/asics-metaspeed-ray-1013a176-101",
-   "image": "https://i1.t4s.cz/products/1013a176-101/asics-metaspeed-ray-1059201-1013a176-1015.png"
-  },
-  {
    "shoe": "vaporfly",
    "shop": "Top4Running",
    "model": "Vaporfly 4",
@@ -1130,8 +1116,7 @@
    "price": 138.0,
    "was": null,
    "sizes": [
-    "7",
-    "7.5"
+    "7"
    ],
    "url": "https://top4running.ie/p/puma-deviate-nitro-elite-3-digitokyo-running-shoe-women-311918-01",
    "image": "https://i1.t4s.cz/products/311918-01/puma-deviate-nitro-elite-3-digitokyo-971583-311918-01.png"
@@ -1217,28 +1202,6 @@
    ],
    "url": "https://top4running.ie/p/puma-deviate-nitro-elite-4-312127-10",
    "image": "https://i1.t4s.cz/products/312127-10/puma-deviate-nitro-elite-4-1188545-312127-101.png"
-  },
-  {
-   "shoe": "puma-elite",
-   "shop": "Top4Running",
-   "model": "Deviate Nitro Elite 4",
-   "name": "Puma Deviate Nitro Elite 4",
-   "colour": "",
-   "gender": "men",
-   "price": 199.9,
-   "was": null,
-   "sizes": [
-    "8",
-    "8.5",
-    "9",
-    "9.5",
-    "10",
-    "10.5",
-    "11",
-    "12"
-   ],
-   "url": "https://top4running.ie/p/puma-deviate-nitro-elite-4-rc-312907-01",
-   "image": "https://i1.t4s.cz/products/312907-01/puma-deviate-nitro-elite-4-rc-1106342-312907-011.png"
   },
   {
    "shoe": "puma-elite",
@@ -1342,6 +1305,28 @@
    ],
    "url": "https://top4running.ie/p/puma-deviate-nitro-elite-alpine-snow-bla-315049-01",
    "image": "https://i1.t4s.cz/products/315049-01/puma-deviate-nitro-elite-alpine-snow-bla-1282149-315049-011.png"
+  },
+  {
+   "shoe": "puma-elite",
+   "shop": "Top4Running",
+   "model": "Deviate Nitro Elite 4",
+   "name": "Puma Deviate Nitro Elite 4",
+   "colour": "",
+   "gender": "men",
+   "price": 199.9,
+   "was": null,
+   "sizes": [
+    "8",
+    "8.5",
+    "9",
+    "9.5",
+    "10",
+    "10.5",
+    "11",
+    "12"
+   ],
+   "url": "https://top4running.ie/p/puma-deviate-nitro-elite-4-rc-312907-01",
+   "image": "https://i1.t4s.cz/products/312907-01/puma-deviate-nitro-elite-4-rc-1106342-312907-011.png"
   },
   {
    "shoe": "puma-elite",
@@ -2326,7 +2311,6 @@
    "price": 184.5,
    "was": null,
    "sizes": [
-    "3",
     "3.5",
     "4",
     "4.5",
@@ -2393,7 +2377,7 @@
    "name": "New Balance SuperComp Elite v6",
    "colour": "yellow",
    "gender": "men",
-   "price": 266.0,
+   "price": 280.0,
    "was": null,
    "sizes": [
     "7"
@@ -2433,7 +2417,7 @@
    "name": "New Balance SuperComp Elite v6",
    "colour": "yellow",
    "gender": "women",
-   "price": 233.2,
+   "price": 238.0,
    "was": null,
    "sizes": [
     "4",
@@ -2976,7 +2960,6 @@
    "sizes": [
     "4",
     "5.5",
-    "7",
     "9.5",
     "10"
    ],
