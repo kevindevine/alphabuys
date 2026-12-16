@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16T15:15:03+00:00",
+ "checked": "2026-12-16T19:15:07+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -102,7 +102,6 @@
    "price": 207.0,
    "was": null,
    "sizes": [
-    "3.5",
     "4",
     "4.5",
     "5.5",
@@ -327,8 +326,7 @@
     "10",
     "10.5",
     "11",
-    "11.5",
-    "12"
+    "11.5"
    ],
    "url": "https://top4running.ie/p/adidas-adizero-adios-pro-5-m-kj7039",
    "image": "https://i1.t4s.cz/products/kj7039/adidas-adizero-adios-pro-5-m-1227989-kj70391.png"
@@ -428,9 +426,11 @@
    "name": "adidas Adizero Adios Pro 4",
    "colour": "white",
    "gender": "men",
-   "price": 250.0,
+   "price": 187.9,
    "was": null,
-   "sizes": [],
+   "sizes": [
+    "8.5"
+   ],
    "url": "https://top4running.ie/p/adidas-adizero-adios-pro-4-running-shoe-jr7088",
    "image": "https://i1.t4s.cz/products/jr7088/adidas-adizero-adios-pro-4-1037837-jr70882.png"
   },
@@ -2955,7 +2955,6 @@
    "sizes": [
     "4",
     "5.5",
-    "9.5",
     "10"
    ],
    "url": "https://top4running.ie/p/brooks-hyperion-elite-5-1000491d756",
