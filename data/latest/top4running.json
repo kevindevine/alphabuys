@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17T15:15:08+00:00",
+ "checked": "2026-12-17T19:15:05+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -527,7 +527,8 @@
    "price": 174.0,
    "was": null,
    "sizes": [
-    "7.5"
+    "7.5",
+    "10.5"
    ],
    "url": "https://top4running.ie/p/adidas-adizero-adios-pro-4-running-shoe-ki1465",
    "image": "https://i1.t4s.cz/products/ki1465/adidas-adizero-adios-pro-4-running-shoe-1119405-ki14651.png"
@@ -557,6 +558,8 @@
    "price": 175.0,
    "was": null,
    "sizes": [
+    "5",
+    "6.5",
     "9"
    ],
    "url": "https://top4running.ie/p/adidas-adizero-adios-pro-4-running-shoe-women-js2580",
@@ -697,7 +700,6 @@
    "was": null,
    "sizes": [
     "5",
-    "5.5",
     "6.5"
    ],
    "url": "https://top4running.ie/p/adidas-adizero-adios-pro-4-running-shoe-women-ki1471",
