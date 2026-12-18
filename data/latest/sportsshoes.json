@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17T22:17:25+00:00",
+ "checked": "2026-12-18T05:39:19+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -59,6 +59,21 @@
    "model": "Alphafly 4",
    "name": "Alphafly 4",
    "colour": "Sea Glass/ Laser Crimson/ Phantom/ Burgundy Ash",
+   "gender": "men",
+   "price": 279.99,
+   "was": null,
+   "sizes": [
+    "6.5"
+   ],
+   "url": "https://www.sportsshoes.com/product/nik26570/nike-alphafly-4-men's-running-shoes---sp27",
+   "image": "https://cdn.sportsshoes.com/product/N/NIK26570/NIK26570_800_1.jpg"
+  },
+  {
+   "shoe": "alphafly",
+   "shop": "SportsShoes",
+   "model": "Alphafly 4",
+   "name": "Alphafly 4",
+   "colour": "Sea Glass/ Laser Crimson/ Phantom/ Burgundy Ash",
    "gender": "women",
    "price": 279.99,
    "was": null,
@@ -68,21 +83,6 @@
    ],
    "url": "https://www.sportsshoes.com/product/nik26571/nike-alphafly-4-women's-running-shoes---sp27",
    "image": "https://cdn.sportsshoes.com/product/N/NIK26571/NIK26571_800_1.jpg"
-  },
-  {
-   "shoe": "alphafly",
-   "shop": "SportsShoes",
-   "model": "Alphafly 4",
-   "name": "Alphafly 4",
-   "colour": "Sea Glass/ Laser Crimson/ Phantom/ Burgundy Ash",
-   "gender": "men",
-   "price": 279.99,
-   "was": null,
-   "sizes": [
-    "6.5"
-   ],
-   "url": "https://www.sportsshoes.com/product/nik26570/nike-alphafly-4-men's-running-shoes---sp27",
-   "image": "https://cdn.sportsshoes.com/product/N/NIK26570/NIK26570_800_1.jpg"
   },
   {
    "shoe": "alphafly",
@@ -495,6 +495,23 @@
    "model": "Adios Pro 5",
    "name": "Adizero Adios Pro 5",
    "colour": "Solar Turbo / Core Black / Lucid Red",
+   "gender": "women",
+   "price": 249.99,
+   "was": null,
+   "sizes": [
+    "5",
+    "6.5",
+    "8"
+   ],
+   "url": "https://www.sportsshoes.com/product/adi19453/adidas-adizero-adios-pro-5-women's-running-shoes---ss27",
+   "image": "https://cdn.sportsshoes.com/product/A/ADI19453/ADI19453_800_1.jpg"
+  },
+  {
+   "shoe": "adios-pro",
+   "shop": "SportsShoes",
+   "model": "Adios Pro 5",
+   "name": "Adizero Adios Pro 5",
+   "colour": "Solar Turbo / Core Black / Lucid Red",
    "gender": "men",
    "price": 249.99,
    "was": null,
@@ -506,23 +523,6 @@
    ],
    "url": "https://www.sportsshoes.com/product/adi19450/adidas-adizero-adios-pro-5-men's-running-shoes---ss27",
    "image": "https://cdn.sportsshoes.com/product/A/ADI19450/ADI19450_800_1.jpg"
-  },
-  {
-   "shoe": "adios-pro",
-   "shop": "SportsShoes",
-   "model": "Adios Pro 5",
-   "name": "Adizero Adios Pro 5",
-   "colour": "Solar Turbo / Core Black / Lucid Red",
-   "gender": "women",
-   "price": 249.99,
-   "was": null,
-   "sizes": [
-    "5",
-    "6.5",
-    "8"
-   ],
-   "url": "https://www.sportsshoes.com/product/adi19453/adidas-adizero-adios-pro-5-women's-running-shoes---ss27",
-   "image": "https://cdn.sportsshoes.com/product/A/ADI19453/ADI19453_800_1.jpg"
   },
   {
    "shoe": "adios-pro",
@@ -610,7 +610,6 @@
    "price": 199.99,
    "was": 249.99,
    "sizes": [
-    "6",
     "7"
    ],
    "url": "https://www.sportsshoes.com/product/adi19045/adidas-adizero-adios-pro-4-women's-running-shoes",
@@ -719,28 +718,6 @@
    ],
    "url": "https://www.sportsshoes.com/product/adi18960/adidas-adizero-adios-pro-4-men's-running-shoes---aw26",
    "image": "https://cdn.sportsshoes.com/product/A/ADI18960/ADI18960_800_1.jpg"
-  },
-  {
-   "shoe": "adios-pro",
-   "shop": "SportsShoes",
-   "model": "Adios Pro 4",
-   "name": "Adizero Adios Pro 4",
-   "colour": "Purple Tint/Solar Purple/Signal Green",
-   "gender": "women",
-   "price": 174.99,
-   "was": 249.99,
-   "sizes": [
-    "5",
-    "5.5",
-    "6",
-    "6.5",
-    "7",
-    "7.5",
-    "8",
-    "8.5"
-   ],
-   "url": "https://www.sportsshoes.com/product/adi19043/adidas-adizero-adios-pro-4-women's-running-shoes---aw26",
-   "image": "https://cdn.sportsshoes.com/product/A/ADI19043/ADI19043_800_1.jpg"
   },
   {
    "shoe": "adios-pro",
@@ -2782,8 +2759,7 @@
    "price": 223.99,
    "was": 319.99,
    "sizes": [
-    "10",
-    "13"
+    "10"
    ],
    "url": "https://www.sportsshoes.com/product/sau5541/saucony-endorphin-elite-3-running-shoes---aw26",
    "image": "https://cdn.sportsshoes.com/product/S/SAU5541/SAU5541_800_1.png"
@@ -4311,11 +4287,13 @@
    "shop": "SportsShoes",
    "model": "SC Elite v6",
    "name": "SuperComp Elite v6",
-   "colour": "Fresh Air with Alkaline Green",
+   "colour": "SATSUMA ORANGE with DIGITAL MIST",
    "gender": "men",
    "price": 279.99,
    "was": null,
    "sizes": [
+    "6.5",
+    "7",
     "7.5",
     "8",
     "8.5",
@@ -4326,10 +4304,10 @@
     "11",
     "11.5",
     "12",
-    "13.5"
+    "12.5"
    ],
-   "url": "https://www.sportsshoes.com/product/new696740/new-balance-supercomp-elite-v6-men's-running-shoes-(2e-width)---ss27",
-   "image": "https://cdn.sportsshoes.com/product/N/NEW696740/NEW696740_800_1.jpg"
+   "url": "https://www.sportsshoes.com/product/new696895/new-balance-supercomp-elite-v6-men's-running-shoes---ss27",
+   "image": "https://cdn.sportsshoes.com/product/N/NEW696895/NEW696895_800_1.jpg"
   },
   {
    "shoe": "nb-sc-elite",
@@ -4361,13 +4339,11 @@
    "shop": "SportsShoes",
    "model": "SC Elite v6",
    "name": "SuperComp Elite v6",
-   "colour": "SATSUMA ORANGE with DIGITAL MIST",
+   "colour": "Fresh Air with Alkaline Green",
    "gender": "men",
    "price": 279.99,
    "was": null,
    "sizes": [
-    "6.5",
-    "7",
     "7.5",
     "8",
     "8.5",
@@ -4378,10 +4354,10 @@
     "11",
     "11.5",
     "12",
-    "12.5"
+    "13.5"
    ],
-   "url": "https://www.sportsshoes.com/product/new696895/new-balance-supercomp-elite-v6-men's-running-shoes---ss27",
-   "image": "https://cdn.sportsshoes.com/product/N/NEW696895/NEW696895_800_1.jpg"
+   "url": "https://www.sportsshoes.com/product/new696740/new-balance-supercomp-elite-v6-men's-running-shoes-(2e-width)---ss27",
+   "image": "https://cdn.sportsshoes.com/product/N/NEW696740/NEW696740_800_1.jpg"
   },
   {
    "shoe": "nb-sc-elite",
@@ -4470,7 +4446,6 @@
     "4",
     "4.5",
     "5.5",
-    "6",
     "9"
    ],
    "url": "https://www.sportsshoes.com/product/new696601/new-balance-fuelcell-supercomp-elite-v5-london-edition-women's-running-shoes",
@@ -4673,6 +4648,29 @@
    ],
    "url": "https://www.sportsshoes.com/product/new696141/new-balance-fuelcell-supercomp-elite-v5-new-york-edition-women's-running-shoes",
    "image": "https://cdn.sportsshoes.com/product/N/NEW696141/NEW696141_800_1.jpg"
+  },
+  {
+   "shoe": "nb-sc-elite",
+   "shop": "SportsShoes",
+   "model": "SC Elite v5",
+   "name": "FuelCell SuperComp Elite v5",
+   "colour": "Urgent Red with White and Black",
+   "gender": "men",
+   "price": 195.99,
+   "was": 279.99,
+   "sizes": [
+    "6.5",
+    "7",
+    "7.5",
+    "8",
+    "8.5",
+    "9",
+    "10",
+    "10.5",
+    "12"
+   ],
+   "url": "https://www.sportsshoes.com/product/new695999/new-balance-fuelcell-supercomp-elite-v5-men's-running-shoes",
+   "image": "https://cdn.sportsshoes.com/product/N/NEW695999/NEW695999_800_1.jpg"
   },
   {
    "shoe": "nb-sc-elite",
