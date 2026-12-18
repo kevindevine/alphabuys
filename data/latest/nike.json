@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18T05:39:19+00:00",
+ "checked": "2026-12-18T13:03:34+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -61,10 +61,40 @@
     "7.5",
     "8",
     "8.5",
+    "9",
     "9.5"
    ],
    "url": "https://www.nike.com/ie/t/alphafly-4-womens-road-racing-shoes-rzUBgdrR/IM5547-600",
    "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/d1496282-44e3-40d2-aa3b-8906330c2426/W+AIR+ZOOM+ALPHAFLY+NEXT%25+4.png"
+  },
+  {
+   "shoe": "alphafly",
+   "shop": "Nike",
+   "model": "Alphafly 4",
+   "name": "Nike Alphafly 4",
+   "colour": "Purple Fade/Stealth/Volt/Dark Raisin",
+   "gender": "women",
+   "price": 279.99,
+   "was": null,
+   "sizes": [
+    "2.5",
+    "3",
+    "3.5",
+    "4",
+    "4.5",
+    "5",
+    "5.5",
+    "6",
+    "6.5",
+    "7",
+    "7.5",
+    "8",
+    "8.5",
+    "9",
+    "9.5"
+   ],
+   "url": "https://www.nike.com/ie/t/alphafly-4-womens-road-racing-shoes-rzUBgdrR/IM5547-500",
+   "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/46a89db3-abc1-4e56-b479-02583039e5a1/W+AIR+ZOOM+ALPHAFLY+NEXT%25+4.png"
   },
   {
    "shoe": "vaporfly",
@@ -294,7 +324,6 @@
    "price": 259.99,
    "was": null,
    "sizes": [
-    "3",
     "3.5",
     "4",
     "4.5",
