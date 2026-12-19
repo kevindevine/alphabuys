@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-19T09:27:48+00:00",
+ "checked": "2026-12-19T17:12:34+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -138,6 +138,26 @@
    ],
    "url": "https://www.zalando.ie/adidas-performance-adizero-adios-pro-5-road-running-shoes-ftwwhtcblacksoltur-ad542a5x8-a11.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/2008f4c0452743e5a69e8a9ec5edb0e7/f10fa27c8d57467db6201b05b4c18af4.jpg?imwidth=400&filter=packshot"
+  },
+  {
+   "shoe": "adios-pro",
+   "shop": "Zalando",
+   "model": "Adios Pro 4",
+   "name": "Adizero Adios Pro 4",
+   "colour": "lucid pink/lucid orange/iron metallic",
+   "gender": "women",
+   "price": 250.0,
+   "was": null,
+   "sizes": [
+    "3.5",
+    "4",
+    "5",
+    "5.5",
+    "6",
+    "6.5"
+   ],
+   "url": "https://www.zalando.ie/adidas-performance-adizero-adios-pro-4-road-running-shoes-lucid-pinklucid-orangeiron-metallic-ad541a2fg-j12.html",
+   "image": "https://img01.ztat.net/article/spp-media-p1/8dd2520814c64a55a23fbbe327ac2196/55b4ef1f708945faa192684fa78dde3f.jpg?imwidth=400&filter=packshot"
   },
   {
    "shoe": "adios-pro",
@@ -563,19 +583,15 @@
    "shop": "Zalando",
    "model": "Adios Pro 4",
    "name": "Adizero Adios Pro 4",
-   "colour": "lucid pink/lucid orange/iron metallic",
+   "colour": "core black/grey five",
    "gender": "women",
-   "price": 250.0,
-   "was": null,
+   "price": 199.95,
+   "was": 250.0,
    "sizes": [
-    "4",
-    "5",
-    "5.5",
-    "6",
-    "6.5"
+    "4.5"
    ],
-   "url": "https://www.zalando.ie/adidas-performance-adizero-adios-pro-4-road-running-shoes-lucid-pinklucid-orangeiron-metallic-ad541a2fg-j12.html",
-   "image": "https://img01.ztat.net/article/spp-media-p1/8dd2520814c64a55a23fbbe327ac2196/55b4ef1f708945faa192684fa78dde3f.jpg?imwidth=400&filter=packshot"
+   "url": "https://www.zalando.ie/adidas-performance-adios-pro-4-road-running-shoes-core-blackgrey-five-ad541a2fg-q11.html",
+   "image": "https://img01.ztat.net/article/spp-media-p1/6e8bbef73162430fb01b65ee3c5ca663/b470ce954c0a4f3095b7fc3814b9f51c.jpg?imwidth=400&filter=packshot"
   },
   {
    "shoe": "adios-pro",
@@ -633,23 +649,6 @@
    "image": "https://img01.ztat.net/article/spp-media-p1/aafd8f21b61f4f6aa06cfb9dd5ece9d9/66ff0502cf894a9b96acc5b5d746ec83.jpg?imwidth=400&filter=packshot"
   },
   {
-   "shoe": "adios-pro",
-   "shop": "Zalando",
-   "model": "Adios Pro 4",
-   "name": "Adizero Adios Pro 4",
-   "colour": "footwear white/team royal blue/pure ruby",
-   "gender": "men",
-   "price": 212.95,
-   "was": 250.0,
-   "sizes": [
-    "6.5",
-    "7.5",
-    "8"
-   ],
-   "url": "https://www.zalando.ie/adidas-performance-adizero-adios-pro-4-road-running-shoes-footwear-whiteteam-royal-bluepure-ruby-ad542a5gq-a15.html",
-   "image": "https://img01.ztat.net/article/spp-media-p1/c848e40a95194a54b9110727affaa82a/e1d159b7930d47e2bc66c4ad05746afd.jpg?imwidth=400&filter=packshot"
-  },
-  {
    "shoe": "vaporfly",
    "shop": "Zalando",
    "model": "Vaporfly 4",
@@ -671,6 +670,27 @@
    ],
    "url": "https://www.zalando.ie/nike-performance-vaporfly-next-road-running-shoes-racer-bluewhiteblue-lightningatomic-pinkindigo-burstvolt-tint-n1242a36j-k11.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/5fc0fafc4f4d42098baa94af720ba655/2aef6141e1fc4108b34c3fcafccadb30.jpg?imwidth=400&filter=packshot"
+  },
+  {
+   "shoe": "vaporfly",
+   "shop": "Zalando",
+   "model": "Vaporfly 1",
+   "name": "Vaporfly",
+   "colour": "citron pulse/indigo burst/laser orange/volt ice/hyper violet/sapphire",
+   "gender": "men",
+   "price": 220.95,
+   "was": 260.0,
+   "sizes": [
+    "5.5",
+    "6",
+    "7",
+    "11",
+    "11.5",
+    "13",
+    "14"
+   ],
+   "url": "https://www.zalando.ie/nike-performance-zoomx-vaporfly-next-4-road-running-shoes-citron-pulseindigo-burstlaser-orangevolt-icehyper-violetsapphire-n1242a2yu-h11.html",
+   "image": "https://img01.ztat.net/article/spp-media-p1/650bc944a4c84a92b4b5143ad7dcf820/bf484cd385824a929ba59b1b6d47e0a9.jpg?imwidth=400&filter=packshot"
   },
   {
    "shoe": "vaporfly",
@@ -824,26 +844,6 @@
   {
    "shoe": "vaporfly",
    "shop": "Zalando",
-   "model": "Vaporfly 1",
-   "name": "Vaporfly",
-   "colour": "citron pulse/indigo burst/laser orange/volt ice/hyper violet/sapphire",
-   "gender": "men",
-   "price": 220.95,
-   "was": 260.0,
-   "sizes": [
-    "5.5",
-    "6",
-    "7",
-    "11.5",
-    "13",
-    "14"
-   ],
-   "url": "https://www.zalando.ie/nike-performance-zoomx-vaporfly-next-4-road-running-shoes-citron-pulseindigo-burstlaser-orangevolt-icehyper-violetsapphire-n1242a2yu-h11.html",
-   "image": "https://img01.ztat.net/article/spp-media-p1/650bc944a4c84a92b4b5143ad7dcf820/bf484cd385824a929ba59b1b6d47e0a9.jpg?imwidth=400&filter=packshot"
-  },
-  {
-   "shoe": "vaporfly",
-   "shop": "Zalando",
    "model": "Vaporfly 4",
    "name": "Vaporfly 4 Ek",
    "colour": "silt red/green shock/fire pink/bright ceramic/persian violet/spruce aura",
@@ -872,6 +872,26 @@
    ],
    "url": "https://www.zalando.ie/nike-performance-zoomx-vaporfly-next-4-road-running-shoes-whiteblackhyper-pinkmint-foamsilt-redglacier-blue-n1242a2yu-a12.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/4c54a0ce4af44aac9570951d0e471820/024d645f653947b099117b847fc92d1b.jpg?imwidth=400&filter=packshot"
+  },
+  {
+   "shoe": "puma-elite",
+   "shop": "Zalando",
+   "model": "Deviate Nitro Elite 4",
+   "name": "Deviate Nitro Elite 4",
+   "colour": "ultra red-inky depths- white",
+   "gender": "men",
+   "price": 250.0,
+   "was": null,
+   "sizes": [
+    "6",
+    "7.5",
+    "8",
+    "9",
+    "9.5",
+    "10.5"
+   ],
+   "url": "https://www.zalando.ie/puma-deviate-nitro-elite-4-trail-running-shoes-ultra-red-inky-depths-white-pu142a288-a11.html",
+   "image": "https://img01.ztat.net/article/spp-media-p1/1e9f1dfb1ba2443db0525d7f452bc58f/c9d747b27e794d6db5a9246d61c4aa68.jpg?imwidth=400&filter=packshot"
   },
   {
    "shoe": "puma-elite",
@@ -974,25 +994,6 @@
    ],
    "url": "https://www.zalando.ie/puma-deviate-nitro-elite-4-puma-x-hyrox-trail-running-shoes-intense-mint-light-lavender-pu142a27q-l11.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/9334f78c02354c4bb8d4ccddbd9a3366/cd71ccc6382041319fd68b731d834740.jpg?imwidth=400&filter=packshot"
-  },
-  {
-   "shoe": "puma-elite",
-   "shop": "Zalando",
-   "model": "Deviate Nitro Elite 4",
-   "name": "Deviate Nitro Elite 4",
-   "colour": "ultra red-inky depths- white",
-   "gender": "men",
-   "price": 250.0,
-   "was": null,
-   "sizes": [
-    "6",
-    "8",
-    "9",
-    "9.5",
-    "10.5"
-   ],
-   "url": "https://www.zalando.ie/puma-deviate-nitro-elite-4-trail-running-shoes-ultra-red-inky-depths-white-pu142a288-a11.html",
-   "image": "https://img01.ztat.net/article/spp-media-p1/1e9f1dfb1ba2443db0525d7f452bc58f/c9d747b27e794d6db5a9246d61c4aa68.jpg?imwidth=400&filter=packshot"
   },
   {
    "shoe": "puma-elite",
