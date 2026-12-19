@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18T13:03:34+00:00",
+ "checked": "2026-12-19T00:43:29+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -251,26 +251,6 @@
    "shoe": "adios-pro",
    "shop": "Sports Direct",
    "model": "Adios Pro 4",
-   "name": "Adios PRO 4 Women's Road Running Shoes",
-   "colour": "White/Mint",
-   "gender": "women",
-   "price": 175.0,
-   "was": 250.0,
-   "sizes": [
-    "5",
-    "5.5",
-    "6",
-    "6.5",
-    "7",
-    "8"
-   ],
-   "url": "https://ie.sportsdirect.com/adidas-womens-adios-pro-4-road-running-shoes-211931#colcode=21193101",
-   "image": "https://cdn.media.amplience.net/i/frasersdev/21193101_o?fmt=auto&w=345&h=345&v=1"
-  },
-  {
-   "shoe": "adios-pro",
-   "shop": "Sports Direct",
-   "model": "Adios Pro 4",
    "name": "Adizero Adios PRO 4 Men's Road Running Shoes",
    "colour": "Dark Bl/Yllw",
    "gender": "men",
@@ -288,6 +268,26 @@
    ],
    "url": "https://ie.sportsdirect.com/adidas-mens-adios-pro-4-road-running-shoes-211984#colcode=21198418",
    "image": "https://cdn.media.amplience.net/i/frasersdev/21198418_o?fmt=auto&w=345&h=345&v=1"
+  },
+  {
+   "shoe": "adios-pro",
+   "shop": "Sports Direct",
+   "model": "Adios Pro 4",
+   "name": "Adios PRO 4 Women's Road Running Shoes",
+   "colour": "White/Mint",
+   "gender": "women",
+   "price": 175.0,
+   "was": 250.0,
+   "sizes": [
+    "5",
+    "5.5",
+    "6",
+    "6.5",
+    "7",
+    "8"
+   ],
+   "url": "https://ie.sportsdirect.com/adidas-womens-adios-pro-4-road-running-shoes-211931#colcode=21193101",
+   "image": "https://cdn.media.amplience.net/i/frasersdev/21193101_o?fmt=auto&w=345&h=345&v=1"
   },
   {
    "shoe": "adios-pro",
@@ -537,8 +537,7 @@
    "price": 78.0,
    "was": 260.0,
    "sizes": [
-    "5",
-    "7"
+    "5"
    ],
    "url": "https://ie.sportsdirect.com/nike-vaporfly-4-road-running-shoes-womens-212819#colcode=21281918",
    "image": "https://cdn.media.amplience.net/i/frasersdev/21281918_o?fmt=auto&w=345&h=345&v=1"
@@ -814,9 +813,7 @@
    "price": 190.0,
    "was": 260.0,
    "sizes": [
-    "8.5",
     "9",
-    "9.5",
     "10",
     "11",
     "12"
@@ -1181,8 +1178,7 @@
    "was": 280.0,
    "sizes": [
     "4",
-    "6",
-    "7"
+    "6"
    ],
    "url": "https://ie.sportsdirect.com/new-balance-womens-fuelcell-supercomp-elite-fast-running-shoes-210828#colcode=21082806",
    "image": "https://cdn.media.amplience.net/i/frasersdev/21082806_o?fmt=auto&w=345&h=345&v=1"
