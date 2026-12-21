@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-20T19:25:27+00:00",
+ "checked": "2026-12-21T00:31:41+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -625,7 +625,8 @@
    "was": 250.0,
    "sizes": [
     "4.5",
-    "5"
+    "5",
+    "7.5"
    ],
    "url": "https://www.zalando.ie/adidas-performance-adizero-adios-pro-4-road-running-shoes-off-whitelight-bluebright-red-ad541a2li-k11.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/0247cda343cc4a7eb1bb87e7941ab84b/4462b46a05a24ee7a4ce4b3e4b99ac18.jpg?imwidth=400&filter=packshot"
@@ -1087,7 +1088,7 @@
    "price": 271.95,
    "was": 320.0,
    "sizes": [
-    "5",
+    "6",
     "6.5"
    ],
    "url": "https://www.zalando.ie/saucony-endorphin-elite-unisex-road-running-shoes-whitemulti-s2344a00e-a13.html",
@@ -1191,7 +1192,6 @@
    "price": 202.95,
    "was": 270.0,
    "sizes": [
-    "3",
     "3.5",
     "4",
     "4.5",
@@ -1200,8 +1200,7 @@
     "6",
     "6.5",
     "7",
-    "7.5",
-    "8.5"
+    "7.5"
    ],
    "url": "https://www.zalando.ie/saucony-endorphin-pro-5-road-running-shoes-tart-s2341a09w-e11.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/12bf4fdac03e41cabc70685ec7c7a518/371f23d244174d7ea946dccbcd4f2c8c.jpg?imwidth=400&filter=packshot"
@@ -1268,10 +1267,26 @@
     "6.5",
     "7",
     "7.5",
+    "9.5",
     "11.5"
    ],
    "url": "https://www.zalando.ie/saucony-endorphin-pro-5-trail-running-shoes-fuego-s2342a0bc-h11.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/52660ee44e0b4e58b84d2b38a77ba0f1/a69bf2b017b645f99dc8b97870fab0a5.jpg?imwidth=400&filter=packshot"
+  },
+  {
+   "shoe": "saucony-endorphin",
+   "shop": "Zalando",
+   "model": "Endorphin Pro 5",
+   "name": "Endorphin Pro 5",
+   "colour": "white/multi-coloured",
+   "gender": "men",
+   "price": 229.95,
+   "was": 270.0,
+   "sizes": [
+    "8.5"
+   ],
+   "url": "https://www.zalando.ie/saucony-endorphin-pro-5-trail-running-shoes-whitemulti-coloured-s2342a0bc-a11.html",
+   "image": "https://img01.ztat.net/article/spp-media-p1/fb11e66cebd24e969c116e03cfc00262/2b3f0ea497564cf88cdceedb4e1e5f15.jpg?imwidth=400&filter=packshot"
   },
   {
    "shoe": "saucony-endorphin",
