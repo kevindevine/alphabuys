@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22T10:31:09+00:00",
+ "checked": "2026-12-22T19:28:48+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -247,19 +247,6 @@
   {
    "shoe": "adios-pro",
    "shop": "Mister Running",
-   "model": "Adios Pro 4",
-   "name": "adidas Adizero Adios Pro 4",
-   "colour": "Solar Yellow/Aurora Plum/Powder Plum",
-   "gender": "men",
-   "price": 149.9,
-   "was": 250.0,
-   "sizes": [],
-   "url": "https://www.misterrunning.com/en/adidas-adizero-adios-pro-4-mens-running-shoes-solar-yellow-jp6623.html",
-   "image": "https://www.misterrunning.com/media/products/2025-media-09/jp6623_A-600x600.jpg"
-  },
-  {
-   "shoe": "adios-pro",
-   "shop": "Mister Running",
    "model": "Adios Pro 5",
    "name": "adidas Adizero Adios Pro 5",
    "colour": "Clear Sky/Carbon/Silver Metallic",
@@ -280,6 +267,19 @@
    ],
    "url": "https://www.misterrunning.com/en/adidas-adizero-adios-pro-5-mens-running-shoes-clear-sky-carbon-kj7040.html",
    "image": "https://www.misterrunning.com/media/products/2026-media-07/adidas-adizero-adios-pro-5-scarpe-da-running-uomo-clear-sky-kj7040_A-600x600.jpg"
+  },
+  {
+   "shoe": "adios-pro",
+   "shop": "Mister Running",
+   "model": "Adios Pro 4",
+   "name": "adidas Adizero Adios Pro 4",
+   "colour": "Solar Yellow/Aurora Plum/Powder Plum",
+   "gender": "men",
+   "price": 149.9,
+   "was": 250.0,
+   "sizes": [],
+   "url": "https://www.misterrunning.com/en/adidas-adizero-adios-pro-4-mens-running-shoes-solar-yellow-jp6623.html",
+   "image": "https://www.misterrunning.com/media/products/2025-media-09/jp6623_A-600x600.jpg"
   },
   {
    "shoe": "adios-pro",
@@ -543,35 +543,6 @@
   {
    "shoe": "metaspeed",
    "shop": "Mister Running",
-   "model": "Metaspeed Edge Tokyo",
-   "name": "Asics Metaspeed Edge Tokyo",
-   "colour": "White/Flash Coral",
-   "gender": "men",
-   "price": 229.9,
-   "was": 270.0,
-   "sizes": [
-    "5",
-    "5.5",
-    "6",
-    "6.5",
-    "7",
-    "7.5",
-    "8",
-    "8.5",
-    "9",
-    "9.5",
-    "10",
-    "10.5",
-    "11",
-    "11.5",
-    "12"
-   ],
-   "url": "https://www.misterrunning.com/en/asics-metaspeed-edge-tokyo-running-shoes-white-flash-coral-1013a163-102.html",
-   "image": "https://www.misterrunning.com/media/products/2026-media-10/asics-metaspeed-edge-tokyo-scarpe-da-running-white-flash-coral-1013a163-102-A-600x600.jpg"
-  },
-  {
-   "shoe": "metaspeed",
-   "shop": "Mister Running",
    "model": "Metaspeed Sky Tokyo",
    "name": "Asics Metaspeed Sky Tokyo",
    "colour": "White/Flash Coral",
@@ -597,6 +568,35 @@
    ],
    "url": "https://www.misterrunning.com/en/asics-metaspeed-sky-tokyo-running-shoes-white-flash-coral-1013a162-102.html",
    "image": "https://www.misterrunning.com/media/products/2026-media-10/asics-metaspeed-sky-tokyo-scarpe-da-running-white-flash-coral-1013a162-102_A-600x600.jpg"
+  },
+  {
+   "shoe": "metaspeed",
+   "shop": "Mister Running",
+   "model": "Metaspeed Edge Tokyo",
+   "name": "Asics Metaspeed Edge Tokyo",
+   "colour": "White/Flash Coral",
+   "gender": "men",
+   "price": 229.9,
+   "was": 270.0,
+   "sizes": [
+    "5",
+    "5.5",
+    "6",
+    "6.5",
+    "7",
+    "7.5",
+    "8",
+    "8.5",
+    "9",
+    "9.5",
+    "10",
+    "10.5",
+    "11",
+    "11.5",
+    "12"
+   ],
+   "url": "https://www.misterrunning.com/en/asics-metaspeed-edge-tokyo-running-shoes-white-flash-coral-1013a163-102.html",
+   "image": "https://www.misterrunning.com/media/products/2026-media-10/asics-metaspeed-edge-tokyo-scarpe-da-running-white-flash-coral-1013a163-102-A-600x600.jpg"
   },
   {
    "shoe": "vaporfly",
@@ -764,6 +764,21 @@
    "shoe": "vaporfly",
    "shop": "Mister Running",
    "model": "Vaporfly 4",
+   "name": "Nike Vaporfly 4 Se",
+   "colour": "Multi Color/Black/Volt/White",
+   "gender": "men",
+   "price": 134.9,
+   "was": 269.99,
+   "sizes": [
+    "7.5"
+   ],
+   "url": "https://www.misterrunning.com/en/nike-vaporfly-4-se-mens-running-shoes-multi-color-black-volt-im8068-999.html",
+   "image": "https://www.misterrunning.com/media/products/2025-media-09/IM8068-999-A-600x600.jpg"
+  },
+  {
+   "shoe": "vaporfly",
+   "shop": "Mister Running",
+   "model": "Vaporfly 4",
    "name": "Nike Vaporfly 4",
    "colour": "Barely Green/Purple Dynasty/Chalk",
    "gender": "women",
@@ -785,21 +800,6 @@
    ],
    "url": "https://www.misterrunning.com/en/nike-vaporfly-4-womens-running-shoes-barely-green-hf6412-300.html",
    "image": "https://www.misterrunning.com/media/products/2026-media-07/nike-vaporfly-4-scarpe-running-donna-barely-green-hf6412-300-A-600x600.jpg"
-  },
-  {
-   "shoe": "vaporfly",
-   "shop": "Mister Running",
-   "model": "Vaporfly 4",
-   "name": "Nike Vaporfly 4 Se",
-   "colour": "Multi Color/Black/Volt/White",
-   "gender": "men",
-   "price": 134.9,
-   "was": 269.99,
-   "sizes": [
-    "7.5"
-   ],
-   "url": "https://www.misterrunning.com/en/nike-vaporfly-4-se-mens-running-shoes-multi-color-black-volt-im8068-999.html",
-   "image": "https://www.misterrunning.com/media/products/2025-media-09/IM8068-999-A-600x600.jpg"
   },
   {
    "shoe": "vaporfly",
@@ -928,6 +928,7 @@
    "price": 162.5,
    "was": 250.0,
    "sizes": [
+    "9.5",
     "10.5"
    ],
    "url": "https://www.misterrunning.com/en/puma-deviate-nitro-elite-4-mens-running-shoes-light-lavender-312127-08.html",
@@ -1102,7 +1103,8 @@
    "sizes": [
     "7.5",
     "8",
-    "8.5"
+    "8.5",
+    "9"
    ],
    "url": "https://www.misterrunning.com/en/saucony-endorphin-elite-2-running-shoes-white-crimson-s30994-172.html",
    "image": "https://www.misterrunning.com/media/products/2026-media-01/saucony-endorphin-elite-2-scarpe-da-running-white-crimson-s30994-172-A-600x600.jpg"
@@ -1227,6 +1229,21 @@
    ],
    "url": "https://www.misterrunning.com/en/saucony-endorphin-elite-3-running-shoes-vizired-s100981-1019.html",
    "image": "https://www.misterrunning.com/media/products/2026-media-07/s100981-1019_A-600x600.jpg"
+  },
+  {
+   "shoe": "saucony-endorphin",
+   "shop": "Mister Running",
+   "model": "Endorphin Elite 2",
+   "name": "Saucony Endorphin Elite 2",
+   "colour": "Airy/Nightsky",
+   "gender": "men",
+   "price": 149.9,
+   "was": 300.0,
+   "sizes": [
+    "8"
+   ],
+   "url": "https://www.misterrunning.com/en/saucony-endorphin-elite-2-running-shoes-airy-nightsky-s30994-95.html",
+   "image": "https://www.misterrunning.com/media/products/2025-media-11/s30994-95_A-600x600.jpg"
   },
   {
    "shoe": "saucony-endorphin",
@@ -1677,6 +1694,31 @@
    "model": "SC Elite v6",
    "name": "New Balance Supercomp Elite V6 Nyc",
    "colour": "Blue/Yellow",
+   "gender": "men",
+   "price": 207.5,
+   "was": 280.0,
+   "sizes": [
+    "7",
+    "7.5",
+    "8",
+    "8.5",
+    "9",
+    "9.5",
+    "10",
+    "10.5",
+    "11",
+    "11.5",
+    "12.5"
+   ],
+   "url": "https://www.misterrunning.com/en/new-balance-supercomp-elite-v6-nyc-mens-running-shoes-blue-mrcel7rz.html",
+   "image": "https://www.misterrunning.com/media/products/2026-media-08/new-balance-supercomp-elite-v6-nyc-scarpe-running-uomo-blue-mrcel7rz_A-600x600.jpg"
+  },
+  {
+   "shoe": "nb-sc-elite",
+   "shop": "Mister Running",
+   "model": "SC Elite v6",
+   "name": "New Balance Supercomp Elite V6 Nyc",
+   "colour": "Blue/Yellow",
    "gender": "women",
    "price": 209.9,
    "was": 280.0,
@@ -1715,31 +1757,6 @@
    ],
    "url": "https://www.misterrunning.com/en/new-balance-supercomp-elite-v6-womens-running-shoes-fresh-air-wrcel91c.html",
    "image": "https://www.misterrunning.com/media/products/2026-media-07/WRCEL91C-A-600x600.jpg"
-  },
-  {
-   "shoe": "nb-sc-elite",
-   "shop": "Mister Running",
-   "model": "SC Elite v6",
-   "name": "New Balance Supercomp Elite V6 Nyc",
-   "colour": "Blue/Yellow",
-   "gender": "men",
-   "price": 207.5,
-   "was": 280.0,
-   "sizes": [
-    "7",
-    "7.5",
-    "8",
-    "8.5",
-    "9",
-    "9.5",
-    "10",
-    "10.5",
-    "11",
-    "11.5",
-    "12.5"
-   ],
-   "url": "https://www.misterrunning.com/en/new-balance-supercomp-elite-v6-nyc-mens-running-shoes-blue-mrcel7rz.html",
-   "image": "https://www.misterrunning.com/media/products/2026-media-08/new-balance-supercomp-elite-v6-nyc-scarpe-running-uomo-blue-mrcel7rz_A-600x600.jpg"
   },
   {
    "shoe": "hoka-rocket-x",
