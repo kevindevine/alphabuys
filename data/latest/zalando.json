@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T10:30:25+00:00",
+ "checked": "2026-12-23T19:10:23+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -267,7 +267,6 @@
     "3.5",
     "4",
     "5",
-    "5.5",
     "6.5",
     "7",
     "7.5",
@@ -657,17 +656,15 @@
    "shop": "Zalando",
    "model": "Adios Pro 4",
    "name": "Adizero Adios Pro 4",
-   "colour": "core black   iron metallic",
-   "gender": "men",
-   "price": 250.0,
-   "was": null,
+   "colour": "core black/grey five",
+   "gender": "women",
+   "price": 199.95,
+   "was": 250.0,
    "sizes": [
-    "6",
-    "6.5",
-    "7"
+    "4.5"
    ],
-   "url": "https://www.zalando.ie/adidas-performance-road-running-shoes-core-black-iron-metallic-ad542a5gq-q12.html",
-   "image": "https://img01.ztat.net/article/spp-media-p1/3ac366254fb8470a8adf78fac4f6de18/b9e5feb6abc34712ae2a6b5c58f3a1f6.jpg?imwidth=400&filter=packshot"
+   "url": "https://www.zalando.ie/adidas-performance-adios-pro-4-road-running-shoes-core-blackgrey-five-ad541a2fg-q11.html",
+   "image": "https://img01.ztat.net/article/spp-media-p1/6e8bbef73162430fb01b65ee3c5ca663/b470ce954c0a4f3095b7fc3814b9f51c.jpg?imwidth=400&filter=packshot"
   },
   {
    "shoe": "vaporfly",
@@ -813,6 +810,7 @@
     "3.5",
     "4",
     "5",
+    "5.5",
     "6",
     "7.5",
     "8",
@@ -1132,6 +1130,21 @@
   {
    "shoe": "saucony-endorphin",
    "shop": "Zalando",
+   "model": "Endorphin Elite 2",
+   "name": "Endorphin Elite 2 Unisex",
+   "colour": "white/mutant",
+   "gender": "men",
+   "price": 239.95,
+   "was": 300.0,
+   "sizes": [
+    "5"
+   ],
+   "url": "https://www.zalando.ie/saucony-endorphin-elite-2-unisex-road-running-shoes-whitemutant-s2344a00c-m11.html",
+   "image": "https://img01.ztat.net/article/spp-media-p1/19074471c17846289cd26d3cd8399a03/1a2c8e2850c24288a02fb865aaf9bda0.jpg?imwidth=400&filter=packshot"
+  },
+  {
+   "shoe": "saucony-endorphin",
+   "shop": "Zalando",
    "model": "Endorphin Elite 3",
    "name": "Endorphin Elite 3 Unisex",
    "colour": "white/multi",
@@ -1249,6 +1262,7 @@
     "7.5",
     "8.5",
     "10",
+    "10.5",
     "11",
     "11.5",
     "12"
@@ -1342,6 +1356,7 @@
    "price": 229.95,
    "was": 270.0,
    "sizes": [
+    "7",
     "7.5",
     "10",
     "10.5",
@@ -1361,7 +1376,8 @@
    "was": null,
    "sizes": [
     "9",
-    "10"
+    "10",
+    "10.5"
    ],
    "url": "https://www.zalando.ie/saucony-endorphin-pro-5-road-running-shoes-viziredblack-s2342a0bc-g11.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/8a005561499e4fe6aea5e2ba5a20a1d9/f375a5bf93d542378ab42ae144eee634.jpg?imwidth=400&filter=packshot"
@@ -1376,6 +1392,8 @@
    "price": 270.0,
    "was": null,
    "sizes": [
+    "8.5",
+    "9.5",
     "11.5"
    ],
    "url": "https://www.zalando.ie/saucony-endorphin-pro-5-trail-running-shoes-whitetranquil-s2342a0bc-a12.html",
@@ -1456,7 +1474,8 @@
    "was": null,
    "sizes": [
     "10",
-    "10.5"
+    "10.5",
+    "11"
    ],
    "url": "https://www.zalando.ie/new-balance-sc-elite-v6-nyc-marathon-road-running-shoes-satsuma-orange-streamsong-ne242a0rh-h11.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/63d821d8fc3c4e39aad300ee41f9d88d/d9641c40672b40599bcab454a71a855e.jpg?imwidth=400&filter=packshot"
@@ -1483,7 +1502,7 @@
    "shoe": "hoka-rocket-x",
    "shop": "Zalando",
    "model": "Rocket X 3",
-   "name": "Rocket X 3",
+   "name": "Rocket X 3 Unisex",
    "colour": "frost/electric lime",
    "gender": "men",
    "price": 250.0,
@@ -1505,7 +1524,7 @@
    "shoe": "hoka-rocket-x",
    "shop": "Zalando",
    "model": "Rocket X 3",
-   "name": "Rocket X 3",
+   "name": "Rocket X 3 Unisex",
    "colour": "black / neon",
    "gender": "men",
    "price": 250.0,
@@ -1575,21 +1594,6 @@
    ],
    "url": "https://www.zalando.ie/brooks-road-running-shoes-tigerlily-red-white-br944a009-g11.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/b418930400294cefb2b0bd99ad0eb672/f6da2670116a48ec9d056429ce5cf4cf.jpg?imwidth=400&filter=packshot"
-  },
-  {
-   "shoe": "brooks-hyperion-elite",
-   "shop": "Zalando",
-   "model": "Hyperion Elite 5",
-   "name": "Hyperion Elite 5",
-   "colour": "pink clay atomizer blue",
-   "gender": "men",
-   "price": 137.5,
-   "was": 275.0,
-   "sizes": [
-    "8"
-   ],
-   "url": "https://www.zalando.ie/brooks-trainers-pink-clay-atomizer-blue-br944a007-j11.html",
-   "image": "https://img01.ztat.net/article/spp-media-p1/6fbd2be2322147d69a669a480e528712/096342802f274c938355edf8ad9b8a1c.jpg?imwidth=400&filter=packshot"
   },
   {
    "shoe": "brooks-hyperion-elite",
