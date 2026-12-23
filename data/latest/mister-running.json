@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22T19:28:48+00:00",
+ "checked": "2026-12-23T01:29:12+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -251,8 +251,8 @@
    "name": "adidas Adizero Adios Pro 5",
    "colour": "Clear Sky/Carbon/Silver Metallic",
    "gender": "men",
-   "price": 232.5,
-   "was": 260.0,
+   "price": 260.0,
+   "was": null,
    "sizes": [
     "7",
     "7.5",
@@ -288,8 +288,8 @@
    "name": "adidas Adizero Adios Pro 5",
    "colour": "Off White/Shadow Red/Team Royal Blue",
    "gender": "women",
-   "price": 234.9,
-   "was": 260.0,
+   "price": 260.0,
+   "was": null,
    "sizes": [
     "4",
     "4.5",
@@ -547,8 +547,8 @@
    "name": "Asics Metaspeed Sky Tokyo",
    "colour": "White/Flash Coral",
    "gender": "men",
-   "price": 229.9,
-   "was": 270.0,
+   "price": 270.0,
+   "was": null,
    "sizes": [
     "5",
     "5.5",
@@ -576,8 +576,8 @@
    "name": "Asics Metaspeed Edge Tokyo",
    "colour": "White/Flash Coral",
    "gender": "men",
-   "price": 229.9,
-   "was": 270.0,
+   "price": 270.0,
+   "was": null,
    "sizes": [
     "5",
     "5.5",
@@ -941,7 +941,7 @@
    "name": "Puma Deviate Nitro Elite 4",
    "colour": "Sunny Lime/Black",
    "gender": "men",
-   "price": 199.9,
+   "price": 212.5,
    "was": 250.0,
    "sizes": [
     "7",
@@ -1045,7 +1045,7 @@
    "name": "Puma Fast-r Nitro Elite 3",
    "colour": "Light Lavender/Ultra Red",
    "gender": "men",
-   "price": 212.5,
+   "price": 239.9,
    "was": 300.0,
    "sizes": [
     "7",
@@ -1058,21 +1058,6 @@
    ],
    "url": "https://www.misterrunning.com/en/puma-fast-r-nitro-elite-3-mens-running-shoes-light-lavender-312060-12.html",
    "image": "https://www.misterrunning.com/media/products/2026-media-06/puma-fast-r-nitro-elite-3-scarpe-da-running-uomo-light-lavender-312060-12_A-600x600.jpg"
-  },
-  {
-   "shoe": "saucony-endorphin",
-   "shop": "Mister Running",
-   "model": "Endorphin Elite 3",
-   "name": "Saucony Endorphin Elite 3",
-   "colour": "White/Multi",
-   "gender": "men",
-   "price": 189.9,
-   "was": 320.0,
-   "sizes": [
-    "6"
-   ],
-   "url": "https://www.misterrunning.com/en/saucony-endorphin-elite-3-running-shoes-white-multi-s100981-1021.html",
-   "image": "https://www.misterrunning.com/media/products/2026-media-06/saucony-endorphin-elite-3-scarpe-da-running-white-multi-s100981-1021_A-600x600.jpg"
   },
   {
    "shoe": "saucony-endorphin",
@@ -1114,17 +1099,15 @@
    "shop": "Mister Running",
    "model": "Endorphin Elite 2",
    "name": "Saucony Endorphin Elite 2",
-   "colour": "White/Mutant",
+   "colour": "Airy/Nightsky",
    "gender": "men",
    "price": 149.9,
    "was": 300.0,
    "sizes": [
-    "4",
-    "4.5",
-    "5"
+    "8"
    ],
-   "url": "https://www.misterrunning.com/en/saucony-endorphin-elite-2-running-shoes-white-mutant-s30994-97.html",
-   "image": "https://www.misterrunning.com/media/products/2025-media-06/S30994-97_A-600x600.jpg"
+   "url": "https://www.misterrunning.com/en/saucony-endorphin-elite-2-running-shoes-airy-nightsky-s30994-95.html",
+   "image": "https://www.misterrunning.com/media/products/2025-media-11/s30994-95_A-600x600.jpg"
   },
   {
    "shoe": "saucony-endorphin",
@@ -1143,6 +1126,23 @@
    ],
    "url": "https://www.misterrunning.com/en/saucony-endorphin-elite-2-running-shoes-white-vo2-s30994-343.html",
    "image": "https://www.misterrunning.com/media/products/2025-media-10/s30994-343_A-600x600.jpg"
+  },
+  {
+   "shoe": "saucony-endorphin",
+   "shop": "Mister Running",
+   "model": "Endorphin Elite 2",
+   "name": "Saucony Endorphin Elite 2",
+   "colour": "White/Mutant",
+   "gender": "men",
+   "price": 149.9,
+   "was": 300.0,
+   "sizes": [
+    "4",
+    "4.5",
+    "5"
+   ],
+   "url": "https://www.misterrunning.com/en/saucony-endorphin-elite-2-running-shoes-white-mutant-s30994-97.html",
+   "image": "https://www.misterrunning.com/media/products/2025-media-06/S30994-97_A-600x600.jpg"
   },
   {
    "shoe": "saucony-endorphin",
@@ -1210,7 +1210,7 @@
    "name": "Saucony Endorphin Elite 3",
    "colour": "Vizired",
    "gender": "men",
-   "price": 249.9,
+   "price": 284.89,
    "was": 320.0,
    "sizes": [
     "6",
@@ -1229,21 +1229,6 @@
    ],
    "url": "https://www.misterrunning.com/en/saucony-endorphin-elite-3-running-shoes-vizired-s100981-1019.html",
    "image": "https://www.misterrunning.com/media/products/2026-media-07/s100981-1019_A-600x600.jpg"
-  },
-  {
-   "shoe": "saucony-endorphin",
-   "shop": "Mister Running",
-   "model": "Endorphin Elite 2",
-   "name": "Saucony Endorphin Elite 2",
-   "colour": "Airy/Nightsky",
-   "gender": "men",
-   "price": 149.9,
-   "was": 300.0,
-   "sizes": [
-    "8"
-   ],
-   "url": "https://www.misterrunning.com/en/saucony-endorphin-elite-2-running-shoes-airy-nightsky-s30994-95.html",
-   "image": "https://www.misterrunning.com/media/products/2025-media-11/s30994-95_A-600x600.jpg"
   },
   {
    "shoe": "saucony-endorphin",
@@ -1692,6 +1677,29 @@
    "shoe": "nb-sc-elite",
    "shop": "Mister Running",
    "model": "SC Elite v6",
+   "name": "New Balance Supercomp Elite V6",
+   "colour": "Fresh Air/Alkaline Green",
+   "gender": "women",
+   "price": 212.5,
+   "was": 280.0,
+   "sizes": [
+    "4",
+    "4.5",
+    "5",
+    "5.5",
+    "6",
+    "6.5",
+    "7",
+    "7.5",
+    "8"
+   ],
+   "url": "https://www.misterrunning.com/en/new-balance-supercomp-elite-v6-womens-running-shoes-fresh-air-wrcel91c.html",
+   "image": "https://www.misterrunning.com/media/products/2026-media-07/WRCEL91C-A-600x600.jpg"
+  },
+  {
+   "shoe": "nb-sc-elite",
+   "shop": "Mister Running",
+   "model": "SC Elite v6",
    "name": "New Balance Supercomp Elite V6 Nyc",
    "colour": "Blue/Yellow",
    "gender": "men",
@@ -1734,29 +1742,6 @@
    ],
    "url": "https://www.misterrunning.com/en/new-balance-sc-elite-v6-nyc-womens-running-shoes-blue-yellow-wrcel185.html",
    "image": "https://www.misterrunning.com/media/products/2026-media-09/new-balance-sc-elite-v6-nyc-scarpe-running-donna-blue-yellow-wrcel185-A-600x600.jpg"
-  },
-  {
-   "shoe": "nb-sc-elite",
-   "shop": "Mister Running",
-   "model": "SC Elite v6",
-   "name": "New Balance Supercomp Elite V6",
-   "colour": "Fresh Air/Alkaline Green",
-   "gender": "women",
-   "price": 212.5,
-   "was": 280.0,
-   "sizes": [
-    "4",
-    "4.5",
-    "5",
-    "5.5",
-    "6",
-    "6.5",
-    "7",
-    "7.5",
-    "8"
-   ],
-   "url": "https://www.misterrunning.com/en/new-balance-supercomp-elite-v6-womens-running-shoes-fresh-air-wrcel91c.html",
-   "image": "https://www.misterrunning.com/media/products/2026-media-07/WRCEL91C-A-600x600.jpg"
   },
   {
    "shoe": "hoka-rocket-x",

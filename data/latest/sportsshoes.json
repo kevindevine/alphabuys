@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22T19:28:48+00:00",
+ "checked": "2026-12-23T01:29:12+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -2636,6 +2636,32 @@
    "shop": "SportsShoes",
    "model": "Endorphin Elite 3",
    "name": "Endorphin Elite 3",
+   "colour": "Vizired",
+   "gender": "men",
+   "price": 319.99,
+   "was": null,
+   "sizes": [
+    "7",
+    "7.5",
+    "8",
+    "8.5",
+    "9",
+    "9.5",
+    "10",
+    "10.5",
+    "11",
+    "11.5",
+    "12",
+    "13"
+   ],
+   "url": "https://www.sportsshoes.com/product/sau5658/saucony-endorphin-elite-3-running-shoes---ss27",
+   "image": "https://cdn.sportsshoes.com/product/S/SAU5658/SAU5658_800_1.png"
+  },
+  {
+   "shoe": "saucony-endorphin",
+   "shop": "SportsShoes",
+   "model": "Endorphin Elite 3",
+   "name": "Endorphin Elite 3",
    "colour": "White / Eggplant",
    "gender": "men",
    "price": 319.99,
@@ -3213,31 +3239,6 @@
    ],
    "url": "https://www.sportsshoes.com/product/sau5592/saucony-endorphin-pro-5-men's-running-shoes---aw26",
    "image": "https://cdn.sportsshoes.com/product/S/SAU5592/SAU5592_800_1.jpg"
-  },
-  {
-   "shoe": "saucony-endorphin",
-   "shop": "SportsShoes",
-   "model": "Endorphin Pro 5",
-   "name": "Endorphin Pro 5",
-   "colour": "White/Multi",
-   "gender": "women",
-   "price": 188.99,
-   "was": 269.99,
-   "sizes": [
-    "4",
-    "4.5",
-    "5",
-    "5.5",
-    "6",
-    "6.5",
-    "7",
-    "7.5",
-    "8",
-    "8.5",
-    "9"
-   ],
-   "url": "https://www.sportsshoes.com/product/sau5604/saucony-endorphin-pro-5-women's-running-shoes---aw26",
-   "image": "https://cdn.sportsshoes.com/product/S/SAU5604/SAU5604_800_1.jpg"
   },
   {
    "shoe": "saucony-endorphin",
@@ -4114,7 +4115,6 @@
    "sizes": [
     "7",
     "7.5",
-    "8",
     "8.5",
     "9",
     "10",
