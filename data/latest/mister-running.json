@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T10:42:58+00:00",
+ "checked": "2026-12-24T18:58:57+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -212,7 +212,6 @@
    "sizes": [
     "6.5",
     "8",
-    "8.5",
     "10.5",
     "11",
     "11.5"
@@ -321,6 +320,19 @@
   {
    "shoe": "adios-pro",
    "shop": "Mister Running",
+   "model": "Adios Pro 4",
+   "name": "adidas Adizero Adios Pro 4",
+   "colour": "Lucid Pink/Lucid Orange/Iron Metallic",
+   "gender": "women",
+   "price": 149.9,
+   "was": 250.0,
+   "sizes": [],
+   "url": "https://www.misterrunning.com/en/adidas-adizero-adios-pro-4-womens-running-shoes-lucid-pink-kj3064.html",
+   "image": "https://www.misterrunning.com/media/products/2026-media-05/adidas-adizero-adios-pro-4-scarpe-da-running-donna-lucid-pink-kj3064-A-600x600.jpg"
+  },
+  {
+   "shoe": "adios-pro",
+   "shop": "Mister Running",
    "model": "Adios Pro 5",
    "name": "adidas Adizero Adios Pro 5",
    "colour": "Solar Turbo/Core Black/Lucid Red",
@@ -343,19 +355,6 @@
    "shoe": "adios-pro",
    "shop": "Mister Running",
    "model": "Adios Pro 4",
-   "name": "adidas Adizero Adios Pro 4",
-   "colour": "Lucid Pink/Lucid Orange/Iron Metallic",
-   "gender": "women",
-   "price": 149.9,
-   "was": 250.0,
-   "sizes": [],
-   "url": "https://www.misterrunning.com/en/adidas-adizero-adios-pro-4-womens-running-shoes-lucid-pink-kj3064.html",
-   "image": "https://www.misterrunning.com/media/products/2026-media-05/adidas-adizero-adios-pro-4-scarpe-da-running-donna-lucid-pink-kj3064-A-600x600.jpg"
-  },
-  {
-   "shoe": "adios-pro",
-   "shop": "Mister Running",
-   "model": "Adios Pro 4",
    "name": "adidas Adizero Adios Pro 4 Y-3",
    "colour": "Black/Off White/Grey Five",
    "gender": "men",
@@ -364,7 +363,6 @@
    "sizes": [
     "7",
     "7.5",
-    "9",
     "9.5"
    ],
    "url": "https://www.misterrunning.com/en/adidas-adizero-adios-pro-4-y-3-mens-running-shoes-black-ki7128.html",
@@ -713,6 +711,30 @@
    "shoe": "vaporfly",
    "shop": "Mister Running",
    "model": "Vaporfly 4",
+   "name": "Nike Vaporfly 4",
+   "colour": "White/True Berry/Energy/Vivid Purple",
+   "gender": "women",
+   "price": 172.5,
+   "was": 259.99,
+   "sizes": [
+    "4",
+    "4.5",
+    "5",
+    "5.5",
+    "6",
+    "6.5",
+    "7",
+    "7.5",
+    "8",
+    "8.5"
+   ],
+   "url": "https://www.misterrunning.com/en/nike-vaporfly-4-womens-running-shoes-white-true-berry-energy-hf6412-102.html",
+   "image": "https://www.misterrunning.com/media/products/2026-media-09/nike-vaporfly-4-scarpe-da-running-donna-white-true-berry-energy-hf6412-102_A-600x600.jpg"
+  },
+  {
+   "shoe": "vaporfly",
+   "shop": "Mister Running",
+   "model": "Vaporfly 4",
    "name": "Nike Vaporfly 4 Se",
    "colour": "Black/White/Smoke Grey/Grey Fog",
    "gender": "men",
@@ -734,30 +756,6 @@
    ],
    "url": "https://www.misterrunning.com/en/nike-vaporfly-4-se-running-shoes-black-white-smoke-grey-iv4079-001.html",
    "image": "https://www.misterrunning.com/media/products/2026-media-09/IV4079-001_A-600x600.jpg"
-  },
-  {
-   "shoe": "vaporfly",
-   "shop": "Mister Running",
-   "model": "Vaporfly 4",
-   "name": "Nike Vaporfly 4",
-   "colour": "White/True Berry/Energy/Vivid Purple",
-   "gender": "women",
-   "price": 172.5,
-   "was": 259.99,
-   "sizes": [
-    "4",
-    "4.5",
-    "5",
-    "5.5",
-    "6",
-    "6.5",
-    "7",
-    "7.5",
-    "8",
-    "8.5"
-   ],
-   "url": "https://www.misterrunning.com/en/nike-vaporfly-4-womens-running-shoes-white-true-berry-energy-hf6412-102.html",
-   "image": "https://www.misterrunning.com/media/products/2026-media-09/nike-vaporfly-4-scarpe-da-running-donna-white-true-berry-energy-hf6412-102_A-600x600.jpg"
   },
   {
    "shoe": "vaporfly",
@@ -1163,6 +1161,21 @@
   {
    "shoe": "saucony-endorphin",
    "shop": "Mister Running",
+   "model": "Endorphin Elite 2",
+   "name": "Saucony Endorphin Elite 2",
+   "colour": "Coral/White",
+   "gender": "men",
+   "price": 149.9,
+   "was": 300.0,
+   "sizes": [
+    "3.5"
+   ],
+   "url": "https://www.misterrunning.com/en/saucony-endorphin-elite-2-running-shoes-coral-white-s30994-344.html",
+   "image": "https://www.misterrunning.com/media/products/2025-media-07/saucony-endorphin-elite-2-scarpe-da-running-coral-white-s30994-344-A-600x600.jpg"
+  },
+  {
+   "shoe": "saucony-endorphin",
+   "shop": "Mister Running",
    "model": "Endorphin Elite 3",
    "name": "Saucony Endorphin Elite 3",
    "colour": "White/Eggplant",
@@ -1185,21 +1198,6 @@
    ],
    "url": "https://www.misterrunning.com/en/saucony-endorphin-elite-3-running-shoes-white-eggplant-s100981-1024.html",
    "image": "https://www.misterrunning.com/media/products/2026-media-07/s100981-1024_A-600x600.jpg"
-  },
-  {
-   "shoe": "saucony-endorphin",
-   "shop": "Mister Running",
-   "model": "Endorphin Elite 2",
-   "name": "Saucony Endorphin Elite 2",
-   "colour": "Coral/White",
-   "gender": "men",
-   "price": 149.9,
-   "was": 300.0,
-   "sizes": [
-    "3.5"
-   ],
-   "url": "https://www.misterrunning.com/en/saucony-endorphin-elite-2-running-shoes-coral-white-s30994-344.html",
-   "image": "https://www.misterrunning.com/media/products/2025-media-07/saucony-endorphin-elite-2-scarpe-da-running-coral-white-s30994-344-A-600x600.jpg"
   },
   {
    "shoe": "saucony-endorphin",
@@ -1283,6 +1281,25 @@
    "shop": "Mister Running",
    "model": "Endorphin Pro 5",
    "name": "Saucony Endorphin Pro 5",
+   "colour": "White/Tranquil",
+   "gender": "men",
+   "price": 159.9,
+   "was": 270.0,
+   "sizes": [
+    "6.5",
+    "7.5",
+    "8",
+    "9.5",
+    "12"
+   ],
+   "url": "https://www.misterrunning.com/en/saucony-endorphin-pro-5-mens-running-shoes-white-tranquil-s101360-1034.html",
+   "image": "https://www.misterrunning.com/media/products/2026-media-06/saucony-endorphin-pro-5-scarpe-da-running-uomo-white-tranquil-s101360-1034_A-600x600.jpg"
+  },
+  {
+   "shoe": "saucony-endorphin",
+   "shop": "Mister Running",
+   "model": "Endorphin Pro 5",
+   "name": "Saucony Endorphin Pro 5",
    "colour": "Black/Silver",
    "gender": "men",
    "price": 162.5,
@@ -1345,26 +1362,6 @@
    ],
    "url": "https://www.misterrunning.com/en/saucony-endorphin-pro-5-womens-running-shoes-tart-s101308-1003.html",
    "image": "https://www.misterrunning.com/media/products/2026-media-08/S101308-1003-A-600x600.jpg"
-  },
-  {
-   "shoe": "saucony-endorphin",
-   "shop": "Mister Running",
-   "model": "Endorphin Pro 5",
-   "name": "Saucony Endorphin Pro 5",
-   "colour": "White/Tranquil",
-   "gender": "men",
-   "price": 159.9,
-   "was": 270.0,
-   "sizes": [
-    "6.5",
-    "7.5",
-    "8",
-    "8.5",
-    "9.5",
-    "12"
-   ],
-   "url": "https://www.misterrunning.com/en/saucony-endorphin-pro-5-mens-running-shoes-white-tranquil-s101360-1034.html",
-   "image": "https://www.misterrunning.com/media/products/2026-media-06/saucony-endorphin-pro-5-scarpe-da-running-uomo-white-tranquil-s101360-1034_A-600x600.jpg"
   },
   {
    "shoe": "saucony-endorphin",
@@ -1675,26 +1672,24 @@
    "shoe": "nb-sc-elite",
    "shop": "Mister Running",
    "model": "SC Elite v6",
-   "name": "New Balance Supercomp Elite V6 Nyc",
-   "colour": "Blue/Yellow",
-   "gender": "men",
-   "price": 207.5,
+   "name": "New Balance Supercomp Elite V6",
+   "colour": "Fresh Air/Alkaline Green",
+   "gender": "women",
+   "price": 212.5,
    "was": 280.0,
    "sizes": [
+    "4",
+    "4.5",
+    "5",
+    "5.5",
+    "6",
+    "6.5",
     "7",
     "7.5",
-    "8",
-    "8.5",
-    "9",
-    "9.5",
-    "10",
-    "10.5",
-    "11",
-    "11.5",
-    "12.5"
+    "8"
    ],
-   "url": "https://www.misterrunning.com/en/new-balance-supercomp-elite-v6-nyc-mens-running-shoes-blue-mrcel7rz.html",
-   "image": "https://www.misterrunning.com/media/products/2026-media-08/new-balance-supercomp-elite-v6-nyc-scarpe-running-uomo-blue-mrcel7rz_A-600x600.jpg"
+   "url": "https://www.misterrunning.com/en/new-balance-supercomp-elite-v6-womens-running-shoes-fresh-air-wrcel91c.html",
+   "image": "https://www.misterrunning.com/media/products/2026-media-07/WRCEL91C-A-600x600.jpg"
   },
   {
    "shoe": "nb-sc-elite",
@@ -1722,24 +1717,26 @@
    "shoe": "nb-sc-elite",
    "shop": "Mister Running",
    "model": "SC Elite v6",
-   "name": "New Balance Supercomp Elite V6",
-   "colour": "Fresh Air/Alkaline Green",
-   "gender": "women",
-   "price": 212.5,
+   "name": "New Balance Supercomp Elite V6 Nyc",
+   "colour": "Blue/Yellow",
+   "gender": "men",
+   "price": 207.5,
    "was": 280.0,
    "sizes": [
-    "4",
-    "4.5",
-    "5",
-    "5.5",
-    "6",
-    "6.5",
     "7",
     "7.5",
-    "8"
+    "8",
+    "8.5",
+    "9",
+    "9.5",
+    "10",
+    "10.5",
+    "11",
+    "11.5",
+    "12.5"
    ],
-   "url": "https://www.misterrunning.com/en/new-balance-supercomp-elite-v6-womens-running-shoes-fresh-air-wrcel91c.html",
-   "image": "https://www.misterrunning.com/media/products/2026-media-07/WRCEL91C-A-600x600.jpg"
+   "url": "https://www.misterrunning.com/en/new-balance-supercomp-elite-v6-nyc-mens-running-shoes-blue-mrcel7rz.html",
+   "image": "https://www.misterrunning.com/media/products/2026-media-08/new-balance-supercomp-elite-v6-nyc-scarpe-running-uomo-blue-mrcel7rz_A-600x600.jpg"
   },
   {
    "shoe": "hoka-rocket-x",
