@@ -1,6 +1,24 @@
 {
- "checked": "2026-12-24T15:25:38+00:00",
+ "checked": "2026-12-24T19:17:04+00:00",
  "offers": [
+  {
+   "shoe": "metaspeed",
+   "shop": "365rider",
+   "model": "Metaspeed Edge Tokyo",
+   "name": "Asics Metaspeed Edge Tokyo Red White AW25 Unisex Shoes",
+   "colour": "",
+   "gender": "men",
+   "price": 197.15,
+   "was": 274.46,
+   "sizes": [
+    "4",
+    "4.5",
+    "6",
+    "10.5"
+   ],
+   "url": "https://www.365rider.com/en/men-running-shoes/19487-108142-asics-metaspeed-edge-tokyo-red-white-aw25-unisex-shoes.html#/103-size-38_eur",
+   "image": "https://www.365rider.com/90513-home_default/asics-metaspeed-edge-tokyo-red-white-aw25-unisex-shoes.jpg"
+  },
   {
    "shoe": "saucony-endorphin",
    "shop": "365rider",
