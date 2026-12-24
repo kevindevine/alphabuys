@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T19:10:23+00:00",
+ "checked": "2026-12-24T01:35:34+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -73,6 +73,7 @@
    "sizes": [
     "2.5",
     "3",
+    "3.5",
     "4",
     "5.5"
    ],
@@ -267,6 +268,7 @@
     "3.5",
     "4",
     "5",
+    "5.5",
     "6.5",
     "7",
     "7.5",
@@ -1275,6 +1277,26 @@
    "shop": "Zalando",
    "model": "Endorphin Pro 5",
    "name": "Endorphin Pro 5",
+   "colour": "fatigue/black",
+   "gender": "men",
+   "price": 229.95,
+   "was": 270.0,
+   "sizes": [
+    "6.5",
+    "7",
+    "7.5",
+    "10",
+    "10.5",
+    "11"
+   ],
+   "url": "https://www.zalando.ie/saucony-endorphin-pro-5-road-running-shoes-fatigueblack-s2342a0bc-q11.html",
+   "image": "https://img01.ztat.net/article/spp-media-p1/b494931c8af94954b6180928fc1c0a8b/763ebdea537d4ae5b2b00614fa41bc7e.jpg?imwidth=400&filter=packshot"
+  },
+  {
+   "shoe": "saucony-endorphin",
+   "shop": "Zalando",
+   "model": "Endorphin Pro 5",
+   "name": "Endorphin Pro 5",
    "colour": "tart",
    "gender": "women",
    "price": 202.95,
@@ -1308,6 +1330,7 @@
     "4",
     "4.5",
     "5",
+    "5.5",
     "7.5"
    ],
    "url": "https://www.zalando.ie/saucony-endorphin-pro-5-road-running-shoes-ivorysilk-s2341a09w-b11.html",
@@ -1345,25 +1368,6 @@
    ],
    "url": "https://www.zalando.ie/saucony-endorphin-pro-5-road-running-shoes-vizired-s2341a09w-g11.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/af005f9f9ab140b6a3015f48a5c0dc27/cd38ac1a732744e3aae40e6cacc6ef2b.jpg?imwidth=400&filter=packshot"
-  },
-  {
-   "shoe": "saucony-endorphin",
-   "shop": "Zalando",
-   "model": "Endorphin Pro 5",
-   "name": "Endorphin Pro 5",
-   "colour": "fatigue/black",
-   "gender": "men",
-   "price": 229.95,
-   "was": 270.0,
-   "sizes": [
-    "7",
-    "7.5",
-    "10",
-    "10.5",
-    "11"
-   ],
-   "url": "https://www.zalando.ie/saucony-endorphin-pro-5-road-running-shoes-fatigueblack-s2342a0bc-q11.html",
-   "image": "https://img01.ztat.net/article/spp-media-p1/b494931c8af94954b6180928fc1c0a8b/763ebdea537d4ae5b2b00614fa41bc7e.jpg?imwidth=400&filter=packshot"
   },
   {
    "shoe": "saucony-endorphin",
@@ -1600,15 +1604,30 @@
    "shop": "Zalando",
    "model": "Hyperion Elite 5",
    "name": "Hyperion Elite 5",
+   "colour": "pink clay atomizer blue",
+   "gender": "men",
+   "price": 137.5,
+   "was": 275.0,
+   "sizes": [
+    "8"
+   ],
+   "url": "https://www.zalando.ie/brooks-trainers-pink-clay-atomizer-blue-br944a007-j11.html",
+   "image": "https://img01.ztat.net/article/spp-media-p1/6fbd2be2322147d69a669a480e528712/096342802f274c938355edf8ad9b8a1c.jpg?imwidth=400&filter=packshot"
+  },
+  {
+   "shoe": "brooks-hyperion-elite",
+   "shop": "Zalando",
+   "model": "Hyperion Elite 5",
+   "name": "Hyperion Elite 5",
    "colour": "luminary yellow gray",
    "gender": "men",
    "price": 137.5,
    "was": 275.0,
    "sizes": [
     "5",
-    "6",
     "7.5",
-    "8"
+    "8",
+    "11.5"
    ],
    "url": "https://www.zalando.ie/brooks-hyperion-elite-road-running-shoes-luminary-yellow-gray-br944a007-e11.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/d8f796a4f9ae4553ac97a68a7a345fd1/f6853f940a1b48a0949e612979ca02bd.jpg?imwidth=400&filter=packshot"
