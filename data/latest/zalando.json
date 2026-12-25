@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T18:58:57+00:00",
+ "checked": "2026-12-25T01:28:34+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -641,19 +641,6 @@
    "shop": "Zalando",
    "model": "Adios Pro 4",
    "name": "Adizero Adios Pro 4",
-   "colour": "footwear white/iron metallic/pulse mint",
-   "gender": "women",
-   "price": 212.95,
-   "was": 250.0,
-   "sizes": [],
-   "url": "https://www.zalando.ie/adidas-performance-adizero-adios-pro-4-road-running-shoes-footwear-whiteiron-metallicpulse-mint-ad541a2fg-m11.html",
-   "image": "https://img01.ztat.net/article/spp-media-p1/23f943fd1cb148008e54449cf0083442/4c4264f791e046c69be2cbf140dbab1e.jpg?imwidth=400&filter=packshot"
-  },
-  {
-   "shoe": "adios-pro",
-   "shop": "Zalando",
-   "model": "Adios Pro 4",
-   "name": "Adizero Adios Pro 4",
    "colour": "semi flash aqua   lucid lemon   mint ton",
    "gender": "women",
    "price": 212.95,
@@ -664,6 +651,23 @@
    ],
    "url": "https://www.zalando.ie/adidas-performance-pro-4-road-running-shoes-semi-flash-aqua-lucid-lemon-mint-ton-ad541a2fg-k11.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/a4fa621b16804602a2e131530dc00250/2ce433806f0d462184c55a9f0a24251e.jpg?imwidth=400&filter=packshot"
+  },
+  {
+   "shoe": "adios-pro",
+   "shop": "Zalando",
+   "model": "Adios Pro 4",
+   "name": "Adizero Adios Pro 4",
+   "colour": "core black   iron metallic",
+   "gender": "men",
+   "price": 250.0,
+   "was": null,
+   "sizes": [
+    "6",
+    "6.5",
+    "7"
+   ],
+   "url": "https://www.zalando.ie/adidas-performance-road-running-shoes-core-black-iron-metallic-ad542a5gq-q12.html",
+   "image": "https://img01.ztat.net/article/spp-media-p1/3ac366254fb8470a8adf78fac4f6de18/b9e5feb6abc34712ae2a6b5c58f3a1f6.jpg?imwidth=400&filter=packshot"
   },
   {
    "shoe": "vaporfly",
@@ -951,6 +955,25 @@
    "shoe": "puma-elite",
    "shop": "Zalando",
    "model": "Deviate Nitro Elite 4",
+   "name": "Puma X Hyrox Deviate Nitro Elite 4 - Training Shoe - Intense Mint-Light Lavender",
+   "colour": "",
+   "gender": "women",
+   "price": 250.0,
+   "was": null,
+   "sizes": [
+    "4",
+    "4.5",
+    "5",
+    "6",
+    "7"
+   ],
+   "url": "https://www.zalando.ie/puma-deviate-nitro-elite-4-puma-x-hyrox-wns-trainers-intense-mint-light-lavender-pu141a18o-l11.html",
+   "image": "https://img01.ztat.net/article/spp-media-p1/6eeff983be3b44f6ac756b06dfc4fdb7/3df4756513cb4499901ef1b59214daaf.jpg?imwidth=400&filter=packshot"
+  },
+  {
+   "shoe": "puma-elite",
+   "shop": "Zalando",
+   "model": "Deviate Nitro Elite 4",
    "name": "Deviate Nitro Elite 4",
    "colour": "ultra red-inky depths- white",
    "gender": "men",
@@ -1076,24 +1099,6 @@
    ],
    "url": "https://www.zalando.ie/puma-deviate-nitro-elite-4-ekiden-road-running-shoes-white-lime-squeeze-pu142a2e6-a11.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/3977d8bb15994446a3a730428593d558/32073d3cff594bb093be0ce1685de671.jpg?imwidth=400&filter=packshot"
-  },
-  {
-   "shoe": "puma-elite",
-   "shop": "Zalando",
-   "model": "Deviate Nitro Elite 4",
-   "name": "Puma X Hyrox Deviate Nitro Elite 4 - Training Shoe - Intense Mint-Light Lavender",
-   "colour": "",
-   "gender": "women",
-   "price": 250.0,
-   "was": null,
-   "sizes": [
-    "4.5",
-    "5",
-    "6",
-    "7"
-   ],
-   "url": "https://www.zalando.ie/puma-deviate-nitro-elite-4-puma-x-hyrox-wns-trainers-intense-mint-light-lavender-pu141a18o-l11.html",
-   "image": "https://img01.ztat.net/article/spp-media-p1/6eeff983be3b44f6ac756b06dfc4fdb7/3df4756513cb4499901ef1b59214daaf.jpg?imwidth=400&filter=packshot"
   },
   {
    "shoe": "puma-elite",
@@ -1623,7 +1628,8 @@
    "price": 137.5,
    "was": 275.0,
    "sizes": [
-    "5"
+    "5",
+    "6"
    ],
    "url": "https://www.zalando.ie/brooks-hyperion-elite-road-running-shoes-luminary-yellow-gray-br944a007-e11.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/d8f796a4f9ae4553ac97a68a7a345fd1/f6853f940a1b48a0949e612979ca02bd.jpg?imwidth=400&filter=packshot"

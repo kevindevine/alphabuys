@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T18:58:57+00:00",
+ "checked": "2026-12-25T01:28:34+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -1672,6 +1672,28 @@
    "shoe": "nb-sc-elite",
    "shop": "Mister Running",
    "model": "SC Elite v6",
+   "name": "New Balance Supercomp Elite V6 Nyc",
+   "colour": "Blue/Yellow",
+   "gender": "women",
+   "price": 209.9,
+   "was": 280.0,
+   "sizes": [
+    "4",
+    "4.5",
+    "5",
+    "5.5",
+    "6",
+    "6.5",
+    "7",
+    "7.5"
+   ],
+   "url": "https://www.misterrunning.com/en/new-balance-sc-elite-v6-nyc-womens-running-shoes-blue-yellow-wrcel185.html",
+   "image": "https://www.misterrunning.com/media/products/2026-media-09/new-balance-sc-elite-v6-nyc-scarpe-running-donna-blue-yellow-wrcel185-A-600x600.jpg"
+  },
+  {
+   "shoe": "nb-sc-elite",
+   "shop": "Mister Running",
+   "model": "SC Elite v6",
    "name": "New Balance Supercomp Elite V6",
    "colour": "Fresh Air/Alkaline Green",
    "gender": "women",
@@ -1690,28 +1712,6 @@
    ],
    "url": "https://www.misterrunning.com/en/new-balance-supercomp-elite-v6-womens-running-shoes-fresh-air-wrcel91c.html",
    "image": "https://www.misterrunning.com/media/products/2026-media-07/WRCEL91C-A-600x600.jpg"
-  },
-  {
-   "shoe": "nb-sc-elite",
-   "shop": "Mister Running",
-   "model": "SC Elite v6",
-   "name": "New Balance Supercomp Elite V6 Nyc",
-   "colour": "Blue/Yellow",
-   "gender": "women",
-   "price": 209.9,
-   "was": 280.0,
-   "sizes": [
-    "4",
-    "4.5",
-    "5",
-    "5.5",
-    "6",
-    "6.5",
-    "7",
-    "7.5"
-   ],
-   "url": "https://www.misterrunning.com/en/new-balance-sc-elite-v6-nyc-womens-running-shoes-blue-yellow-wrcel185.html",
-   "image": "https://www.misterrunning.com/media/products/2026-media-09/new-balance-sc-elite-v6-nyc-scarpe-running-donna-blue-yellow-wrcel185-A-600x600.jpg"
   },
   {
    "shoe": "nb-sc-elite",
