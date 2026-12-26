@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25T18:51:44+00:00",
+ "checked": "2026-12-26T01:23:59+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -31,7 +31,7 @@
    "name": "Air Zoom Alphafly Next% 3",
    "colour": "fuchsia glow/purple dynasty/bright violet/sapphire/hot lava/chalk",
    "gender": "women",
-   "price": 247.95,
+   "price": 264.95,
    "was": 310.0,
    "sizes": [
     "3",
@@ -67,8 +67,8 @@
    "name": "Air Zoom Alphafly Next% 3",
    "colour": "laser orange/indigo burst/citron pulse/volt ice/vivid purple/sapphire",
    "gender": "women",
-   "price": 310.0,
-   "was": null,
+   "price": 247.95,
+   "was": 310.0,
    "sizes": [
     "2.5",
     "3",
@@ -129,8 +129,8 @@
    "name": "Adizero Adios Pro 4",
    "colour": "lucid pink/lucid orange/iron metallic",
    "gender": "women",
-   "price": 250.0,
-   "was": null,
+   "price": 187.95,
+   "was": 250.0,
    "sizes": [
     "3.5",
     "4",
@@ -235,8 +235,8 @@
    "name": "Adizero Adios Pro 4",
    "colour": "purple tint/solar purple/signal green",
    "gender": "women",
-   "price": 250.0,
-   "was": null,
+   "price": 187.95,
+   "was": 250.0,
    "sizes": [
     "3.5",
     "4",
@@ -287,7 +287,7 @@
    "name": "Adizero Adios Pro 4",
    "colour": "solar yellow/aurora plum/powder plum",
    "gender": "women",
-   "price": 212.95,
+   "price": 187.95,
    "was": 250.0,
    "sizes": [
     "3.5",
@@ -312,8 +312,8 @@
    "name": "Adizero Adios Pro 4",
    "colour": "cloud white/core black/silver-coloured metallic",
    "gender": "women",
-   "price": 250.0,
-   "was": null,
+   "price": 199.95,
+   "was": 250.0,
    "sizes": [
     "4",
     "4.5",
@@ -332,8 +332,8 @@
    "name": "Adizero Adios Pro 4",
    "colour": "hi res aqua/iron metallic/grey one",
    "gender": "men",
-   "price": 250.0,
-   "was": null,
+   "price": 174.95,
+   "was": 250.0,
    "sizes": [
     "5.5",
     "6",
@@ -381,7 +381,7 @@
    "name": "Adizero Adios Pro 4",
    "colour": "hi-res aqua/matte silver/grey one",
    "gender": "women",
-   "price": 212.95,
+   "price": 187.95,
    "was": 250.0,
    "sizes": [
     "3.5",
@@ -397,6 +397,27 @@
    ],
    "url": "https://www.zalando.ie/adidas-performance-os-pro-trainers-hi-res-aquamatte-silvergrey-one-ad541a2k0-l11.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/84e30e00018547ffb8f244900d030287/9c8572a542c0466e9ad3f036e9c8f1af.jpg?imwidth=400&filter=packshot"
+  },
+  {
+   "shoe": "adios-pro",
+   "shop": "Zalando",
+   "model": "Adios Pro 4",
+   "name": "Adizero Adios Pro 4",
+   "colour": "cloud white   lucid orange   lucid red",
+   "gender": "men",
+   "price": 187.95,
+   "was": 250.0,
+   "sizes": [
+    "6",
+    "6.5",
+    "7",
+    "7.5",
+    "8",
+    "12.5",
+    "13"
+   ],
+   "url": "https://www.zalando.ie/adidas-performance-adizero-adios-pro-4-road-running-shoes-cloud-white-lucid-orange-lucid-red-ad542a5gq-a14.html",
+   "image": "https://img01.ztat.net/article/spp-media-p1/aafd8f21b61f4f6aa06cfb9dd5ece9d9/66ff0502cf894a9b96acc5b5d746ec83.jpg?imwidth=400&filter=packshot"
   },
   {
    "shoe": "adios-pro",
@@ -458,7 +479,7 @@
    "name": "Adizero Adios Pro 4",
    "colour": "ftwr white/beam orange/lucid red",
    "gender": "women",
-   "price": 212.95,
+   "price": 187.95,
    "was": 250.0,
    "sizes": [
     "3.5",
@@ -551,8 +572,8 @@
    "name": "Adizero Adios Pro 4",
    "colour": "ftwr white/lucid red/shock purple",
    "gender": "men",
-   "price": 250.0,
-   "was": null,
+   "price": 187.95,
+   "was": 250.0,
    "sizes": [
     "6",
     "6.5",
@@ -603,8 +624,8 @@
    "name": "Adizero Adios Pro 4",
    "colour": "off white   light blue   bright red",
    "gender": "men",
-   "price": 250.0,
-   "was": null,
+   "price": 187.95,
+   "was": 250.0,
    "sizes": [
     "6",
     "7",
@@ -614,26 +635,6 @@
    ],
    "url": "https://www.zalando.ie/adidas-performance-adizero-adios-pro-4-road-running-shoes-off-whitelight-bluebright-red-ad542a5us-a11.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/08ba7131c20346c388b4c1ac204de3a3/c2103800be844280a781ff6aa23efafe.jpg?imwidth=400&filter=packshot"
-  },
-  {
-   "shoe": "adios-pro",
-   "shop": "Zalando",
-   "model": "Adios Pro 4",
-   "name": "Adizero Adios Pro 4",
-   "colour": "cloud white   lucid orange   lucid red",
-   "gender": "men",
-   "price": 212.95,
-   "was": 250.0,
-   "sizes": [
-    "6",
-    "6.5",
-    "7",
-    "7.5",
-    "8",
-    "12.5"
-   ],
-   "url": "https://www.zalando.ie/adidas-performance-adizero-adios-pro-4-road-running-shoes-cloud-white-lucid-orange-lucid-red-ad542a5gq-a14.html",
-   "image": "https://img01.ztat.net/article/spp-media-p1/aafd8f21b61f4f6aa06cfb9dd5ece9d9/66ff0502cf894a9b96acc5b5d746ec83.jpg?imwidth=400&filter=packshot"
   },
   {
    "shoe": "adios-pro",
@@ -659,8 +660,8 @@
    "name": "Adizero Adios Pro 4",
    "colour": "semi flash aqua   lucid lemon   mint ton",
    "gender": "women",
-   "price": 212.95,
-   "was": 250.0,
+   "price": 250.0,
+   "was": null,
    "sizes": [
     "4",
     "5"
@@ -698,7 +699,7 @@
    "name": "Zoomx Vaporfly Next 4 Fk Unisex",
    "colour": "spruce aura/dark obsidian/grey fog/ice peach/metallic pewter/steam",
    "gender": "men",
-   "price": 220.95,
+   "price": 194.95,
    "was": 260.0,
    "sizes": [
     "5.5",
@@ -719,7 +720,7 @@
    "name": "Vaporfly",
    "colour": "citron pulse/indigo burst/laser orange/volt ice/hyper violet/sapphire",
    "gender": "men",
-   "price": 220.95,
+   "price": 194.95,
    "was": 260.0,
    "sizes": [
     "5.5",
@@ -741,7 +742,7 @@
    "name": "W Zoomx Vaporfly Next% 4",
    "colour": "hyper pink/black/fuchsia blast",
    "gender": "women",
-   "price": 220.95,
+   "price": 194.95,
    "was": 260.0,
    "sizes": [
     "2.5",
@@ -765,7 +766,7 @@
    "name": "Vaporfly",
    "colour": "white/anthracite/lemon",
    "gender": "men",
-   "price": 220.95,
+   "price": 194.95,
    "was": 260.0,
    "sizes": [
     "6",
@@ -785,7 +786,7 @@
    "name": "W Zoomx Vaporfly Next% 4",
    "colour": "white/true berry/energy/vivid purple",
    "gender": "women",
-   "price": 220.95,
+   "price": 194.95,
    "was": 260.0,
    "sizes": [
     "3",
@@ -830,7 +831,7 @@
    "name": "Vaporfly 4 Se",
    "colour": "team red/barely green/atomic pink/bright crimson/steam/light redwood",
    "gender": "women",
-   "price": 194.95,
+   "price": 220.95,
    "was": 260.0,
    "sizes": [
     "2.5",
@@ -851,8 +852,8 @@
    "name": "W Zoomx Vaporfly Next% 4",
    "colour": "citron pulse/indigo burst/laser orange/volt ice/hyper violet/sapphire",
    "gender": "women",
-   "price": 260.0,
-   "was": null,
+   "price": 194.95,
+   "was": 260.0,
    "sizes": [
     "2.5",
     "3",
@@ -902,7 +903,7 @@
    "name": "Vaporfly 4 Ek",
    "colour": "silt red/green shock/fire pink/bright ceramic/persian violet/spruce aura",
    "gender": "women",
-   "price": 202.95,
+   "price": 215.95,
    "was": 270.0,
    "sizes": [
     "3",
@@ -998,7 +999,7 @@
    "name": "Deviate Nitro Elite",
    "colour": "light lavender/ultra red/inky depths",
    "gender": "men",
-   "price": 212.95,
+   "price": 187.95,
    "was": 250.0,
    "sizes": [
     "6",
@@ -1105,7 +1106,7 @@
    "name": "Deviate Nitro Elite 4 Wns",
    "colour": "sunny lime- black",
    "gender": "women",
-   "price": 199.95,
+   "price": 212.95,
    "was": 250.0,
    "sizes": [
     "3.5",
@@ -1138,7 +1139,7 @@
    "name": "Endorphin Elite 3 Unisex",
    "colour": "white/multi",
    "gender": "men",
-   "price": 271.95,
+   "price": 239.95,
    "was": 320.0,
    "sizes": [
     "4",
@@ -1173,7 +1174,7 @@
    "name": "Endorphin Elite 2 Unisex",
    "colour": "lapis/citron",
    "gender": "men",
-   "price": 239.95,
+   "price": 194.95,
    "was": 300.0,
    "sizes": [
     "6.5"
@@ -1205,7 +1206,7 @@
    "name": "Endorphin Elite 3 Unisex",
    "colour": "fatigue/rust",
    "gender": "men",
-   "price": 271.95,
+   "price": 239.95,
    "was": 320.0,
    "sizes": [
     "5",
@@ -1239,7 +1240,7 @@
    "name": "Endorphin Elite 3 Unisex",
    "colour": "vizired",
    "gender": "men",
-   "price": 271.95,
+   "price": 239.95,
    "was": 320.0,
    "sizes": [
     "3",
@@ -1258,7 +1259,7 @@
    "name": "Endorphin Pro 5",
    "colour": "fuego",
    "gender": "men",
-   "price": 215.95,
+   "price": 175.95,
    "was": 270.0,
    "sizes": [
     "7",
@@ -1322,7 +1323,7 @@
    "name": "Endorphin Pro 5",
    "colour": "tart",
    "gender": "women",
-   "price": 202.95,
+   "price": 175.95,
    "was": 270.0,
    "sizes": [
     "3.5",
@@ -1386,7 +1387,7 @@
    "name": "Endorphin Pro 5",
    "colour": "white/multi-coloured",
    "gender": "men",
-   "price": 229.95,
+   "price": 175.95,
    "was": 270.0,
    "sizes": [
     "8",
@@ -1405,8 +1406,8 @@
    "name": "Endorphin Pro 5",
    "colour": "vizired/black",
    "gender": "men",
-   "price": 270.0,
-   "was": null,
+   "price": 202.95,
+   "was": 270.0,
    "sizes": [
     "9",
     "10",
@@ -1438,8 +1439,8 @@
    "name": "Endorphin Pro 5",
    "colour": "white/tranquil",
    "gender": "men",
-   "price": 270.0,
-   "was": null,
+   "price": 202.95,
+   "was": 270.0,
    "sizes": [
     "8.5",
     "9.5",
@@ -1455,7 +1456,7 @@
    "name": "Endorphin Pro 5",
    "colour": "citron/black",
    "gender": "men",
-   "price": 229.95,
+   "price": 202.95,
    "was": 270.0,
    "sizes": [
     "12"
@@ -1470,8 +1471,8 @@
    "name": "Endorphin Pro 5",
    "colour": "white/crimson",
    "gender": "men",
-   "price": 270.0,
-   "was": null,
+   "price": 202.95,
+   "was": 270.0,
    "sizes": [
     "6",
     "11.5"
@@ -1486,7 +1487,7 @@
    "name": "Endorphin Pro 5",
    "colour": "black/silver-coloured",
    "gender": "men",
-   "price": 175.95,
+   "price": 202.95,
    "was": 270.0,
    "sizes": [
     "14"
@@ -1501,7 +1502,7 @@
    "name": "Sc Elite V6 Nyc Marathon",
    "colour": "satsuma orange streamsong",
    "gender": "women",
-   "price": 223.95,
+   "price": 237.95,
    "was": 280.0,
    "sizes": [
     "3",
@@ -1519,8 +1520,8 @@
    "name": "Sc Elite V6 Nyc Marathon",
    "colour": "satsuma orange streamsong",
    "gender": "men",
-   "price": 280.0,
-   "was": null,
+   "price": 195.95,
+   "was": 280.0,
    "sizes": [
     "8",
     "10",

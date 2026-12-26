@@ -1,6 +1,44 @@
 {
- "checked": "2026-12-25T10:51:01+00:00",
+ "checked": "2026-12-26T01:23:59+00:00",
  "offers": [
+  {
+   "shoe": "alphafly",
+   "shop": "The Run Hub",
+   "model": "Alphafly 4",
+   "name": "Nike Alphafly 4",
+   "colour": "Purple Fade, Stealth/Volt & Dark Raisin",
+   "gender": "women",
+   "price": 280.0,
+   "was": null,
+   "sizes": [
+    "5",
+    "5.5",
+    "6",
+    "6.5"
+   ],
+   "url": "https://therunhub.ie/products/nike-alphafly-11",
+   "image": "https://cdn.shopify.com/s/files/1/0550/3267/6435/files/Nike_Alphafly_4___Purple_Fade_Stealth_Volt_Dark_Raisin___The_Run_Hub_2.png?v=1798040319"
+  },
+  {
+   "shoe": "alphafly",
+   "shop": "The Run Hub",
+   "model": "Alphafly 4",
+   "name": "Nike Alphafly 4",
+   "colour": "Hyper Pink & Black-Fuchsia Blast",
+   "gender": "women",
+   "price": 279.99,
+   "was": null,
+   "sizes": [
+    "4",
+    "4.5",
+    "5",
+    "5.5",
+    "6",
+    "7"
+   ],
+   "url": "https://therunhub.ie/products/nike-alphafly-10",
+   "image": "https://cdn.shopify.com/s/files/1/0550/3267/6435/files/NikeAlphafly4_HyperPink_Black-FuchsiaBlast_TheRunHub_2.png?v=1795778020"
+  },
   {
    "shoe": "alphafly",
    "shop": "The Run Hub",
@@ -51,78 +89,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0550/3267/6435/files/Nike_Alphafly_4___Pure_Platinum_Metallic_Silver_Charcoal_Thunder_Grey___The_Run_Hub_2.png?v=1798106576"
   },
   {
-   "shoe": "alphafly",
-   "shop": "The Run Hub",
-   "model": "Alphafly 4",
-   "name": "Nike Alphafly 4",
-   "colour": "Hyper Pink & Black-Fuchsia Blast",
-   "gender": "women",
-   "price": 279.99,
-   "was": null,
-   "sizes": [
-    "4",
-    "4.5",
-    "5",
-    "5.5",
-    "6",
-    "7"
-   ],
-   "url": "https://therunhub.ie/products/nike-alphafly-10",
-   "image": "https://cdn.shopify.com/s/files/1/0550/3267/6435/files/NikeAlphafly4_HyperPink_Black-FuchsiaBlast_TheRunHub_2.png?v=1795778020"
-  },
-  {
-   "shoe": "alphafly",
-   "shop": "The Run Hub",
-   "model": "Alphafly 4",
-   "name": "Nike Alphafly 4",
-   "colour": "Purple Fade, Stealth/Volt & Dark Raisin",
-   "gender": "women",
-   "price": 280.0,
-   "was": null,
-   "sizes": [
-    "5",
-    "5.5",
-    "6",
-    "6.5"
-   ],
-   "url": "https://therunhub.ie/products/nike-alphafly-11",
-   "image": "https://cdn.shopify.com/s/files/1/0550/3267/6435/files/Nike_Alphafly_4___Purple_Fade_Stealth_Volt_Dark_Raisin___The_Run_Hub_2.png?v=1798040319"
-  },
-  {
-   "shoe": "adios-pro",
-   "shop": "The Run Hub",
-   "model": "Adios Pro 5",
-   "name": "Adidas Adizero Adios Pro 5",
-   "colour": "White, Green & Royal Blue",
-   "gender": "men",
-   "price": 260.0,
-   "was": null,
-   "sizes": [
-    "8",
-    "8.5",
-    "9",
-    "9.5",
-    "10.5"
-   ],
-   "url": "https://therunhub.ie/products/adidas-adizero-adios-pro-8",
-   "image": "https://cdn.shopify.com/s/files/1/0550/3267/6435/files/AdidasAdizeroAdiosPro5White_Green_RoyalBlueTheRunHub_2.png?v=1790169242"
-  },
-  {
-   "shoe": "adios-pro",
-   "shop": "The Run Hub",
-   "model": "Adios Pro 5",
-   "name": "Adidas Adizero Adios Pro 5",
-   "colour": "Clear Sky, Carbon & Silver Metallic",
-   "gender": "men",
-   "price": 260.0,
-   "was": null,
-   "sizes": [
-    "8.5"
-   ],
-   "url": "https://therunhub.ie/products/adidas-adizero-adios-pro-11",
-   "image": "https://cdn.shopify.com/s/files/1/0550/3267/6435/files/AdidasAdizeroAdiosPro5ClearSky_Carbon_SilverMetallicTheRunHub_2.png?v=1790594387"
-  },
-  {
    "shoe": "adios-pro",
    "shop": "The Run Hub",
    "model": "Adios Pro 5",
@@ -157,6 +123,40 @@
    ],
    "url": "https://therunhub.ie/products/adidas-adizero-adios-pro-9",
    "image": "https://cdn.shopify.com/s/files/1/0550/3267/6435/files/AdidasAdizeroAdiosPro5White_Shared_RoyalBlueTheRunHub_2.png?v=1790169460"
+  },
+  {
+   "shoe": "adios-pro",
+   "shop": "The Run Hub",
+   "model": "Adios Pro 5",
+   "name": "Adidas Adizero Adios Pro 5",
+   "colour": "Clear Sky, Carbon & Silver Metallic",
+   "gender": "men",
+   "price": 260.0,
+   "was": null,
+   "sizes": [
+    "8.5"
+   ],
+   "url": "https://therunhub.ie/products/adidas-adizero-adios-pro-11",
+   "image": "https://cdn.shopify.com/s/files/1/0550/3267/6435/files/AdidasAdizeroAdiosPro5ClearSky_Carbon_SilverMetallicTheRunHub_2.png?v=1790594387"
+  },
+  {
+   "shoe": "adios-pro",
+   "shop": "The Run Hub",
+   "model": "Adios Pro 5",
+   "name": "Adidas Adizero Adios Pro 5",
+   "colour": "White, Green & Royal Blue",
+   "gender": "men",
+   "price": 260.0,
+   "was": null,
+   "sizes": [
+    "8",
+    "8.5",
+    "9",
+    "9.5",
+    "10.5"
+   ],
+   "url": "https://therunhub.ie/products/adidas-adizero-adios-pro-8",
+   "image": "https://cdn.shopify.com/s/files/1/0550/3267/6435/files/AdidasAdizeroAdiosPro5White_Green_RoyalBlueTheRunHub_2.png?v=1790169242"
   },
   {
    "shoe": "metaspeed",
@@ -247,15 +247,34 @@
    "shop": "The Run Hub",
    "model": "Endorphin Pro 5",
    "name": "Saucony Endorphin Pro 5",
-   "colour": "White & Tranquil",
-   "gender": "men",
-   "price": 200.0,
+   "colour": "Fire & Orchid",
+   "gender": "women",
+   "price": 175.0,
    "was": 270.0,
    "sizes": [
-    "10"
+    "5.5",
+    "7.5"
    ],
-   "url": "https://therunhub.ie/products/saucony-endorphin-pro-12",
-   "image": "https://cdn.shopify.com/s/files/1/0550/3267/6435/files/SauconyEndorphinPro5White_TranquilTheRunHub_2.png?v=1787240109"
+   "url": "https://therunhub.ie/products/saucony-endorphin-pro-11",
+   "image": "https://cdn.shopify.com/s/files/1/0550/3267/6435/files/SauconyEndorphinPro5Fire_OrchidTheRunHub_2.png?v=1773662095"
+  },
+  {
+   "shoe": "saucony-endorphin",
+   "shop": "The Run Hub",
+   "model": "Endorphin Pro 5",
+   "name": "Saucony Endorphin Pro 5",
+   "colour": "Fuego",
+   "gender": "men",
+   "price": 270.0,
+   "was": null,
+   "sizes": [
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "url": "https://therunhub.ie/products/saucony-endorphin-pro-13",
+   "image": "https://cdn.shopify.com/s/files/1/0550/3267/6435/files/SauconyEndorphinPro5FuegoTheRunHub_2.png?v=1787240413"
   },
   {
    "shoe": "saucony-endorphin",
@@ -293,34 +312,15 @@
    "shop": "The Run Hub",
    "model": "Endorphin Pro 5",
    "name": "Saucony Endorphin Pro 5",
-   "colour": "Fire & Orchid",
-   "gender": "women",
-   "price": 175.0,
+   "colour": "White & Tranquil",
+   "gender": "men",
+   "price": 200.0,
    "was": 270.0,
    "sizes": [
-    "5.5",
-    "7.5"
+    "10"
    ],
-   "url": "https://therunhub.ie/products/saucony-endorphin-pro-11",
-   "image": "https://cdn.shopify.com/s/files/1/0550/3267/6435/files/SauconyEndorphinPro5Fire_OrchidTheRunHub_2.png?v=1773662095"
-  },
-  {
-   "shoe": "saucony-endorphin",
-   "shop": "The Run Hub",
-   "model": "Endorphin Pro 5",
-   "name": "Saucony Endorphin Pro 5",
-   "colour": "Fuego",
-   "gender": "men",
-   "price": 270.0,
-   "was": null,
-   "sizes": [
-    "9",
-    "10",
-    "11",
-    "12"
-   ],
-   "url": "https://therunhub.ie/products/saucony-endorphin-pro-13",
-   "image": "https://cdn.shopify.com/s/files/1/0550/3267/6435/files/SauconyEndorphinPro5FuegoTheRunHub_2.png?v=1787240413"
+   "url": "https://therunhub.ie/products/saucony-endorphin-pro-12",
+   "image": "https://cdn.shopify.com/s/files/1/0550/3267/6435/files/SauconyEndorphinPro5White_TranquilTheRunHub_2.png?v=1787240109"
   },
   {
    "shoe": "nb-sc-elite",
@@ -336,6 +336,24 @@
    ],
    "url": "https://therunhub.ie/products/new-balance-fuelcell-supercomp-elite-v5",
    "image": "https://cdn.shopify.com/s/files/1/0550/3267/6435/files/NewBalanceFuelCellSuperCompElitev5BoysenberrywithAfterglowTheRunHub_2.png?v=1770210394"
+  },
+  {
+   "shoe": "nb-sc-elite",
+   "shop": "The Run Hub",
+   "model": "SC Elite v6",
+   "name": "New Balance SuperComp Elite v6",
+   "colour": "Fresh Air with Alkaline Green",
+   "gender": "men",
+   "price": 280.0,
+   "was": null,
+   "sizes": [
+    "8",
+    "9",
+    "9.5",
+    "11"
+   ],
+   "url": "https://therunhub.ie/products/new-balance-supercomp-elite-v6",
+   "image": "https://cdn.shopify.com/s/files/1/0550/3267/6435/files/NewBalanceSuperCompElitev6FreshAirwithAlkalineGreenTheRunHub_2.png?v=1785512352"
   },
   {
    "shoe": "nb-sc-elite",
@@ -373,24 +391,6 @@
    ],
    "url": "https://therunhub.ie/products/new-balance-supercomp-elite-v6-1",
    "image": "https://cdn.shopify.com/s/files/1/0550/3267/6435/files/NewBalanceSuperCompElitev6FreshAirwithAlkalineGreenTheRunHub_5.png?v=1785512886"
-  },
-  {
-   "shoe": "nb-sc-elite",
-   "shop": "The Run Hub",
-   "model": "SC Elite v6",
-   "name": "New Balance SuperComp Elite v6",
-   "colour": "Fresh Air with Alkaline Green",
-   "gender": "men",
-   "price": 280.0,
-   "was": null,
-   "sizes": [
-    "8",
-    "9",
-    "9.5",
-    "11"
-   ],
-   "url": "https://therunhub.ie/products/new-balance-supercomp-elite-v6",
-   "image": "https://cdn.shopify.com/s/files/1/0550/3267/6435/files/NewBalanceSuperCompElitev6FreshAirwithAlkalineGreenTheRunHub_2.png?v=1785512352"
   },
   {
    "shoe": "hoka-rocket-x",
