@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26T07:19:25+00:00",
+ "checked": "2026-12-26T11:20:21+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -901,9 +901,7 @@
    "gender": "men",
    "price": 300.0,
    "was": null,
-   "sizes": [
-    "9.5"
-   ],
+   "sizes": [],
    "url": "https://top4running.ie/p/asics-metaspeed-ray-1013a176-300",
    "image": "https://i1.t4s.cz/products/1013a176-300/asics-metaspeed-ray-ekiden-1042527-1013a176-3005.png"
   },
@@ -2133,7 +2131,6 @@
    "was": null,
    "sizes": [
     "7.5",
-    "8",
     "8.5",
     "9",
     "9.5",
@@ -2375,7 +2372,7 @@
    "name": "New Balance SuperComp Elite v6",
    "colour": "yellow",
    "gender": "women",
-   "price": 233.2,
+   "price": 238.0,
    "was": null,
    "sizes": [
     "4",
@@ -2681,7 +2678,6 @@
    "price": 205.0,
    "was": null,
    "sizes": [
-    "8.5",
     "11.5"
    ],
    "url": "https://top4running.ie/p/on-running-cloudboom-strike-2-3ug30055076",
