@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26T10:21:49+00:00",
+ "checked": "2026-12-26T17:45:32+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -55,22 +55,6 @@
    ],
    "url": "https://ie.sportsdirect.com/nike-zoomx-alphafly-3-mens-running-shoes-212282#colcode=21228225",
    "image": "https://cdn.media.amplience.net/i/frasersdev/21228225_o?fmt=auto&w=345&h=345&v=1"
-  },
-  {
-   "shoe": "alphafly",
-   "shop": "Sports Direct",
-   "model": "Alphafly 3",
-   "name": "Alphafly 3 Running Shoes Womens",
-   "colour": "Crimson",
-   "gender": "women",
-   "price": 155.0,
-   "was": 310.0,
-   "sizes": [
-    "5",
-    "6"
-   ],
-   "url": "https://ie.sportsdirect.com/nike-alphafly-3-running-shoes-womens-210008#colcode=21000808",
-   "image": "https://cdn.media.amplience.net/i/frasersdev/21000808_o?fmt=auto&w=345&h=345&v=1"
   },
   {
    "shoe": "alphafly",
@@ -547,21 +531,6 @@
    "shoe": "adios-pro",
    "shop": "Sports Direct",
    "model": "Adios Pro 1",
-   "name": "Men's Adios Pro Everyday Neutral Road Running Shoes",
-   "colour": "Off White",
-   "gender": "men",
-   "price": 149.0,
-   "was": 300.0,
-   "sizes": [
-    "8"
-   ],
-   "url": "https://ie.sportsdirect.com/y3-mens-adios-pro-everyday-neutral-road-running-shoes-116640#colcode=11664001",
-   "image": "https://cdn.media.amplience.net/i/frasersdev/11664001_o?fmt=auto&w=345&h=345&v=1"
-  },
-  {
-   "shoe": "adios-pro",
-   "shop": "Sports Direct",
-   "model": "Adios Pro 1",
    "name": "Men's Adios Pro Runners",
    "colour": "Black",
    "gender": "men",
@@ -841,6 +810,7 @@
    "sizes": [
     "7",
     "9",
+    "9.5",
     "10",
     "12"
    ],
@@ -1224,7 +1194,8 @@
    "price": 225.0,
    "was": 280.0,
    "sizes": [
-    "4"
+    "4",
+    "6"
    ],
    "url": "https://ie.sportsdirect.com/new-balance-womens-fuelcell-supercomp-elite-fast-running-shoes-210828#colcode=21082806",
    "image": "https://cdn.media.amplience.net/i/frasersdev/21082806_o?fmt=auto&w=345&h=345&v=1"
@@ -1389,21 +1360,6 @@
    ],
    "url": "https://ie.sportsdirect.com/on-on-cloudboom-strike-mens-fast-running-shoes-212923#colcode=21292324",
    "image": "https://cdn.media.amplience.net/i/frasersdev/21292324_o?fmt=auto&w=345&h=345&v=1"
-  },
-  {
-   "shoe": "on-cloudboom",
-   "shop": "Sports Direct",
-   "model": "Cloudboom Strike",
-   "name": "Women's Cloudboom Strike Fast Neutral Road Running Shoes",
-   "colour": "White/Blue",
-   "gender": "women",
-   "price": 139.0,
-   "was": 280.0,
-   "sizes": [
-    "6"
-   ],
-   "url": "https://ie.sportsdirect.com/on-cloudboom-strike-ld53-210912#colcode=21091201",
-   "image": "https://cdn.media.amplience.net/i/frasersdev/21091201_o?fmt=auto&w=345&h=345&v=1"
   },
   {
    "shoe": "on-cloudboom",
