@@ -1,6 +1,74 @@
 {
- "checked": "2026-12-27T06:04:55+00:00",
+ "checked": "2026-12-27T13:41:31+00:00",
  "offers": [
+  {
+   "shoe": "alphafly",
+   "shop": "Mister Running",
+   "model": "Alphafly 3",
+   "name": "Nike Alphafly Next% 3",
+   "colour": "Laser Orange/Indigo Burst/Citron Pulse",
+   "gender": "women",
+   "price": 154.9,
+   "was": 309.99,
+   "sizes": [
+    "4",
+    "4.5",
+    "5",
+    "5.5",
+    "6",
+    "6.5"
+   ],
+   "url": "https://www.misterrunning.com/en/nike-alphafly-next-3-womens-running-shoes-laser-orange-fd8315-800.html",
+   "image": "https://www.misterrunning.com/media/products/2026-media-02/nike-alphafly-next-3-scarpe-running-donna-laser-orange-fd8315-800-A-600x600.jpg"
+  },
+  {
+   "shoe": "alphafly",
+   "shop": "Mister Running",
+   "model": "Alphafly 3",
+   "name": "Nike Alphafly Next% 3 Glam",
+   "colour": "Orange Pulse/Black/Purple Dynasty",
+   "gender": "women",
+   "price": 159.9,
+   "was": 319.99,
+   "sizes": [
+    "4.5",
+    "5.5"
+   ],
+   "url": "https://www.misterrunning.com/en/nike-alphafly-next-3-glam-womens-running-shoes-orange-pulse-io9559-800.html",
+   "image": "https://www.misterrunning.com/media/products/2026-media-01/io9559-800_A-600x600.jpg"
+  },
+  {
+   "shoe": "alphafly",
+   "shop": "Mister Running",
+   "model": "Alphafly 3",
+   "name": "Nike Alphafly Next% 3",
+   "colour": "Fuchsia Glow/Purple Dynasty",
+   "gender": "women",
+   "price": 154.9,
+   "was": 309.99,
+   "sizes": [
+    "4",
+    "4.5",
+    "5.5"
+   ],
+   "url": "https://www.misterrunning.com/en/nike-alphafly-next-3-womens-running-shoes-fuchsia-glow-fd8315-500.html",
+   "image": "https://www.misterrunning.com/media/products/2025-media-12/nike-alphafly-next-3-scarpe-running-donna-fuchsia-glow-fd8315-500-A-600x600.jpg"
+  },
+  {
+   "shoe": "alphafly",
+   "shop": "Mister Running",
+   "model": "Alphafly 3",
+   "name": "Nike Alphafly Next% 3",
+   "colour": "Phantom/Sequoia/Ultralime/Citron Tint",
+   "gender": "men",
+   "price": 170.9,
+   "was": 309.99,
+   "sizes": [
+    "6.5"
+   ],
+   "url": "https://www.misterrunning.com/en/nike-alphafly-next-3-mens-running-shoes-phantom-sequoia-fd8311-002.html",
+   "image": "https://www.misterrunning.com/media/products/2025-media-12/nike-alphafly-next-3-scarpe-da-running-uomo-phantom-sequoia-fd8311-002_A-600x600.jpg"
+  },
   {
    "shoe": "alphafly",
    "shop": "Mister Running",
@@ -26,26 +94,6 @@
    ],
    "url": "https://www.misterrunning.com/en/nike-alphafly-4-mens-running-shoes-total-orange-burgundy-ash-im5546-800.html",
    "image": "https://www.misterrunning.com/media/products/2026-media-10/im5546-800_A-600x600.jpg"
-  },
-  {
-   "shoe": "alphafly",
-   "shop": "Mister Running",
-   "model": "Alphafly 3",
-   "name": "Nike Alphafly Next% 3",
-   "colour": "Laser Orange/Indigo Burst/Citron Pulse",
-   "gender": "women",
-   "price": 154.9,
-   "was": 309.99,
-   "sizes": [
-    "4",
-    "4.5",
-    "5",
-    "5.5",
-    "6",
-    "6.5"
-   ],
-   "url": "https://www.misterrunning.com/en/nike-alphafly-next-3-womens-running-shoes-laser-orange-fd8315-800.html",
-   "image": "https://www.misterrunning.com/media/products/2026-media-02/nike-alphafly-next-3-scarpe-running-donna-laser-orange-fd8315-800-A-600x600.jpg"
   },
   {
    "shoe": "alphafly",
@@ -128,39 +176,6 @@
    "shoe": "alphafly",
    "shop": "Mister Running",
    "model": "Alphafly 3",
-   "name": "Nike Alphafly Next% 3 Glam",
-   "colour": "Orange Pulse/Black/Purple Dynasty",
-   "gender": "women",
-   "price": 159.9,
-   "was": 319.99,
-   "sizes": [
-    "4.5",
-    "5.5"
-   ],
-   "url": "https://www.misterrunning.com/en/nike-alphafly-next-3-glam-womens-running-shoes-orange-pulse-io9559-800.html",
-   "image": "https://www.misterrunning.com/media/products/2026-media-01/io9559-800_A-600x600.jpg"
-  },
-  {
-   "shoe": "alphafly",
-   "shop": "Mister Running",
-   "model": "Alphafly 3",
-   "name": "Nike Alphafly Next% 3",
-   "colour": "Fuchsia Glow/Purple Dynasty",
-   "gender": "women",
-   "price": 154.9,
-   "was": 309.99,
-   "sizes": [
-    "4",
-    "4.5",
-    "5.5"
-   ],
-   "url": "https://www.misterrunning.com/en/nike-alphafly-next-3-womens-running-shoes-fuchsia-glow-fd8315-500.html",
-   "image": "https://www.misterrunning.com/media/products/2025-media-12/nike-alphafly-next-3-scarpe-running-donna-fuchsia-glow-fd8315-500-A-600x600.jpg"
-  },
-  {
-   "shoe": "alphafly",
-   "shop": "Mister Running",
-   "model": "Alphafly 3",
    "name": "Nike Alphafly Next% 3",
    "colour": "Iron Grey/Light Smoke Grey/Off Noir",
    "gender": "men",
@@ -181,21 +196,6 @@
    ],
    "url": "https://www.misterrunning.com/en/nike-alphafly-next-3-mens-running-shoes-iron-grey-iu5065-068.html",
    "image": "https://www.misterrunning.com/media/products/2026-media-10/IU5065-068-A-600x600.jpg"
-  },
-  {
-   "shoe": "alphafly",
-   "shop": "Mister Running",
-   "model": "Alphafly 3",
-   "name": "Nike Alphafly Next% 3",
-   "colour": "Phantom/Sequoia/Ultralime/Citron Tint",
-   "gender": "men",
-   "price": 170.9,
-   "was": 309.99,
-   "sizes": [
-    "6.5"
-   ],
-   "url": "https://www.misterrunning.com/en/nike-alphafly-next-3-mens-running-shoes-phantom-sequoia-fd8311-002.html",
-   "image": "https://www.misterrunning.com/media/products/2025-media-12/nike-alphafly-next-3-scarpe-da-running-uomo-phantom-sequoia-fd8311-002_A-600x600.jpg"
   },
   {
    "shoe": "alphafly",
@@ -494,6 +494,33 @@
   {
    "shoe": "metaspeed",
    "shop": "Mister Running",
+   "model": "Metaspeed Edge Tokyo",
+   "name": "Asics Metaspeed Edge Tokyo",
+   "colour": "Aquarium/White",
+   "gender": "men",
+   "price": 214.9,
+   "was": 270.0,
+   "sizes": [
+    "5.5",
+    "6",
+    "6.5",
+    "7",
+    "7.5",
+    "8",
+    "8.5",
+    "9",
+    "9.5",
+    "10",
+    "10.5",
+    "11",
+    "11.5"
+   ],
+   "url": "https://www.misterrunning.com/en/asics-metaspeed-edge-tokyo-running-shoes-aquarium-white-1013a163-400.html",
+   "image": "https://www.misterrunning.com/media/products/2026-media-06/asics-metaspeed-edge-tokyo-scarpe-da-running-aquarium-white-1013a163-400_A-600x600.jpg"
+  },
+  {
+   "shoe": "metaspeed",
+   "shop": "Mister Running",
    "model": "Metaspeed Sky Tokyo",
    "name": "Asics Metaspeed Sky Tokyo",
    "colour": "White/Flash Coral",
@@ -569,17 +596,38 @@
    "image": "https://www.misterrunning.com/media/products/2026-media-06/asics-metaspeed-sky-tokyo-scarpe-da-running-aquarium-white-1013a162-400_A-600x600.jpg"
   },
   {
-   "shoe": "metaspeed",
+   "shoe": "vaporfly",
    "shop": "Mister Running",
-   "model": "Metaspeed Edge Tokyo",
-   "name": "Asics Metaspeed Edge Tokyo",
-   "colour": "Aquarium/White",
-   "gender": "men",
-   "price": 214.9,
-   "was": 270.0,
+   "model": "Vaporfly 4",
+   "name": "Nike Vaporfly 4 Se",
+   "colour": "Team Red/Barely Green/Atomic Pink",
+   "gender": "women",
+   "price": 129.9,
+   "was": 259.99,
    "sizes": [
+    "4",
+    "4.5",
+    "5",
     "5.5",
     "6",
+    "6.5",
+    "7",
+    "7.5",
+    "8"
+   ],
+   "url": "https://www.misterrunning.com/en/nike-vaporfly-4-se-womens-running-shoes-team-red-barely-green-ir2311-600.html",
+   "image": "https://www.misterrunning.com/media/products/2026-media-02/ir2311-600_A-600x600.jpg"
+  },
+  {
+   "shoe": "vaporfly",
+   "shop": "Mister Running",
+   "model": "Vaporfly 4",
+   "name": "Nike Vaporfly 4",
+   "colour": "Spruce Aura/Dark Obsidian/Grey Fog",
+   "gender": "men",
+   "price": 182.5,
+   "was": 259.99,
+   "sizes": [
     "6.5",
     "7",
     "7.5",
@@ -592,8 +640,8 @@
     "11",
     "11.5"
    ],
-   "url": "https://www.misterrunning.com/en/asics-metaspeed-edge-tokyo-running-shoes-aquarium-white-1013a163-400.html",
-   "image": "https://www.misterrunning.com/media/products/2026-media-06/asics-metaspeed-edge-tokyo-scarpe-da-running-aquarium-white-1013a163-400_A-600x600.jpg"
+   "url": "https://www.misterrunning.com/en/nike-vaporfly-4-running-shoes-spruce-aura-dark-obsidian-grey-fog-im8203-001.html",
+   "image": "https://www.misterrunning.com/media/products/2026-media-06/IM8203-001_A-600x600.jpg"
   },
   {
    "shoe": "vaporfly",
@@ -624,29 +672,6 @@
    ],
    "url": "https://www.misterrunning.com/en/nike-vaporfly-4-cm-mens-running-shoes-white-black-racer-blue-ii7203-100.html",
    "image": "https://www.misterrunning.com/media/products/2026-media-02/ii7203-100_A-600x600.jpg"
-  },
-  {
-   "shoe": "vaporfly",
-   "shop": "Mister Running",
-   "model": "Vaporfly 4",
-   "name": "Nike Vaporfly 4 Se",
-   "colour": "Team Red/Barely Green/Atomic Pink",
-   "gender": "women",
-   "price": 129.9,
-   "was": 259.99,
-   "sizes": [
-    "4",
-    "4.5",
-    "5",
-    "5.5",
-    "6",
-    "6.5",
-    "7",
-    "7.5",
-    "8"
-   ],
-   "url": "https://www.misterrunning.com/en/nike-vaporfly-4-se-womens-running-shoes-team-red-barely-green-ir2311-600.html",
-   "image": "https://www.misterrunning.com/media/products/2026-media-02/ir2311-600_A-600x600.jpg"
   },
   {
    "shoe": "vaporfly",
@@ -771,31 +796,6 @@
    ],
    "url": "https://www.misterrunning.com/en/nike-vaporfly-4-mens-running-shoes-racer-blue-white-im8203-400.html",
    "image": "https://www.misterrunning.com/media/products/2026-media-04/im8203-400_A-600x600.jpg"
-  },
-  {
-   "shoe": "vaporfly",
-   "shop": "Mister Running",
-   "model": "Vaporfly 4",
-   "name": "Nike Vaporfly 4",
-   "colour": "Spruce Aura/Dark Obsidian/Grey Fog",
-   "gender": "men",
-   "price": 182.5,
-   "was": 259.99,
-   "sizes": [
-    "6.5",
-    "7",
-    "7.5",
-    "8",
-    "8.5",
-    "9",
-    "9.5",
-    "10",
-    "10.5",
-    "11",
-    "11.5"
-   ],
-   "url": "https://www.misterrunning.com/en/nike-vaporfly-4-running-shoes-spruce-aura-dark-obsidian-grey-fog-im8203-001.html",
-   "image": "https://www.misterrunning.com/media/products/2026-media-06/IM8203-001_A-600x600.jpg"
   },
   {
    "shoe": "vaporfly",
@@ -1081,8 +1081,7 @@
    "was": 300.0,
    "sizes": [
     "7.5",
-    "8",
-    "8.5"
+    "8"
    ],
    "url": "https://www.misterrunning.com/en/saucony-endorphin-elite-2-running-shoes-white-crimson-s30994-172.html",
    "image": "https://www.misterrunning.com/media/products/2026-media-01/saucony-endorphin-elite-2-scarpe-da-running-white-crimson-s30994-172-A-600x600.jpg"
