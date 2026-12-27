@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26T22:07:20+00:00",
+ "checked": "2026-12-27T06:04:55+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -31,7 +31,7 @@
    "name": "Air Zoom Alphafly Next% 3",
    "colour": "fuchsia glow/purple dynasty/bright violet/sapphire/hot lava/chalk",
    "gender": "women",
-   "price": 264.95,
+   "price": 202.95,
    "was": 310.0,
    "sizes": [
     "3",
@@ -52,7 +52,7 @@
    "name": "Air Zoom Alphafly Next% 3",
    "colour": "laser orange/indigo burst/citron pulse/volt ice/vivid purple/sapphire",
    "gender": "women",
-   "price": 247.95,
+   "price": 233.95,
    "was": 310.0,
    "sizes": [
     "2.5",
@@ -130,7 +130,7 @@
    "name": "Adizero Adios Pro 4",
    "colour": "purple tint/solar purple/signal green",
    "gender": "women",
-   "price": 187.95,
+   "price": 212.95,
    "was": 250.0,
    "sizes": [
     "3.5",
@@ -291,7 +291,7 @@
    "name": "Adizero Adios Pro 4",
    "colour": "hi res aqua/iron metallic/grey one",
    "gender": "men",
-   "price": 174.95,
+   "price": 187.95,
    "was": 250.0,
    "sizes": [
     "5.5",
@@ -340,7 +340,7 @@
    "name": "Adizero Adios Pro 4",
    "colour": "hi-res aqua/matte silver/grey one",
    "gender": "women",
-   "price": 187.95,
+   "price": 162.95,
    "was": 250.0,
    "sizes": [
     "3.5",
@@ -395,7 +395,7 @@
    "name": "Adizero Adios Pro 4",
    "colour": "cloud white/core black/silver-coloured metallic",
    "gender": "women",
-   "price": 199.95,
+   "price": 224.95,
    "was": 250.0,
    "sizes": [
     "4",
@@ -530,7 +530,7 @@
    "name": "Adizero Adios Pro 4",
    "colour": "ftwr white/lucid red/shock purple",
    "gender": "men",
-   "price": 187.95,
+   "price": 212.95,
    "was": 250.0,
    "sizes": [
     "6",
@@ -619,8 +619,8 @@
    "name": "Adizero Adios Pro 4",
    "colour": "cloud white   lucid orange   lucid red",
    "gender": "men",
-   "price": 250.0,
-   "was": null,
+   "price": 187.95,
+   "was": 250.0,
    "sizes": [
     "6",
     "6.5",
@@ -656,8 +656,8 @@
    "name": "Adizero Adios Pro 4",
    "colour": "semi flash aqua   lucid lemon   mint ton",
    "gender": "women",
-   "price": 250.0,
-   "was": null,
+   "price": 212.95,
+   "was": 250.0,
    "sizes": [
     "4",
     "5"
@@ -762,7 +762,7 @@
    "name": "Zoomx Vaporfly Next% 4 Se",
    "colour": "black/white/smoke grey/grey fog",
    "gender": "men",
-   "price": 220.95,
+   "price": 194.95,
    "was": 260.0,
    "sizes": [
     "6",
@@ -806,7 +806,7 @@
    "name": "Vaporfly 4 Se",
    "colour": "team red/barely green/atomic pink/bright crimson/steam/light redwood",
    "gender": "women",
-   "price": 220.95,
+   "price": 168.95,
    "was": 260.0,
    "sizes": [
     "2.5",
@@ -898,7 +898,7 @@
    "name": "Vaporfly 4 Ek",
    "colour": "silt red/green shock/fire pink/bright ceramic/persian violet/spruce aura",
    "gender": "women",
-   "price": 215.95,
+   "price": 202.95,
    "was": 270.0,
    "sizes": [
     "3",
@@ -945,28 +945,6 @@
    ],
    "url": "https://www.zalando.ie/puma-deviate-nitro-elite-4-wns-road-running-shoes-ultra-red-inky-depths-white-pu141a190-a11.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/a1e25df3a0dd4b3b9e2117a9363dca05/93dfd5a002634aad96e26abf876c7f8f.jpg?imwidth=400&filter=packshot"
-  },
-  {
-   "shoe": "puma-elite",
-   "shop": "Zalando",
-   "model": "Deviate Nitro Elite 1",
-   "name": "Deviate Nitro Elite",
-   "colour": "light lavender/ultra red/inky depths",
-   "gender": "men",
-   "price": 187.95,
-   "was": 250.0,
-   "sizes": [
-    "6",
-    "7",
-    "7.5",
-    "8",
-    "9",
-    "9.5",
-    "10",
-    "10.5"
-   ],
-   "url": "https://www.zalando.ie/puma-deviate-nitro-elite-trail-running-shoes-light-lavenderultra-redinky-depths-pu142a289-a11.html",
-   "image": "https://img01.ztat.net/article/spp-media-p1/6c22cdfe661a487d8aef17511cf31cec/5b1b9cb3b98c40fdae7b794ce3a6ace2.jpg?imwidth=400&filter=packshot"
   },
   {
    "shoe": "puma-elite",
@@ -1025,7 +1003,8 @@
     "5.5",
     "6",
     "6.5",
-    "7"
+    "7",
+    "8"
    ],
    "url": "https://www.zalando.ie/puma-deviate-nitro-elite-4-wns-road-running-shoes-light-lavender-ultra-red-inky-depths-pu141a191-a11.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/101644e1cb71427db81bb763d7d51b2b/b665ceeca56743e886dcc62ea36a04d6.jpg?imwidth=400&filter=packshot"
@@ -1055,6 +1034,28 @@
   {
    "shoe": "puma-elite",
    "shop": "Zalando",
+   "model": "Deviate Nitro Elite 1",
+   "name": "Deviate Nitro Elite",
+   "colour": "light lavender/ultra red/inky depths",
+   "gender": "men",
+   "price": 187.95,
+   "was": 250.0,
+   "sizes": [
+    "6",
+    "7",
+    "7.5",
+    "8",
+    "9",
+    "9.5",
+    "10",
+    "10.5"
+   ],
+   "url": "https://www.zalando.ie/puma-deviate-nitro-elite-trail-running-shoes-light-lavenderultra-redinky-depths-pu142a289-a11.html",
+   "image": "https://img01.ztat.net/article/spp-media-p1/6c22cdfe661a487d8aef17511cf31cec/5b1b9cb3b98c40fdae7b794ce3a6ace2.jpg?imwidth=400&filter=packshot"
+  },
+  {
+   "shoe": "puma-elite",
+   "shop": "Zalando",
    "model": "Deviate Nitro Elite 4",
    "name": "Deviate Nitro Elite 4 Hyrox - Training Shoe - Intense Mint-Light Lavender",
    "colour": "",
@@ -1074,6 +1075,24 @@
    "shoe": "puma-elite",
    "shop": "Zalando",
    "model": "Deviate Nitro Elite 4",
+   "name": "Deviate Nitro Elite 4 Wns",
+   "colour": "sunny lime- black",
+   "gender": "women",
+   "price": 162.95,
+   "was": 250.0,
+   "sizes": [
+    "3.5",
+    "4",
+    "4.5",
+    "6"
+   ],
+   "url": "https://www.zalando.ie/puma-deviate-nitro-elite-4-wns-road-running-shoes-sunny-lime-black-pu141a19r-q11.html",
+   "image": "https://img01.ztat.net/article/spp-media-p1/6773ce6629e44eb08abb159343e2a25a/99ceb27381ac4463b79303a1d59c6158.jpg?imwidth=400&filter=packshot"
+  },
+  {
+   "shoe": "puma-elite",
+   "shop": "Zalando",
+   "model": "Deviate Nitro Elite 4",
    "name": "Deviate Nitro Elite 4",
    "colour": "sunny lime- black",
    "gender": "men",
@@ -1088,24 +1107,6 @@
    ],
    "url": "https://www.zalando.ie/puma-deviate-nitro-elite-4-trail-running-shoes-sunny-lime-black-pu142a28v-q11.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/1b2c674757734fc9b0857139df5a2d30/dc738934c68d4264a42a538ff11a5fae.jpg?imwidth=400&filter=packshot"
-  },
-  {
-   "shoe": "puma-elite",
-   "shop": "Zalando",
-   "model": "Deviate Nitro Elite 4",
-   "name": "Deviate Nitro Elite 4 Wns",
-   "colour": "sunny lime- black",
-   "gender": "women",
-   "price": 212.95,
-   "was": 250.0,
-   "sizes": [
-    "3.5",
-    "4",
-    "4.5",
-    "6"
-   ],
-   "url": "https://www.zalando.ie/puma-deviate-nitro-elite-4-wns-road-running-shoes-sunny-lime-black-pu141a19r-q11.html",
-   "image": "https://img01.ztat.net/article/spp-media-p1/6773ce6629e44eb08abb159343e2a25a/99ceb27381ac4463b79303a1d59c6158.jpg?imwidth=400&filter=packshot"
   },
   {
    "shoe": "puma-elite",
@@ -1136,8 +1137,7 @@
     "4.5",
     "6",
     "6.5",
-    "7.5",
-    "8"
+    "7.5"
    ],
    "url": "https://www.zalando.ie/saucony-endorphin-elite-unisex-road-running-shoes-whitemulti-s2344a00e-a13.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/f7bcc531bbc14b1c8cf5a0349c64391e/9a338fb64cb446ef80256c78e6a001b2.jpg?imwidth=400&filter=packshot"
@@ -1164,7 +1164,7 @@
    "name": "Endorphin Elite 3 Unisex",
    "colour": "white/eggplant",
    "gender": "men",
-   "price": 271.95,
+   "price": 239.95,
    "was": 320.0,
    "sizes": [
     "3",
@@ -1247,28 +1247,6 @@
    "shop": "Zalando",
    "model": "Endorphin Pro 5",
    "name": "Endorphin Pro 5",
-   "colour": "fuego",
-   "gender": "men",
-   "price": 175.95,
-   "was": 270.0,
-   "sizes": [
-    "7",
-    "7.5",
-    "8.5",
-    "10",
-    "10.5",
-    "11",
-    "11.5",
-    "12"
-   ],
-   "url": "https://www.zalando.ie/saucony-endorphin-pro-5-trail-running-shoes-fuego-s2342a0bc-h11.html",
-   "image": "https://img01.ztat.net/article/spp-media-p1/52660ee44e0b4e58b84d2b38a77ba0f1/a69bf2b017b645f99dc8b97870fab0a5.jpg?imwidth=400&filter=packshot"
-  },
-  {
-   "shoe": "saucony-endorphin",
-   "shop": "Zalando",
-   "model": "Endorphin Pro 5",
-   "name": "Endorphin Pro 5",
    "colour": "ivory/silk",
    "gender": "women",
    "price": 202.95,
@@ -1316,7 +1294,7 @@
    "name": "Endorphin Pro 5",
    "colour": "fatigue/black",
    "gender": "men",
-   "price": 229.95,
+   "price": 202.95,
    "was": 270.0,
    "sizes": [
     "6.5",
@@ -1354,9 +1332,31 @@
    "shop": "Zalando",
    "model": "Endorphin Pro 5",
    "name": "Endorphin Pro 5",
+   "colour": "fuego",
+   "gender": "men",
+   "price": 175.95,
+   "was": 270.0,
+   "sizes": [
+    "7",
+    "7.5",
+    "8.5",
+    "10",
+    "10.5",
+    "11",
+    "11.5",
+    "12"
+   ],
+   "url": "https://www.zalando.ie/saucony-endorphin-pro-5-trail-running-shoes-fuego-s2342a0bc-h11.html",
+   "image": "https://img01.ztat.net/article/spp-media-p1/52660ee44e0b4e58b84d2b38a77ba0f1/a69bf2b017b645f99dc8b97870fab0a5.jpg?imwidth=400&filter=packshot"
+  },
+  {
+   "shoe": "saucony-endorphin",
+   "shop": "Zalando",
+   "model": "Endorphin Pro 5",
+   "name": "Endorphin Pro 5",
    "colour": "white/multi",
    "gender": "women",
-   "price": 202.95,
+   "price": 175.95,
    "was": 270.0,
    "sizes": [
     "3.5",
@@ -1376,7 +1376,7 @@
    "name": "Endorphin Pro 5",
    "colour": "vizired",
    "gender": "women",
-   "price": 229.95,
+   "price": 215.95,
    "was": 270.0,
    "sizes": [
     "4",
@@ -1392,7 +1392,7 @@
    "name": "Endorphin Pro 5",
    "colour": "white/multi-coloured",
    "gender": "men",
-   "price": 175.95,
+   "price": 202.95,
    "was": 270.0,
    "sizes": [
     "8",
@@ -1473,7 +1473,7 @@
    "name": "Sc Elite V6 Nyc Marathon",
    "colour": "satsuma orange streamsong",
    "gender": "women",
-   "price": 237.95,
+   "price": 209.95,
    "was": 280.0,
    "sizes": [
     "3",
@@ -1491,7 +1491,7 @@
    "name": "Sc Elite V6 Nyc Marathon",
    "colour": "satsuma orange streamsong",
    "gender": "men",
-   "price": 195.95,
+   "price": 237.95,
    "was": 280.0,
    "sizes": [
     "8",

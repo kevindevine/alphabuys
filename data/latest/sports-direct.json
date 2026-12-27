@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26T22:07:20+00:00",
+ "checked": "2026-12-27T06:04:55+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -186,6 +186,21 @@
    ],
    "url": "https://ie.sportsdirect.com/nike-alphafly-3-running-shoes-womens-210008#colcode=21000824",
    "image": "https://cdn.media.amplience.net/i/frasersdev/21000824_o?fmt=auto&w=345&h=345&v=1"
+  },
+  {
+   "shoe": "alphafly",
+   "shop": "Sports Direct",
+   "model": "Alphafly 3",
+   "name": "Alphafly 3 Running Shoes Womens",
+   "colour": "Glacier Blue",
+   "gender": "women",
+   "price": 155.0,
+   "was": 310.0,
+   "sizes": [
+    "5"
+   ],
+   "url": "https://ie.sportsdirect.com/nike-alphafly-3-running-shoes-womens-210008#colcode=21000818",
+   "image": "https://cdn.media.amplience.net/i/frasersdev/21000818_o?fmt=auto&w=345&h=345&v=1"
   },
   {
    "shoe": "alphafly",
@@ -555,7 +570,6 @@
    "sizes": [
     "7",
     "8",
-    "11",
     "12"
    ],
    "url": "https://ie.sportsdirect.com/asics-mens-metaspeed-sky-tokyo-fast-neutral-road-running-shoes-210651#colcode=21065115",
@@ -992,6 +1006,24 @@
   {
    "shoe": "saucony-endorphin",
    "shop": "Sports Direct",
+   "model": "Endorphin Pro 5",
+   "name": "Endorphin PRO 5 Women's Road Running Shoes",
+   "colour": "White/Aqua",
+   "gender": "women",
+   "price": 195.0,
+   "was": 270.0,
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "url": "https://ie.sportsdirect.com/saucony-endorphin-pro-5-womens-road-running-shoes-212429#colcode=21242901",
+   "image": "https://cdn.media.amplience.net/i/frasersdev/21242901_o?fmt=auto&w=345&h=345&v=1"
+  },
+  {
+   "shoe": "saucony-endorphin",
+   "shop": "Sports Direct",
    "model": "Endorphin Pro 4",
    "name": "Endorphin PRO 4 Women's Road Running Shoes",
    "colour": "White/Crocus",
@@ -1018,24 +1050,6 @@
    ],
    "url": "https://ie.sportsdirect.com/saucony-endorphin-pro-4-womens-road-running-shoes-210473#colcode=21047331",
    "image": "https://cdn.media.amplience.net/i/frasersdev/21047331_o?fmt=auto&w=345&h=345&v=1"
-  },
-  {
-   "shoe": "saucony-endorphin",
-   "shop": "Sports Direct",
-   "model": "Endorphin Pro 5",
-   "name": "Endorphin PRO 5 Women's Road Running Shoes",
-   "colour": "White/Aqua",
-   "gender": "women",
-   "price": 195.0,
-   "was": 270.0,
-   "sizes": [
-    "7",
-    "8",
-    "9",
-    "10"
-   ],
-   "url": "https://ie.sportsdirect.com/saucony-endorphin-pro-5-womens-road-running-shoes-212429#colcode=21242901",
-   "image": "https://cdn.media.amplience.net/i/frasersdev/21242901_o?fmt=auto&w=345&h=345&v=1"
   },
   {
    "shoe": "saucony-endorphin",

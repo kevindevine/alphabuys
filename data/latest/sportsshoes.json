@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26T22:07:20+00:00",
+ "checked": "2026-12-27T06:04:55+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -59,6 +59,21 @@
    "model": "Alphafly 4",
    "name": "Alphafly 4",
    "colour": "Sea Glass/ Laser Crimson/ Phantom/ Burgundy Ash",
+   "gender": "men",
+   "price": 279.99,
+   "was": null,
+   "sizes": [
+    "6.5"
+   ],
+   "url": "https://www.sportsshoes.com/product/nik26570/nike-alphafly-4-men's-running-shoes---sp27",
+   "image": "https://cdn.sportsshoes.com/product/N/NIK26570/NIK26570_800_1.jpg"
+  },
+  {
+   "shoe": "alphafly",
+   "shop": "SportsShoes",
+   "model": "Alphafly 4",
+   "name": "Alphafly 4",
+   "colour": "Sea Glass/ Laser Crimson/ Phantom/ Burgundy Ash",
    "gender": "women",
    "price": 279.99,
    "was": null,
@@ -68,21 +83,6 @@
    ],
    "url": "https://www.sportsshoes.com/product/nik26571/nike-alphafly-4-women's-running-shoes---sp27",
    "image": "https://cdn.sportsshoes.com/product/N/NIK26571/NIK26571_800_1.jpg"
-  },
-  {
-   "shoe": "alphafly",
-   "shop": "SportsShoes",
-   "model": "Alphafly 4",
-   "name": "Alphafly 4",
-   "colour": "Sea Glass/ Laser Crimson/ Phantom/ Burgundy Ash",
-   "gender": "men",
-   "price": 279.99,
-   "was": null,
-   "sizes": [
-    "6.5"
-   ],
-   "url": "https://www.sportsshoes.com/product/nik26570/nike-alphafly-4-men's-running-shoes---sp27",
-   "image": "https://cdn.sportsshoes.com/product/N/NIK26570/NIK26570_800_1.jpg"
   },
   {
    "shoe": "alphafly",
@@ -1776,21 +1776,6 @@
    "shop": "SportsShoes",
    "model": "Vaporfly 4",
    "name": "ZoomX Vaporfly Next% 4",
-   "colour": "Citron Pulse/ Indigo Burst-Laser Orange",
-   "gender": "men",
-   "price": 139.99,
-   "was": 259.99,
-   "sizes": [
-    "12"
-   ],
-   "url": "https://www.sportsshoes.com/product/nik24920/nike-zoomx-vaporfly-next%25-4-men's-running-shoes",
-   "image": "https://cdn.sportsshoes.com/product/N/NIK24920/NIK24920_800_1.jpg"
-  },
-  {
-   "shoe": "vaporfly",
-   "shop": "SportsShoes",
-   "model": "Vaporfly 4",
-   "name": "ZoomX Vaporfly Next% 4",
    "colour": "CITRON PULSE/INDIGO BURST-LASER ORANGE",
    "gender": "women",
    "price": 139.99,
@@ -1863,9 +1848,7 @@
    "gender": "women",
    "price": 139.99,
    "was": 259.99,
-   "sizes": [
-    "7"
-   ],
+   "sizes": [],
    "url": "https://www.sportsshoes.com/product/nik25081/nike-zoomx-vaporfly-next%25-4-women's-running-shoes",
    "image": "https://cdn.sportsshoes.com/product/N/NIK25081/NIK25081_800_5.jpg"
   },
@@ -2649,6 +2632,22 @@
    ],
    "url": "https://www.sportsshoes.com/product/sau5541/saucony-endorphin-elite-3-running-shoes---aw26",
    "image": "https://cdn.sportsshoes.com/product/S/SAU5541/SAU5541_800_1.png"
+  },
+  {
+   "shoe": "saucony-endorphin",
+   "shop": "SportsShoes",
+   "model": "Endorphin Elite 3",
+   "name": "Endorphin Elite 3",
+   "colour": "Black / Gunmetal",
+   "gender": "men",
+   "price": 319.99,
+   "was": null,
+   "sizes": [
+    "8.5",
+    "9"
+   ],
+   "url": "https://www.sportsshoes.com/product/sau5540/saucony-endorphin-elite-3-running-shoes---ss27",
+   "image": "https://cdn.sportsshoes.com/product/S/SAU5540/SAU5540_800_1.png"
   },
   {
    "shoe": "saucony-endorphin",
@@ -4053,6 +4052,33 @@
    "model": "SC Elite v6",
    "name": "SuperComp Elite v6",
    "colour": "Pink Granite/Field Green",
+   "gender": "men",
+   "price": 279.99,
+   "was": null,
+   "sizes": [
+    "7",
+    "7.5",
+    "8",
+    "8.5",
+    "9",
+    "9.5",
+    "10",
+    "10.5",
+    "11",
+    "11.5",
+    "12",
+    "12.5",
+    "13.5"
+   ],
+   "url": "https://www.sportsshoes.com/product/new696874/new-balance-supercomp-elite-v6-men's-running-shoes",
+   "image": "https://cdn.sportsshoes.com/product/N/NEW696874/NEW696874_800_1.png"
+  },
+  {
+   "shoe": "nb-sc-elite",
+   "shop": "SportsShoes",
+   "model": "SC Elite v6",
+   "name": "SuperComp Elite v6",
+   "colour": "Pink Granite/Field Green",
    "gender": "women",
    "price": 279.99,
    "was": null,
@@ -4077,27 +4103,25 @@
    "shop": "SportsShoes",
    "model": "SC Elite v6",
    "name": "SuperComp Elite v6",
-   "colour": "Pink Granite/Field Green",
-   "gender": "men",
+   "colour": "Fresh Air with Alkaline Green",
+   "gender": "women",
    "price": 279.99,
    "was": null,
    "sizes": [
+    "4",
+    "4.5",
+    "5",
+    "5.5",
+    "6",
+    "6.5",
     "7",
     "7.5",
     "8",
     "8.5",
-    "9",
-    "9.5",
-    "10",
-    "10.5",
-    "11",
-    "11.5",
-    "12",
-    "12.5",
-    "13.5"
+    "9"
    ],
-   "url": "https://www.sportsshoes.com/product/new696874/new-balance-supercomp-elite-v6-men's-running-shoes",
-   "image": "https://cdn.sportsshoes.com/product/N/NEW696874/NEW696874_800_1.png"
+   "url": "https://www.sportsshoes.com/product/new696806/new-balance-supercomp-elite-v6-women's-running-shoes---ss27",
+   "image": "https://cdn.sportsshoes.com/product/N/NEW696806/NEW696806_800_1.jpg"
   },
   {
    "shoe": "nb-sc-elite",
@@ -4175,31 +4199,6 @@
    ],
    "url": "https://www.sportsshoes.com/product/new696895/new-balance-supercomp-elite-v6-men's-running-shoes---ss27",
    "image": "https://cdn.sportsshoes.com/product/N/NEW696895/NEW696895_800_1.jpg"
-  },
-  {
-   "shoe": "nb-sc-elite",
-   "shop": "SportsShoes",
-   "model": "SC Elite v6",
-   "name": "SuperComp Elite v6",
-   "colour": "Fresh Air with Alkaline Green",
-   "gender": "women",
-   "price": 279.99,
-   "was": null,
-   "sizes": [
-    "4",
-    "4.5",
-    "5",
-    "5.5",
-    "6",
-    "6.5",
-    "7",
-    "7.5",
-    "8",
-    "8.5",
-    "9"
-   ],
-   "url": "https://www.sportsshoes.com/product/new696806/new-balance-supercomp-elite-v6-women's-running-shoes---ss27",
-   "image": "https://cdn.sportsshoes.com/product/N/NEW696806/NEW696806_800_1.jpg"
   },
   {
    "shoe": "nb-sc-elite",
