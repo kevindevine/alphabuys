@@ -1,27 +1,6 @@
 {
- "checked": "2026-12-27T13:41:31+00:00",
+ "checked": "2026-12-27T19:53:31+00:00",
  "offers": [
-  {
-   "shoe": "alphafly",
-   "shop": "Zalando",
-   "model": "Alphafly 3",
-   "name": "Air Zoom Alphafly Next% 3",
-   "colour": "fuchsia glow/purple dynasty/bright violet/sapphire/hot lava/chalk",
-   "gender": "women",
-   "price": 202.95,
-   "was": 310.0,
-   "sizes": [
-    "3",
-    "3.5",
-    "4",
-    "5.5",
-    "6",
-    "6.5",
-    "7"
-   ],
-   "url": "https://www.zalando.ie/nike-performance-air-zoom-alphafly-next-3-road-running-shoes-fuchsia-glowpurple-dynastybright-violetsapphirehot-lavachalk-n1241a1ev-i11.html",
-   "image": "https://img01.ztat.net/article/spp-media-p1/ffe55665e2f245b29ba8f776723e0196/1dbffcdcec074da6b8f03a1137f8a7cb.jpg?imwidth=400&filter=packshot"
-  },
   {
    "shoe": "alphafly",
    "shop": "Zalando",
@@ -44,6 +23,25 @@
    ],
    "url": "https://www.zalando.ie/nike-performance-air-zoom-alphafly-next-3-road-running-shoes-chalkpurple-dynastyhyper-crimsonfennelspruce-aurapalest-purple-n1241a1ev-h12.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/a0d5e388c48144dd8f90e4a9660fa4e5/7bfd6fc62c1442efa2a979d1ed950f82.jpg?imwidth=400&filter=packshot"
+  },
+  {
+   "shoe": "alphafly",
+   "shop": "Zalando",
+   "model": "Alphafly 3",
+   "name": "Air Zoom Alphafly Next% 3",
+   "colour": "fuchsia glow/purple dynasty/bright violet/sapphire/hot lava/chalk",
+   "gender": "women",
+   "price": 202.95,
+   "was": 310.0,
+   "sizes": [
+    "3",
+    "3.5",
+    "4",
+    "6",
+    "6.5"
+   ],
+   "url": "https://www.zalando.ie/nike-performance-air-zoom-alphafly-next-3-road-running-shoes-fuchsia-glowpurple-dynastybright-violetsapphirehot-lavachalk-n1241a1ev-i11.html",
+   "image": "https://img01.ztat.net/article/spp-media-p1/ffe55665e2f245b29ba8f776723e0196/1dbffcdcec074da6b8f03a1137f8a7cb.jpg?imwidth=400&filter=packshot"
   },
   {
    "shoe": "alphafly",
@@ -851,9 +849,7 @@
    "gender": "men",
    "price": 215.95,
    "was": 270.0,
-   "sizes": [
-    "5.5"
-   ],
+   "sizes": [],
    "url": "https://www.zalando.ie/nike-performance-zoomx-vaporfly-next-4-ek-road-running-shoes-silt-redgreen-shockfire-pinkbright-ceramicpersian-violetspruce-aura-n1242a30j-g11.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/1022519e9e294b85ace5816e42413b14/9d92f9ddd0eb4b35b891552e00e62a00.jpg?imwidth=400&filter=packshot"
   },
@@ -944,7 +940,8 @@
     "5.5",
     "6",
     "6.5",
-    "7"
+    "7",
+    "8"
    ],
    "url": "https://www.zalando.ie/puma-deviate-nitro-elite-4-wns-road-running-shoes-light-lavender-ultra-red-inky-depths-pu141a191-a11.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/101644e1cb71427db81bb763d7d51b2b/b665ceeca56743e886dcc62ea36a04d6.jpg?imwidth=400&filter=packshot"
@@ -1140,8 +1137,7 @@
    "was": 320.0,
    "sizes": [
     "4",
-    "6",
-    "6.5"
+    "6"
    ],
    "url": "https://www.zalando.ie/saucony-endorphin-elite-unisex-road-running-shoes-whitemulti-s2344a00e-a13.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/f7bcc531bbc14b1c8cf5a0349c64391e/9a338fb64cb446ef80256c78e6a001b2.jpg?imwidth=400&filter=packshot"
@@ -1175,8 +1171,7 @@
    "was": 320.0,
    "sizes": [
     "3",
-    "3.5",
-    "4.5"
+    "3.5"
    ],
    "url": "https://www.zalando.ie/saucony-endorphin-elite-3-unisex-road-running-shoes-whiteeggplant-s2344a00e-a11.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/948c80ecea874cfda7906db0bf4d5f3e/aec8b51bc5e54dbba7802b995252c9e7.jpg?imwidth=400&filter=packshot"
@@ -1198,22 +1193,6 @@
    ],
    "url": "https://www.zalando.ie/saucony-endorphin-elite-2-unisex-road-running-shoes-whitecrimson-s2344a00c-a13.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/5215b12576be45358e81162cf2f1cbd2/8d42c03114da4042bcba3c894093085e.jpg?imwidth=400&filter=packshot"
-  },
-  {
-   "shoe": "saucony-endorphin",
-   "shop": "Zalando",
-   "model": "Endorphin Elite 3",
-   "name": "Endorphin Elite 3 Unisex",
-   "colour": "fatigue/rust",
-   "gender": "men",
-   "price": 239.95,
-   "was": 320.0,
-   "sizes": [
-    "5",
-    "7"
-   ],
-   "url": "https://www.zalando.ie/saucony-endorphin-elite-3-unisex-road-running-shoes-fatiguerust-s2344a00e-q11.html",
-   "image": "https://img01.ztat.net/article/spp-media-p1/d02d63ebf3d544f8a36055cadfda2dd4/c809945a42074b82b3d87098fa803630.jpg?imwidth=400&filter=packshot"
   },
   {
    "shoe": "saucony-endorphin",
@@ -1286,8 +1265,7 @@
     "3.5",
     "4",
     "4.5",
-    "5",
-    "7.5"
+    "5"
    ],
    "url": "https://www.zalando.ie/saucony-endorphin-pro-5-road-running-shoes-ivorysilk-s2341a09w-b11.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/40df9ec725e24d7c88197209ee38f85e/d6d47ca7e2cb472483d959cc0d938718.jpg?imwidth=400&filter=packshot"
@@ -1306,8 +1284,7 @@
     "4.5",
     "5",
     "6",
-    "6.5",
-    "7.5"
+    "6.5"
    ],
    "url": "https://www.zalando.ie/saucony-endorphin-pro-5-road-running-shoes-whitemulti-s2341a09w-a11.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/7db72177ecaf4453812baa7b30ca2156/d4727247c3134ca1b212e251b527fa66.jpg?imwidth=400&filter=packshot"
@@ -1324,9 +1301,7 @@
    "sizes": [
     "7",
     "7.5",
-    "10.5",
-    "11.5",
-    "12"
+    "11.5"
    ],
    "url": "https://www.zalando.ie/saucony-endorphin-pro-5-trail-running-shoes-fuego-s2342a0bc-h11.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/52660ee44e0b4e58b84d2b38a77ba0f1/a69bf2b017b645f99dc8b97870fab0a5.jpg?imwidth=400&filter=packshot"
@@ -1341,7 +1316,6 @@
    "price": 202.95,
    "was": 270.0,
    "sizes": [
-    "8",
     "11.5"
    ],
    "url": "https://www.zalando.ie/saucony-endorphin-pro-5-trail-running-shoes-whitemulti-coloured-s2342a0bc-a11.html",
@@ -1358,7 +1332,6 @@
    "was": 270.0,
    "sizes": [
     "6.5",
-    "7.5",
     "10.5",
     "11"
    ],
@@ -1390,8 +1363,7 @@
    "price": 202.95,
    "was": 270.0,
    "sizes": [
-    "6",
-    "11.5"
+    "6"
    ],
    "url": "https://www.zalando.ie/saucony-endorphin-pro-5-road-running-shoes-whitecrimson-s2342a0b2-a11.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/1f80a92f43c3460c89fb68952b79d3d7/5fd4932d54f249ae95ab81c50b14ebba.jpg?imwidth=400&filter=packshot"
@@ -1425,8 +1397,7 @@
    "was": 280.0,
    "sizes": [
     "8",
-    "10",
-    "10.5"
+    "10"
    ],
    "url": "https://www.zalando.ie/new-balance-sc-elite-v6-nyc-marathon-road-running-shoes-satsuma-orange-streamsong-ne242a0rh-h11.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/63d821d8fc3c4e39aad300ee41f9d88d/d9641c40672b40599bcab454a71a855e.jpg?imwidth=400&filter=packshot"
