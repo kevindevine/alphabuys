@@ -1,6 +1,82 @@
 {
- "checked": "2026-12-29T17:25:45+00:00",
+ "checked": "2026-12-29T23:47:32+00:00",
  "offers": [
+  {
+   "shoe": "alphafly",
+   "shop": "Zalando",
+   "model": "Alphafly 3",
+   "name": "Air Zoom Alphafly Next% 3",
+   "colour": "chalk/purple dynasty/hyper crimson/fennel/spruce aura/palest purple",
+   "gender": "women",
+   "price": 233.95,
+   "was": 310.0,
+   "sizes": [
+    "2.5",
+    "3.5",
+    "4",
+    "4.5",
+    "5",
+    "5.5",
+    "6",
+    "6.5",
+    "7"
+   ],
+   "url": "https://www.zalando.ie/nike-performance-air-zoom-alphafly-next-3-road-running-shoes-chalkpurple-dynastyhyper-crimsonfennelspruce-aurapalest-purple-n1241a1ev-h12.html",
+   "image": "https://img01.ztat.net/article/spp-media-p1/a0d5e388c48144dd8f90e4a9660fa4e5/7bfd6fc62c1442efa2a979d1ed950f82.jpg?imwidth=400&filter=packshot"
+  },
+  {
+   "shoe": "alphafly",
+   "shop": "Zalando",
+   "model": "Alphafly 3",
+   "name": "Air Zoom Alphafly Next% 3",
+   "colour": "fuchsia glow/purple dynasty/bright violet/sapphire/hot lava/chalk",
+   "gender": "women",
+   "price": 202.95,
+   "was": 310.0,
+   "sizes": [
+    "3",
+    "3.5",
+    "4",
+    "6",
+    "6.5"
+   ],
+   "url": "https://www.zalando.ie/nike-performance-air-zoom-alphafly-next-3-road-running-shoes-fuchsia-glowpurple-dynastybright-violetsapphirehot-lavachalk-n1241a1ev-i11.html",
+   "image": "https://img01.ztat.net/article/spp-media-p1/ffe55665e2f245b29ba8f776723e0196/1dbffcdcec074da6b8f03a1137f8a7cb.jpg?imwidth=400&filter=packshot"
+  },
+  {
+   "shoe": "alphafly",
+   "shop": "Zalando",
+   "model": "Alphafly 3",
+   "name": "Air Zoom Alphafly Next% 3",
+   "colour": "laser orange/indigo burst/citron pulse/volt ice/vivid purple/sapphire",
+   "gender": "women",
+   "price": 233.95,
+   "was": 310.0,
+   "sizes": [
+    "2.5",
+    "3",
+    "3.5",
+    "4",
+    "5.5"
+   ],
+   "url": "https://www.zalando.ie/nike-performance-air-zoom-alphafly-next-3-road-running-shoes-laser-orangeindigo-burstcitron-pulsevolt-icevivid-purplesapphire-n1241a1ev-h11.html",
+   "image": "https://img01.ztat.net/article/spp-media-p1/bdd957e2c19845bc8eabb0ef49d54b3a/ae1dd1a49cdd46318c4644f6fb54e862.jpg?imwidth=400&filter=packshot"
+  },
+  {
+   "shoe": "alphafly",
+   "shop": "Zalando",
+   "model": "Alphafly 3",
+   "name": "Air Zoom Alphafly Next% 3",
+   "colour": "bright crimson/cave purple/lime blast/mint foam/sunset tint/green strike",
+   "gender": "women",
+   "price": 247.95,
+   "was": 310.0,
+   "sizes": [
+    "3"
+   ],
+   "url": "https://www.zalando.ie/nike-performance-air-zoom-alphafly-next-3-road-running-shoes-bright-crimsoncave-purplelime-blastmint-foamsunset-tintgreen-strike-n1241a1ev-g11.html",
+   "image": "https://img01.ztat.net/article/spp-media-p1/6e78595fffb44e1fa2db01d119044a14/5d49f614cf964125adbed8c33fcc0682.jpg?imwidth=400&filter=packshot"
+  },
   {
    "shoe": "adios-pro",
    "shop": "Zalando",
@@ -527,7 +603,6 @@
    "was": 250.0,
    "sizes": [
     "3.5",
-    "4",
     "4.5",
     "5",
     "5.5"
@@ -811,25 +886,6 @@
    "shoe": "puma-elite",
    "shop": "Zalando",
    "model": "Deviate Nitro Elite 4",
-   "name": "Puma X Hyrox Deviate Nitro Elite 4 - Training Shoe - Intense Mint-Light Lavender",
-   "colour": "",
-   "gender": "women",
-   "price": 250.0,
-   "was": null,
-   "sizes": [
-    "4",
-    "4.5",
-    "5.5",
-    "6",
-    "7"
-   ],
-   "url": "https://www.zalando.ie/puma-deviate-nitro-elite-4-puma-x-hyrox-wns-trainers-intense-mint-light-lavender-pu141a18o-l11.html",
-   "image": "https://img01.ztat.net/article/spp-media-p1/6eeff983be3b44f6ac756b06dfc4fdb7/3df4756513cb4499901ef1b59214daaf.jpg?imwidth=400&filter=packshot"
-  },
-  {
-   "shoe": "puma-elite",
-   "shop": "Zalando",
-   "model": "Deviate Nitro Elite 4",
    "name": "Deviate Nitro Elite 4 Hyrox - Training Shoe - Intense Mint-Light Lavender",
    "colour": "",
    "gender": "men",
@@ -946,6 +1002,24 @@
    ],
    "url": "https://www.zalando.ie/puma-deviate-nitro-elite-4-ekiden-road-running-shoes-white-lime-squeeze-pu142a2e6-a11.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/3977d8bb15994446a3a730428593d558/32073d3cff594bb093be0ce1685de671.jpg?imwidth=400&filter=packshot"
+  },
+  {
+   "shoe": "puma-elite",
+   "shop": "Zalando",
+   "model": "Deviate Nitro Elite 4",
+   "name": "Puma X Hyrox Deviate Nitro Elite 4 - Training Shoe - Intense Mint-Light Lavender",
+   "colour": "",
+   "gender": "women",
+   "price": 250.0,
+   "was": null,
+   "sizes": [
+    "4.5",
+    "5.5",
+    "6",
+    "7"
+   ],
+   "url": "https://www.zalando.ie/puma-deviate-nitro-elite-4-puma-x-hyrox-wns-trainers-intense-mint-light-lavender-pu141a18o-l11.html",
+   "image": "https://img01.ztat.net/article/spp-media-p1/6eeff983be3b44f6ac756b06dfc4fdb7/3df4756513cb4499901ef1b59214daaf.jpg?imwidth=400&filter=packshot"
   },
   {
    "shoe": "puma-elite",
@@ -1198,7 +1272,8 @@
     "3",
     "3.5",
     "4.5",
-    "5"
+    "5",
+    "7.5"
    ],
    "url": "https://www.zalando.ie/saucony-endorphin-pro-5-road-running-shoes-whitemulti-s2341a09w-a11.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/7db72177ecaf4453812baa7b30ca2156/d4727247c3134ca1b212e251b527fa66.jpg?imwidth=400&filter=packshot"
@@ -1229,6 +1304,8 @@
    "was": 270.0,
    "sizes": [
     "8",
+    "9",
+    "9.5",
     "10"
    ],
    "url": "https://www.zalando.ie/saucony-endorphin-pro-5-road-running-shoes-viziredblack-s2342a0bc-g11.html",
@@ -1246,7 +1323,8 @@
    "sizes": [
     "4",
     "4.5",
-    "7.5"
+    "7.5",
+    "10"
    ],
    "url": "https://www.zalando.ie/saucony-endorphin-pro-5-road-running-shoes-vizired-s2341a09w-g11.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/af005f9f9ab140b6a3015f48a5c0dc27/cd38ac1a732744e3aae40e6cacc6ef2b.jpg?imwidth=400&filter=packshot"
@@ -1261,8 +1339,7 @@
    "price": 202.95,
    "was": 270.0,
    "sizes": [
-    "7",
-    "8.5"
+    "7"
    ],
    "url": "https://www.zalando.ie/saucony-endorphin-pro-5-trail-running-shoes-whitetranquil-s2342a0bc-a12.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/46017a425cdd4c97a0e542900ec5ce22/a39439cc9b544c2581a301e25a1ee82a.jpg?imwidth=400&filter=packshot"
@@ -1279,7 +1356,6 @@
    "sizes": [
     "3.5",
     "4",
-    "4.5",
     "5.5"
    ],
    "url": "https://www.zalando.ie/saucony-endorphin-pro-5-road-running-shoes-blacksyrup-s2341a09w-q11.html",
@@ -1296,7 +1372,7 @@
    "was": 270.0,
    "sizes": [
     "7.5",
-    "9"
+    "8"
    ],
    "url": "https://www.zalando.ie/saucony-endorphin-pro-5-road-running-shoes-fatigueblack-s2342a0bc-q11.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/b494931c8af94954b6180928fc1c0a8b/763ebdea537d4ae5b2b00614fa41bc7e.jpg?imwidth=400&filter=packshot"
@@ -1315,41 +1391,6 @@
    ],
    "url": "https://www.zalando.ie/saucony-endorphin-pro-5-road-running-shoes-blacksilver-coloured-s2342a0b2-q12.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/a680665aa5df47a48267476850556390/101de66d78ad4945a3511aa64f7cd3e0.jpg?imwidth=400&filter=packshot"
-  },
-  {
-   "shoe": "nb-sc-elite",
-   "shop": "Zalando",
-   "model": "SC Elite v6",
-   "name": "Sc Elite V6 Nyc Marathon",
-   "colour": "satsuma orange streamsong",
-   "gender": "women",
-   "price": 209.95,
-   "was": 280.0,
-   "sizes": [
-    "3",
-    "3.5",
-    "4"
-   ],
-   "url": "https://www.zalando.ie/new-balance-sc-elite-v6-nyc-marathon-road-running-shoes-satsuma-orangestreamsong-ne241a0ip-h11.html",
-   "image": "https://img01.ztat.net/article/spp-media-p1/a822e2113ab24702bed0b416ba282fbb/0379ba9bd52a45db96e75806258b24e1.jpg?imwidth=400&filter=packshot"
-  },
-  {
-   "shoe": "nb-sc-elite",
-   "shop": "Zalando",
-   "model": "SC Elite v6",
-   "name": "Sc Elite V6 Nyc Marathon",
-   "colour": "satsuma orange streamsong",
-   "gender": "men",
-   "price": 237.95,
-   "was": 280.0,
-   "sizes": [
-    "8",
-    "10",
-    "10.5",
-    "12.5"
-   ],
-   "url": "https://www.zalando.ie/new-balance-sc-elite-v6-nyc-marathon-road-running-shoes-satsuma-orange-streamsong-ne242a0rh-h11.html",
-   "image": "https://img01.ztat.net/article/spp-media-p1/63d821d8fc3c4e39aad300ee41f9d88d/d9641c40672b40599bcab454a71a855e.jpg?imwidth=400&filter=packshot"
   },
   {
    "shoe": "hoka-rocket-x",
@@ -1458,7 +1499,8 @@
    "price": 137.5,
    "was": 275.0,
    "sizes": [
-    "5"
+    "5",
+    "11.5"
    ],
    "url": "https://www.zalando.ie/brooks-hyperion-elite-road-running-shoes-luminary-yellow-gray-br944a007-e11.html",
    "image": "https://img01.ztat.net/article/spp-media-p1/d8f796a4f9ae4553ac97a68a7a345fd1/f6853f940a1b48a0949e612979ca02bd.jpg?imwidth=400&filter=packshot"

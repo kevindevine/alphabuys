@@ -1,6 +1,32 @@
 {
- "checked": "2026-12-29T17:25:45+00:00",
+ "checked": "2026-12-29T23:47:32+00:00",
  "offers": [
+  {
+   "shoe": "alphafly",
+   "shop": "Nike",
+   "model": "Alphafly 4",
+   "name": "Nike Alphafly 4",
+   "colour": "Pure Platinum/Metallic Silver/Charcoal/Thunder Grey",
+   "gender": "men",
+   "price": 279.99,
+   "was": null,
+   "sizes": [
+    "7",
+    "7.5",
+    "8",
+    "8.5",
+    "9.5",
+    "10",
+    "10.5",
+    "11",
+    "11.5",
+    "12",
+    "13",
+    "14"
+   ],
+   "url": "https://www.nike.com/ie/t/alphafly-4-mens-road-racing-shoes-aq3Dgxfp/IM5546-001",
+   "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/951cd70b-e92f-4b02-9cd9-d91e8b07243e/AIR+ZOOM+ALPHAFLY+NEXT%25+4.png"
+  },
   {
    "shoe": "alphafly",
    "shop": "Nike",
@@ -203,6 +229,7 @@
     "7.5",
     "8",
     "8.5",
+    "9",
     "9.5",
     "10",
     "10.5",
