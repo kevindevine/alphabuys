@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T22:45:58+00:00",
+ "checked": "2026-12-29T07:27:20+00:00",
  "offers": [
   {
    "shoe": "metaspeed",
@@ -26,6 +26,19 @@
    "sizes": [],
    "url": "https://amphibianking.ie/products/asics-metaspeed-sky-tokyo-unisex?variant=54805443412297",
    "image": "https://cdn.shopify.com/s/files/1/0989/7022/files/asics_metaspeed_aqua.webp?v=1783527978"
+  },
+  {
+   "shoe": "saucony-endorphin",
+   "shop": "Amphibian King",
+   "model": "Endorphin Elite 3",
+   "name": "Saucony Endorphin Elite 3 Unisex",
+   "colour": "White/Multi",
+   "gender": "men",
+   "price": 320.0,
+   "was": null,
+   "sizes": [],
+   "url": "https://amphibianking.ie/products/saucony-endorphin-elite-3-unisex?variant=54612782940489",
+   "image": "https://cdn.shopify.com/s/files/1/0989/7022/files/unnamed_b9c8129c-8f62-4135-9871-8a850736a1c1.jpg?v=1781618551"
   },
   {
    "shoe": "saucony-endorphin",
@@ -130,36 +143,6 @@
   {
    "shoe": "saucony-endorphin",
    "shop": "Amphibian King",
-   "model": "Endorphin Elite 1",
-   "name": "Saucony Endorphin Elite Men's",
-   "colour": "White / Gold",
-   "gender": "men",
-   "price": 210.0,
-   "was": 300.0,
-   "sizes": [
-    "8"
-   ],
-   "url": "https://amphibianking.ie/products/saucony-endorphin-elite-mens?variant=48516102553929",
-   "image": "https://cdn.shopify.com/s/files/1/0989/7022/files/S20768-13_1.jpg?v=1690971541"
-  },
-  {
-   "shoe": "saucony-endorphin",
-   "shop": "Amphibian King",
-   "model": "Endorphin Elite 1",
-   "name": "Saucony Endorphin Elite Men's",
-   "colour": "Viziblue/Citron Blue",
-   "gender": "men",
-   "price": 210.0,
-   "was": 300.0,
-   "sizes": [
-    "8"
-   ],
-   "url": "https://amphibianking.ie/products/saucony-endorphin-elite-mens?variant=50489495388489",
-   "image": "https://cdn.shopify.com/s/files/1/0989/7022/files/Saucony_Endorphin_Elite_Men_s_Viziblue_Citron_Blue.webp?v=1722351926"
-  },
-  {
-   "shoe": "saucony-endorphin",
-   "shop": "Amphibian King",
    "model": "Endorphin Pro 4",
    "name": "Saucony Endorphin Pro 4 Women's",
    "colour": "White/Mutant",
@@ -247,21 +230,6 @@
    ],
    "url": "https://amphibianking.ie/products/saucony-endorphin-pro-4-womens?variant=50556163359049",
    "image": "https://cdn.shopify.com/s/files/1/0989/7022/files/S10939-222_1.jpg?v=1750946243"
-  },
-  {
-   "shoe": "saucony-endorphin",
-   "shop": "Amphibian King",
-   "model": "Endorphin Elite 1",
-   "name": "Saucony Endorphin Elite Women's",
-   "colour": "White/ViziRed",
-   "gender": "women",
-   "price": 180.0,
-   "was": null,
-   "sizes": [
-    "8"
-   ],
-   "url": "https://amphibianking.ie/products/saucony-endorphin-elite-womens?variant=51180567396681",
-   "image": "https://cdn.shopify.com/s/files/1/0989/7022/files/Saucony_Endorphin_Elite_Women_s_White_Vizi.jpg?v=1731925822"
   },
   {
    "shoe": "saucony-endorphin",
@@ -392,15 +360,84 @@
   {
    "shoe": "saucony-endorphin",
    "shop": "Amphibian King",
-   "model": "Endorphin Elite 3",
-   "name": "Saucony Endorphin Elite 3 Unisex",
-   "colour": "White/Multi",
-   "gender": "men",
-   "price": 320.0,
+   "model": "Endorphin Elite 1",
+   "name": "Saucony Endorphin Elite Women's",
+   "colour": "White/ViziRed",
+   "gender": "women",
+   "price": 180.0,
    "was": null,
-   "sizes": [],
-   "url": "https://amphibianking.ie/products/saucony-endorphin-elite-3-unisex?variant=54612782940489",
-   "image": "https://cdn.shopify.com/s/files/1/0989/7022/files/unnamed_b9c8129c-8f62-4135-9871-8a850736a1c1.jpg?v=1781618551"
+   "sizes": [
+    "8"
+   ],
+   "url": "https://amphibianking.ie/products/saucony-endorphin-elite-womens?variant=51180567396681",
+   "image": "https://cdn.shopify.com/s/files/1/0989/7022/files/Saucony_Endorphin_Elite_Women_s_White_Vizi.jpg?v=1731925822"
+  },
+  {
+   "shoe": "saucony-endorphin",
+   "shop": "Amphibian King",
+   "model": "Endorphin Elite 1",
+   "name": "Saucony Endorphin Elite Men's",
+   "colour": "White / Gold",
+   "gender": "men",
+   "price": 210.0,
+   "was": 300.0,
+   "sizes": [
+    "8"
+   ],
+   "url": "https://amphibianking.ie/products/saucony-endorphin-elite-mens?variant=48516102553929",
+   "image": "https://cdn.shopify.com/s/files/1/0989/7022/files/S20768-13_1.jpg?v=1690971541"
+  },
+  {
+   "shoe": "saucony-endorphin",
+   "shop": "Amphibian King",
+   "model": "Endorphin Elite 1",
+   "name": "Saucony Endorphin Elite Men's",
+   "colour": "Viziblue/Citron Blue",
+   "gender": "men",
+   "price": 210.0,
+   "was": 300.0,
+   "sizes": [
+    "8"
+   ],
+   "url": "https://amphibianking.ie/products/saucony-endorphin-elite-mens?variant=50489495388489",
+   "image": "https://cdn.shopify.com/s/files/1/0989/7022/files/Saucony_Endorphin_Elite_Men_s_Viziblue_Citron_Blue.webp?v=1722351926"
+  },
+  {
+   "shoe": "nb-sc-elite",
+   "shop": "Amphibian King",
+   "model": "SC Elite v5",
+   "name": "New Balance FuelCell SuperComp Elite v5 Women's",
+   "colour": "Urgent Red with White and Black",
+   "gender": "women",
+   "price": 200.0,
+   "was": 280.0,
+   "sizes": [
+    "6",
+    "6.5",
+    "7"
+   ],
+   "url": "https://amphibianking.ie/products/new-balance-fuelcell-supercomp-elite-v4-womens-copy?variant=52732450898249",
+   "image": "https://cdn.shopify.com/s/files/1/0989/7022/files/wrcellr5_nb_02_i.webp?v=1768579980"
+  },
+  {
+   "shoe": "nb-sc-elite",
+   "shop": "Amphibian King",
+   "model": "SC Elite v5",
+   "name": "New Balance FuelCell SuperComp Elite v5 Women's",
+   "colour": "BOYSENBERRY / AFTERGLOW",
+   "gender": "women",
+   "price": 200.0,
+   "was": 280.0,
+   "sizes": [
+    "5.5",
+    "6",
+    "6.5",
+    "7",
+    "7.5",
+    "8"
+   ],
+   "url": "https://amphibianking.ie/products/new-balance-fuelcell-supercomp-elite-v4-womens-copy?variant=53666989539657",
+   "image": "https://cdn.shopify.com/s/files/1/0989/7022/files/wrcel7uh_nb_02_i.webp?v=1795872989"
   },
   {
    "shoe": "nb-sc-elite",
@@ -446,6 +483,23 @@
    ],
    "url": "https://amphibianking.ie/products/new-balance-fuelcell-supercomp-elite-v4-mens-copy?variant=51075502342473",
    "image": "https://cdn.shopify.com/s/files/1/0989/7022/files/NewBalanceFuelCellSupercompElitev4Women_s_25bb9c1f-4a21-4579-ad53-bf0c8f962b95.png?v=1738691777"
+  },
+  {
+   "shoe": "nb-sc-elite",
+   "shop": "Amphibian King",
+   "model": "SC Elite v6",
+   "name": "New Balance FuelCell SuperComp Elite v6 Men's",
+   "colour": "FRESH AIR/ALKALINE GREEN",
+   "gender": "men",
+   "price": 280.0,
+   "was": null,
+   "sizes": [
+    "8.5",
+    "9",
+    "9.5"
+   ],
+   "url": "https://amphibianking.ie/products/new-balance-fuelcell-supercomp-elite-v6-mens?variant=55324389933385",
+   "image": "https://cdn.shopify.com/s/files/1/0989/7022/files/mrcel598_nb_02_i.webp?v=1796305082"
   },
   {
    "shoe": "nb-sc-elite",
@@ -502,60 +556,6 @@
    "sizes": [],
    "url": "https://amphibianking.ie/products/new-balance-fuelcell-supercomp-elite-v4-womens?variant=49439388434761",
    "image": "https://cdn.shopify.com/s/files/1/0989/7022/files/NewBalanceFuelCellSupercompElitev4Women_s.png?v=1738688131"
-  },
-  {
-   "shoe": "nb-sc-elite",
-   "shop": "Amphibian King",
-   "model": "SC Elite v5",
-   "name": "New Balance FuelCell SuperComp Elite v5 Women's",
-   "colour": "Urgent Red with White and Black",
-   "gender": "women",
-   "price": 200.0,
-   "was": 280.0,
-   "sizes": [
-    "6",
-    "6.5",
-    "7"
-   ],
-   "url": "https://amphibianking.ie/products/new-balance-fuelcell-supercomp-elite-v4-womens-copy?variant=52732450898249",
-   "image": "https://cdn.shopify.com/s/files/1/0989/7022/files/wrcellr5_nb_02_i.webp?v=1768579980"
-  },
-  {
-   "shoe": "nb-sc-elite",
-   "shop": "Amphibian King",
-   "model": "SC Elite v5",
-   "name": "New Balance FuelCell SuperComp Elite v5 Women's",
-   "colour": "BOYSENBERRY / AFTERGLOW",
-   "gender": "women",
-   "price": 200.0,
-   "was": 280.0,
-   "sizes": [
-    "5.5",
-    "6",
-    "6.5",
-    "7",
-    "7.5",
-    "8"
-   ],
-   "url": "https://amphibianking.ie/products/new-balance-fuelcell-supercomp-elite-v4-womens-copy?variant=53666989539657",
-   "image": "https://cdn.shopify.com/s/files/1/0989/7022/files/wrcel7uh_nb_02_i.webp?v=1795872989"
-  },
-  {
-   "shoe": "nb-sc-elite",
-   "shop": "Amphibian King",
-   "model": "SC Elite v6",
-   "name": "New Balance FuelCell SuperComp Elite v6 Men's",
-   "colour": "FRESH AIR/ALKALINE GREEN",
-   "gender": "men",
-   "price": 280.0,
-   "was": null,
-   "sizes": [
-    "8.5",
-    "9",
-    "9.5"
-   ],
-   "url": "https://amphibianking.ie/products/new-balance-fuelcell-supercomp-elite-v6-mens?variant=55324389933385",
-   "image": "https://cdn.shopify.com/s/files/1/0989/7022/files/mrcel598_nb_02_i.webp?v=1796305082"
   },
   {
    "shoe": "nb-sc-elite",

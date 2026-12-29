@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28T22:45:58+00:00",
+ "checked": "2026-12-29T07:27:20+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -15,6 +15,7 @@
     "6",
     "6.5",
     "7",
+    "9",
     "10.5",
     "11",
     "11.5",
@@ -88,8 +89,8 @@
    "name": "Vaporfly 4 x DISTANCE",
    "colour": "Total Orange/Black/White/Metallic Silver",
    "gender": "men",
-   "price": 269.99,
-   "was": null,
+   "price": 188.99,
+   "was": 269.99,
    "sizes": [
     "6",
     "7.5",
@@ -109,8 +110,8 @@
    "name": "Nike Vaporfly 4",
    "colour": "White/Lemon Venom/Lemon Chiffon/Anthracite",
    "gender": "men",
-   "price": 259.99,
-   "was": null,
+   "price": 181.99,
+   "was": 259.99,
    "sizes": [
     "6",
     "6.5",
@@ -138,8 +139,8 @@
    "name": "Nike Vaporfly 4",
    "colour": "Hyper Pink/Fuchsia Blast/Laser Crimson/Black",
    "gender": "women",
-   "price": 259.99,
-   "was": null,
+   "price": 181.99,
+   "was": 259.99,
    "sizes": [
     "2.5",
     "3",
@@ -167,7 +168,7 @@
    "name": "Nike Vaporfly 4 \"Keely Hodgkinson\"",
    "colour": "Pencil Point/Blue Eclipse/Blur/Black",
    "gender": "women",
-   "price": 215.99,
+   "price": 188.99,
    "was": 269.99,
    "sizes": [
     "3",
@@ -195,13 +196,14 @@
    "name": "Nike Vaporfly 4",
    "colour": "Spruce Aura/Grey Fog/Ice Peach/Dark Obsidian",
    "gender": "men",
-   "price": 259.99,
-   "was": null,
+   "price": 181.99,
+   "was": 259.99,
    "sizes": [
     "6",
     "7",
     "7.5",
     "8",
+    "8.5",
     "9.5",
     "10",
     "10.5",
@@ -218,8 +220,8 @@
    "name": "Nike Vaporfly 4",
    "colour": "Racer Blue/Blue Lightning/Atomic Pink/White",
    "gender": "men",
-   "price": 259.99,
-   "was": null,
+   "price": 181.99,
+   "was": 259.99,
    "sizes": [
     "6",
     "6.5",
@@ -246,8 +248,8 @@
    "name": "Nike Vaporfly 4 SE",
    "colour": "Black/Smoke Grey/Grey Fog/White",
    "gender": "men",
-   "price": 259.99,
-   "was": null,
+   "price": 181.99,
+   "was": 259.99,
    "sizes": [
     "5.5",
     "6",
@@ -305,8 +307,8 @@
    "name": "Nike Vaporfly 4",
    "colour": "Barely Green/Chalk/Hyper Crimson/Purple Dynasty",
    "gender": "women",
-   "price": 259.99,
-   "was": null,
+   "price": 181.99,
+   "was": 259.99,
    "sizes": [
     "3.5",
     "4",
@@ -328,8 +330,8 @@
    "name": "Nike Vaporfly 4",
    "colour": "White/Energy/Vivid Purple/True Berry",
    "gender": "women",
-   "price": 259.99,
-   "was": null,
+   "price": 181.99,
+   "was": 259.99,
    "sizes": [
     "2.5",
     "3",
