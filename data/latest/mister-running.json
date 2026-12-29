@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T07:27:20+00:00",
+ "checked": "2026-12-29T17:25:45+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -183,7 +183,6 @@
    "was": null,
    "sizes": [
     "6.5",
-    "7",
     "7.5",
     "8",
     "8.5",
@@ -324,8 +323,7 @@
     "4.5",
     "5",
     "6",
-    "6.5",
-    "7"
+    "6.5"
    ],
    "url": "https://www.misterrunning.com/en/adidas-adizero-adios-pro-5-womens-running-shoes-off-white-kj7041.html",
    "image": "https://www.misterrunning.com/media/products/2026-media-07/KJ7041_A-600x600.jpg"
@@ -1075,7 +1073,8 @@
    "price": 149.9,
    "was": 300.0,
    "sizes": [
-    "8"
+    "8",
+    "8.5"
    ],
    "url": "https://www.misterrunning.com/en/saucony-endorphin-elite-2-running-shoes-airy-nightsky-s30994-95.html",
    "image": "https://www.misterrunning.com/media/products/2025-media-11/s30994-95_A-600x600.jpg"
