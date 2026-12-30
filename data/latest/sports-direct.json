@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T17:10:14+00:00",
+ "checked": "2026-12-30T23:49:22+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -27,8 +27,7 @@
    "price": 159.0,
    "was": 320.0,
    "sizes": [
-    "7",
-    "8"
+    "7"
    ],
    "url": "https://ie.sportsdirect.com/nike-zoomx-alphafly-3-mens-running-shoes-212282#colcode=21228270",
    "image": "https://cdn.media.amplience.net/i/frasersdev/21228270_o?fmt=auto&w=345&h=345&v=1"
@@ -163,6 +162,21 @@
    ],
    "url": "https://ie.sportsdirect.com/nike-alphafly-3-running-shoes-womens-210008#colcode=21000870",
    "image": "https://cdn.media.amplience.net/i/frasersdev/21000870_o?fmt=auto&w=345&h=345&v=1"
+  },
+  {
+   "shoe": "alphafly",
+   "shop": "Sports Direct",
+   "model": "Alphafly 3",
+   "name": "Alphafly 3 Running Shoes Womens",
+   "colour": "EK Red/Green",
+   "gender": "women",
+   "price": 98.0,
+   "was": 320.0,
+   "sizes": [
+    "6"
+   ],
+   "url": "https://ie.sportsdirect.com/nike-alphafly-3-running-shoes-womens-210008#colcode=21000869",
+   "image": "https://cdn.media.amplience.net/i/frasersdev/21000869_o?fmt=auto&w=345&h=345&v=1"
   },
   {
    "shoe": "alphafly",
@@ -544,6 +558,21 @@
    "shoe": "vaporfly",
    "shop": "Sports Direct",
    "model": "Vaporfly 4",
+   "name": "Vaporfly 4 Road Running Shoes Womens",
+   "colour": "White/Black",
+   "gender": "women",
+   "price": 78.0,
+   "was": 260.0,
+   "sizes": [
+    "5"
+   ],
+   "url": "https://ie.sportsdirect.com/nike-vaporfly-4-road-running-shoes-womens-212819#colcode=21281927",
+   "image": "https://cdn.media.amplience.net/i/frasersdev/21281927_o?fmt=auto&w=345&h=345&v=1"
+  },
+  {
+   "shoe": "vaporfly",
+   "shop": "Sports Direct",
+   "model": "Vaporfly 4",
    "name": "Men's Vaporfly 4 Fast Neutral Road Running Shoes",
    "colour": "Citron Pulse",
    "gender": "men",
@@ -698,7 +727,7 @@
    "price": 135.0,
    "was": 270.0,
    "sizes": [
-    "8.5"
+    "7"
    ],
    "url": "https://ie.sportsdirect.com/nike-mens-vaporfly-4-fast-neutral-road-running-shoes-212815#colcode=21281599",
    "image": "https://cdn.media.amplience.net/i/frasersdev/21281599_o?fmt=auto&w=345&h=345&v=1"
@@ -803,7 +832,6 @@
    "was": 260.0,
    "sizes": [
     "7",
-    "10",
     "12"
    ],
    "url": "https://ie.sportsdirect.com/nike-mens-vaporfly-4-fast-neutral-road-running-shoes-212815#colcode=21281503",
@@ -1365,6 +1393,7 @@
     "7",
     "8",
     "8.5",
+    "9.5",
     "10",
     "11",
     "12"
