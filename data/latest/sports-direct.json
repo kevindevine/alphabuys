@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T06:53:15+00:00",
+ "checked": "2026-12-30T17:10:14+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -693,6 +693,21 @@
    "shop": "Sports Direct",
    "model": "Vaporfly 4",
    "name": "Men's Vaporfly 4 Fast Neutral Road Running Shoes",
+   "colour": "EK Red/Green",
+   "gender": "men",
+   "price": 135.0,
+   "was": 270.0,
+   "sizes": [
+    "8.5"
+   ],
+   "url": "https://ie.sportsdirect.com/nike-mens-vaporfly-4-fast-neutral-road-running-shoes-212815#colcode=21281599",
+   "image": "https://cdn.media.amplience.net/i/frasersdev/21281599_o?fmt=auto&w=345&h=345&v=1"
+  },
+  {
+   "shoe": "vaporfly",
+   "shop": "Sports Direct",
+   "model": "Vaporfly 4",
+   "name": "Men's Vaporfly 4 Fast Neutral Road Running Shoes",
    "colour": "Sea Glass",
    "gender": "men",
    "price": 210.0,
@@ -788,7 +803,6 @@
    "was": 260.0,
    "sizes": [
     "7",
-    "9",
     "10",
     "12"
    ],
