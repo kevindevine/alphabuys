@@ -1,26 +1,6 @@
 {
- "checked": "2026-12-29T23:47:32+00:00",
+ "checked": "2026-12-30T06:53:15+00:00",
  "offers": [
-  {
-   "shoe": "alphafly",
-   "shop": "Mister Running",
-   "model": "Alphafly 3",
-   "name": "Nike Alphafly Next% 3",
-   "colour": "Laser Orange/Indigo Burst/Citron Pulse",
-   "gender": "women",
-   "price": 154.9,
-   "was": 309.99,
-   "sizes": [
-    "4",
-    "4.5",
-    "5",
-    "5.5",
-    "6",
-    "6.5"
-   ],
-   "url": "https://www.misterrunning.com/en/nike-alphafly-next-3-womens-running-shoes-laser-orange-fd8315-800.html",
-   "image": "https://www.misterrunning.com/media/products/2026-media-02/nike-alphafly-next-3-scarpe-running-donna-laser-orange-fd8315-800-A-600x600.jpg"
-  },
   {
    "shoe": "alphafly",
    "shop": "Mister Running",
@@ -43,6 +23,26 @@
    ],
    "url": "https://www.misterrunning.com/en/nike-alphafly-4-womens-running-shoes-hyper-pink-black-im5547-600.html",
    "image": "https://www.misterrunning.com/media/products/2026-media-10/IM5547-600_A-600x600.jpg"
+  },
+  {
+   "shoe": "alphafly",
+   "shop": "Mister Running",
+   "model": "Alphafly 3",
+   "name": "Nike Alphafly Next% 3",
+   "colour": "Laser Orange/Indigo Burst/Citron Pulse",
+   "gender": "women",
+   "price": 154.9,
+   "was": 309.99,
+   "sizes": [
+    "4",
+    "4.5",
+    "5",
+    "5.5",
+    "6",
+    "6.5"
+   ],
+   "url": "https://www.misterrunning.com/en/nike-alphafly-next-3-womens-running-shoes-laser-orange-fd8315-800.html",
+   "image": "https://www.misterrunning.com/media/products/2026-media-02/nike-alphafly-next-3-scarpe-running-donna-laser-orange-fd8315-800-A-600x600.jpg"
   },
   {
    "shoe": "alphafly",
