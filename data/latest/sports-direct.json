@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T17:23:09+00:00",
+ "checked": "2026-12-31T23:45:28+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -11,7 +11,6 @@
    "price": 155.0,
    "was": 310.0,
    "sizes": [
-    "5",
     "6"
    ],
    "url": "https://ie.sportsdirect.com/nike-alphafly-3-running-shoes-womens-210008#colcode=21000806",
@@ -38,6 +37,27 @@
    ],
    "url": "https://ie.sportsdirect.com/nike-zoomx-alphafly-3-mens-running-shoes-212282#colcode=21228225",
    "image": "https://cdn.media.amplience.net/i/frasersdev/21228225_o?fmt=auto&w=345&h=345&v=1"
+  },
+  {
+   "shoe": "alphafly",
+   "shop": "Sports Direct",
+   "model": "Alphafly 3",
+   "name": "Alphafly 3 Running Shoes Womens",
+   "colour": "Laser Orange",
+   "gender": "women",
+   "price": 225.0,
+   "was": 310.0,
+   "sizes": [
+    "4",
+    "5",
+    "5.5",
+    "6",
+    "6.5",
+    "7",
+    "8"
+   ],
+   "url": "https://ie.sportsdirect.com/nike-alphafly-3-running-shoes-womens-210008#colcode=21000812",
+   "image": "https://cdn.media.amplience.net/i/frasersdev/21000812_o?fmt=auto&w=345&h=345&v=1"
   },
   {
    "shoe": "alphafly",
@@ -168,27 +188,6 @@
    ],
    "url": "https://ie.sportsdirect.com/nike-alphafly-3-running-shoes-womens-210008#colcode=21000824",
    "image": "https://cdn.media.amplience.net/i/frasersdev/21000824_o?fmt=auto&w=345&h=345&v=1"
-  },
-  {
-   "shoe": "alphafly",
-   "shop": "Sports Direct",
-   "model": "Alphafly 3",
-   "name": "Alphafly 3 Running Shoes Womens",
-   "colour": "Laser Orange",
-   "gender": "women",
-   "price": 225.0,
-   "was": 310.0,
-   "sizes": [
-    "4",
-    "5",
-    "5.5",
-    "6",
-    "6.5",
-    "7",
-    "8"
-   ],
-   "url": "https://ie.sportsdirect.com/nike-alphafly-3-running-shoes-womens-210008#colcode=21000812",
-   "image": "https://cdn.media.amplience.net/i/frasersdev/21000812_o?fmt=auto&w=345&h=345&v=1"
   },
   {
    "shoe": "alphafly",
