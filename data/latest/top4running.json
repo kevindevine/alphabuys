@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T19:15:04+00:00",
+ "checked": "2026-12-31T07:15:24+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -139,6 +139,21 @@
    ],
    "url": "https://top4running.ie/p/nike-w-air-zoom-alphafly-next-3-running-shoe-women-fd8315-500",
    "image": "https://i1.t4s.cz/products/fd8315-500/nike-alphafly-3-1081551-fd8315-5003.png"
+  },
+  {
+   "shoe": "alphafly",
+   "shop": "Top4Running",
+   "model": "Alphafly 3",
+   "name": "Nike Alphafly 3",
+   "colour": "yellow",
+   "gender": "men",
+   "price": 221.3,
+   "was": null,
+   "sizes": [
+    "8.5"
+   ],
+   "url": "https://top4running.ie/p/nike-alphafly-3-running-shoe-fd8311-800",
+   "image": "https://i1.t4s.cz/products/fd8311-800/nike-alphafly-3-1063105-fd8311-8003.png"
   },
   {
    "shoe": "alphafly",
@@ -366,51 +381,6 @@
   {
    "shoe": "adios-pro",
    "shop": "Top4Running",
-   "model": "Adios Pro 4",
-   "name": "adidas Adizero Adios Pro 4",
-   "colour": "white",
-   "gender": "men",
-   "price": 188.3,
-   "was": null,
-   "sizes": [
-    "8.5"
-   ],
-   "url": "https://top4running.ie/p/adidas-adizero-adios-pro-4-running-shoe-jp6624",
-   "image": "https://i1.t4s.cz/products/jp6624/adidas-adizero-adios-pro-4-1073762-jp66241.png"
-  },
-  {
-   "shoe": "adios-pro",
-   "shop": "Top4Running",
-   "model": "Adios Pro 4",
-   "name": "adidas Adizero Adios Pro 4",
-   "colour": "blue",
-   "gender": "men",
-   "price": 187.7,
-   "was": null,
-   "sizes": [
-    "9.5"
-   ],
-   "url": "https://top4running.ie/p/adidas-adizero-adios-pro-4-running-shoe-jp6622",
-   "image": "https://i1.t4s.cz/products/jp6622/adidas-adizero-adios-pro-4-1071207-jp66221.png"
-  },
-  {
-   "shoe": "adios-pro",
-   "shop": "Top4Running",
-   "model": "Adios Pro 4",
-   "name": "adidas Adizero Adios Pro 4",
-   "colour": "white",
-   "gender": "men",
-   "price": 169.5,
-   "was": null,
-   "sizes": [
-    "11.5"
-   ],
-   "url": "https://top4running.ie/p/adidas-adizero-adios-pro-4-running-shoe-kz9020",
-   "image": "https://i1.t4s.cz/products/kz9020/adidas-adizero-adios-pro-4-1115509-kz90203.png"
-  },
-  {
-   "shoe": "adios-pro",
-   "shop": "Top4Running",
    "model": "Adios Pro 5",
    "name": "adidas Adizero Adios Pro 5",
    "colour": "pink",
@@ -431,6 +401,51 @@
    ],
    "url": "https://top4running.ie/p/adidas-adizero-adios-pro-5-running-shoe-women-lc1621",
    "image": "https://i1.t4s.cz/products/lc1621/adidas-adizero-adios-pro-5-running-shoe-women-1266383-lc16211.png"
+  },
+  {
+   "shoe": "adios-pro",
+   "shop": "Top4Running",
+   "model": "Adios Pro 4",
+   "name": "adidas Adizero Adios Pro 4",
+   "colour": "blue",
+   "gender": "men",
+   "price": 183.9,
+   "was": null,
+   "sizes": [
+    "9.5"
+   ],
+   "url": "https://top4running.ie/p/adidas-adizero-adios-pro-4-running-shoe-jp6622",
+   "image": "https://i1.t4s.cz/products/jp6622/adidas-adizero-adios-pro-4-1071207-jp66221.png"
+  },
+  {
+   "shoe": "adios-pro",
+   "shop": "Top4Running",
+   "model": "Adios Pro 4",
+   "name": "adidas Adizero Adios Pro 4",
+   "colour": "white",
+   "gender": "men",
+   "price": 184.5,
+   "was": null,
+   "sizes": [
+    "8.5"
+   ],
+   "url": "https://top4running.ie/p/adidas-adizero-adios-pro-4-running-shoe-jp6624",
+   "image": "https://i1.t4s.cz/products/jp6624/adidas-adizero-adios-pro-4-1073762-jp66241.png"
+  },
+  {
+   "shoe": "adios-pro",
+   "shop": "Top4Running",
+   "model": "Adios Pro 4",
+   "name": "adidas Adizero Adios Pro 4",
+   "colour": "white",
+   "gender": "men",
+   "price": 169.5,
+   "was": null,
+   "sizes": [
+    "11.5"
+   ],
+   "url": "https://top4running.ie/p/adidas-adizero-adios-pro-4-running-shoe-kz9020",
+   "image": "https://i1.t4s.cz/products/kz9020/adidas-adizero-adios-pro-4-1115509-kz90203.png"
   },
   {
    "shoe": "adios-pro",
@@ -514,22 +529,6 @@
    "shop": "Top4Running",
    "model": "Adios Pro 4",
    "name": "adidas Adizero Adios Pro 4",
-   "colour": "white",
-   "gender": "women",
-   "price": 160.5,
-   "was": null,
-   "sizes": [
-    "4.5",
-    "5.5"
-   ],
-   "url": "https://top4running.ie/p/adidas-adizero-adios-pro-4-running-shoe-women-kh7344",
-   "image": "https://i1.t4s.cz/products/kh7344/adidas-adizero-adios-pro-4-running-shoe-women-1139233-kh73441.png"
-  },
-  {
-   "shoe": "adios-pro",
-   "shop": "Top4Running",
-   "model": "Adios Pro 4",
-   "name": "adidas Adizero Adios Pro 4",
    "colour": "blue",
    "gender": "women",
    "price": 180.0,
@@ -541,6 +540,22 @@
    ],
    "url": "https://top4running.ie/p/adidas-adizero-adios-pro-4-running-shoe-women-js2580",
    "image": "https://i1.t4s.cz/products/js2580/adidas-adizero-adios-pro-4-1054714-js25801.png"
+  },
+  {
+   "shoe": "adios-pro",
+   "shop": "Top4Running",
+   "model": "Adios Pro 4",
+   "name": "adidas Adizero Adios Pro 4",
+   "colour": "white",
+   "gender": "women",
+   "price": 160.5,
+   "was": null,
+   "sizes": [
+    "4.5",
+    "5.5"
+   ],
+   "url": "https://top4running.ie/p/adidas-adizero-adios-pro-4-running-shoe-women-kh7344",
+   "image": "https://i1.t4s.cz/products/kh7344/adidas-adizero-adios-pro-4-running-shoe-women-1139233-kh73441.png"
   },
   {
    "shoe": "adios-pro",
@@ -561,19 +576,6 @@
    ],
    "url": "https://top4running.ie/p/adidas-adizero-adios-pro-5-w-kj7042",
    "image": "https://i1.t4s.cz/products/kj7042/adidas-adizero-adios-pro-5-w-1194263-kj70421.png"
-  },
-  {
-   "shoe": "adios-pro",
-   "shop": "Top4Running",
-   "model": "Adios Pro 4",
-   "name": "adidas Adizero Adios Pro 4",
-   "colour": "yellow",
-   "gender": "women",
-   "price": 250.0,
-   "was": null,
-   "sizes": [],
-   "url": "https://top4running.ie/p/adidas-adizero-adios-pro-4-running-shoe-women-ki3467",
-   "image": "https://i1.t4s.cz/products/ki3467/adidas-adizero-adios-pro-4-1089101-ki34671.png"
   },
   {
    "shoe": "adios-pro",
@@ -619,7 +621,8 @@
    "price": 200.0,
    "was": null,
    "sizes": [
-    "9"
+    "9",
+    "10.5"
    ],
    "url": "https://top4running.ie/p/adidas-adizero-adios-pro-4-m-jr7410",
    "image": "https://i1.t4s.cz/products/jr7410/adidas-adizero-adios-pro-4-1094071-jr74101.png"
@@ -717,7 +720,7 @@
    "name": "ASICS Metaspeed Sky Tokyo",
    "colour": "blue",
    "gender": "men",
-   "price": 217.0,
+   "price": 216.0,
    "was": null,
    "sizes": [
     "3.5",
@@ -990,23 +993,6 @@
    "shop": "Top4Running",
    "model": "Deviate Nitro Elite 4",
    "name": "Puma Deviate Nitro Elite 4",
-   "colour": "white",
-   "gender": "men",
-   "price": 199.2,
-   "was": null,
-   "sizes": [
-    "8",
-    "10",
-    "10.5"
-   ],
-   "url": "https://top4running.ie/p/puma-deviate-nitro-elite-white-chambray-312127-09",
-   "image": "https://i1.t4s.cz/products/312127-09/puma-deviate-nitro-elite-4-1102614-312127-091.png"
-  },
-  {
-   "shoe": "puma-elite",
-   "shop": "Top4Running",
-   "model": "Deviate Nitro Elite 4",
-   "name": "Puma Deviate Nitro Elite 4",
    "colour": "red",
    "gender": "men",
    "price": 179.3,
@@ -1043,6 +1029,23 @@
    ],
    "url": "https://top4running.ie/p/puma-deviate-nitro-elite-alpine-snow-bla-315048-01",
    "image": "https://i1.t4s.cz/products/315048-01/puma-deviate-nitro-elite-alpine-snow-bla-1282139-315048-011.png"
+  },
+  {
+   "shoe": "puma-elite",
+   "shop": "Top4Running",
+   "model": "Deviate Nitro Elite 4",
+   "name": "Puma Deviate Nitro Elite 4",
+   "colour": "white",
+   "gender": "men",
+   "price": 199.2,
+   "was": null,
+   "sizes": [
+    "8",
+    "10",
+    "10.5"
+   ],
+   "url": "https://top4running.ie/p/puma-deviate-nitro-elite-white-chambray-312127-09",
+   "image": "https://i1.t4s.cz/products/312127-09/puma-deviate-nitro-elite-4-1102614-312127-091.png"
   },
   {
    "shoe": "puma-elite",
@@ -1357,6 +1360,25 @@
    "shop": "Top4Running",
    "model": "Fast-R Nitro Elite 3",
    "name": "Puma Fast-R Nitro Elite 3",
+   "colour": "yellow",
+   "gender": "women",
+   "price": 239.2,
+   "was": null,
+   "sizes": [
+    "5.5",
+    "6",
+    "6.5",
+    "7",
+    "8"
+   ],
+   "url": "https://top4running.ie/p/puma-fast-r-nitro-elite-3-wns-312061-13",
+   "image": "https://i1.t4s.cz/products/312061-13/puma-fast-r-nitro-elite-3-wns-1217619-312061-131.png"
+  },
+  {
+   "shoe": "puma-elite",
+   "shop": "Top4Running",
+   "model": "Fast-R Nitro Elite 3",
+   "name": "Puma Fast-R Nitro Elite 3",
    "colour": "",
    "gender": "men",
    "price": 299.0,
@@ -1421,24 +1443,6 @@
    "model": "Fast-R Nitro Elite 3",
    "name": "Puma Fast-R Nitro Elite 3",
    "colour": "yellow",
-   "gender": "women",
-   "price": 239.2,
-   "was": null,
-   "sizes": [
-    "5.5",
-    "6",
-    "6.5",
-    "8"
-   ],
-   "url": "https://top4running.ie/p/puma-fast-r-nitro-elite-3-wns-312061-13",
-   "image": "https://i1.t4s.cz/products/312061-13/puma-fast-r-nitro-elite-3-wns-1217619-312061-131.png"
-  },
-  {
-   "shoe": "puma-elite",
-   "shop": "Top4Running",
-   "model": "Fast-R Nitro Elite 3",
-   "name": "Puma Fast-R Nitro Elite 3",
-   "colour": "yellow",
    "gender": "men",
    "price": 299.0,
    "was": null,
@@ -1456,6 +1460,23 @@
    ],
    "url": "https://top4running.ie/p/puma-fast-r-nitro-elite-3-312060-15",
    "image": "https://i1.t4s.cz/products/312060-15/puma-fast-r-nitro-elite-3-1238067-312060-151.png"
+  },
+  {
+   "shoe": "puma-elite",
+   "shop": "Top4Running",
+   "model": "Fast-R Nitro Elite 3",
+   "name": "Puma Fast-R Nitro Elite 3",
+   "colour": "yellow",
+   "gender": "men",
+   "price": 216.0,
+   "was": null,
+   "sizes": [
+    "6",
+    "6.5",
+    "7"
+   ],
+   "url": "https://top4running.ie/p/puma-fast-r-nitro-elite-3-running-shoe-312060-07",
+   "image": "https://i1.t4s.cz/products/312060-07/puma-fast-r-nitro-elite-3-1059563-312060-071.png"
   },
   {
    "shoe": "puma-elite",
@@ -1494,23 +1515,6 @@
    ],
    "url": "https://top4running.ie/p/puma-fast-r-nitro-elite-3-running-shoe-women-313695-01",
    "image": "https://i1.t4s.cz/products/313695-01/puma-fast-r-nitro-elite-3-running-shoe-women-1252873-313695-011.png"
-  },
-  {
-   "shoe": "puma-elite",
-   "shop": "Top4Running",
-   "model": "Fast-R Nitro Elite 3",
-   "name": "Puma Fast-R Nitro Elite 3",
-   "colour": "yellow",
-   "gender": "men",
-   "price": 216.0,
-   "was": null,
-   "sizes": [
-    "6",
-    "6.5",
-    "7"
-   ],
-   "url": "https://top4running.ie/p/puma-fast-r-nitro-elite-3-running-shoe-312060-07",
-   "image": "https://i1.t4s.cz/products/312060-07/puma-fast-r-nitro-elite-3-1059563-312060-071.png"
   },
   {
    "shoe": "puma-elite",
@@ -2060,28 +2064,6 @@
    "shop": "Top4Running",
    "model": "Endorphin Pro 5",
    "name": "Saucony Endorphin Pro 5",
-   "colour": "red",
-   "gender": "women",
-   "price": 175.5,
-   "was": null,
-   "sizes": [
-    "3.5",
-    "4",
-    "4.5",
-    "5",
-    "5.5",
-    "6",
-    "8",
-    "8.5"
-   ],
-   "url": "https://top4running.ie/p/saucony-endorphin-pro-5-s11064-123",
-   "image": "https://i1.t4s.cz/products/s11064-123/saucony-endorphin-pro-5-1080539-s11064-1231.png"
-  },
-  {
-   "shoe": "saucony-endorphin",
-   "shop": "Top4Running",
-   "model": "Endorphin Pro 5",
-   "name": "Saucony Endorphin Pro 5",
    "colour": "black",
    "gender": "women",
    "price": 216.0,
@@ -2144,6 +2126,28 @@
    ],
    "url": "https://top4running.ie/p/saucony-endorphin-pro-5-s101308-1006",
    "image": "https://i1.t4s.cz/products/s101308-1006/saucony-endorphin-pro-5-1138305-s101308-10061.png"
+  },
+  {
+   "shoe": "saucony-endorphin",
+   "shop": "Top4Running",
+   "model": "Endorphin Pro 5",
+   "name": "Saucony Endorphin Pro 5",
+   "colour": "red",
+   "gender": "women",
+   "price": 175.5,
+   "was": null,
+   "sizes": [
+    "3.5",
+    "4",
+    "4.5",
+    "5",
+    "5.5",
+    "6",
+    "8",
+    "8.5"
+   ],
+   "url": "https://top4running.ie/p/saucony-endorphin-pro-5-s11064-123",
+   "image": "https://i1.t4s.cz/products/s11064-123/saucony-endorphin-pro-5-1080539-s11064-1231.png"
   },
   {
    "shoe": "saucony-endorphin",
@@ -2303,7 +2307,7 @@
    "name": "New Balance SuperComp Elite v6",
    "colour": "yellow",
    "gender": "women",
-   "price": 238.0,
+   "price": 233.2,
    "was": null,
    "sizes": [
     "4",
@@ -2525,7 +2529,7 @@
    "name": "Hoka Rocket X 3",
    "colour": "yellow",
    "gender": "men",
-   "price": 165.0,
+   "price": 162.5,
    "was": null,
    "sizes": [
     "7.5",
@@ -2627,7 +2631,7 @@
    "name": "shoes On Running Cloudboom Strike 2",
    "colour": "white",
    "gender": "men",
-   "price": 193.0,
+   "price": 189.1,
    "was": null,
    "sizes": [
     "11.5"
@@ -2663,9 +2667,25 @@
    "shop": "Top4Running",
    "model": "Cloudboom Strike 2",
    "name": "shoes On Running Cloudboom Strike 2",
+   "colour": "white",
+   "gender": "men",
+   "price": 207.6,
+   "was": null,
+   "sizes": [
+    "4.5",
+    "11.5"
+   ],
+   "url": "https://top4running.ie/p/on-running-cloudboom-strike-2-3ug30052929",
+   "image": "https://i1.t4s.cz/products/3ug30052929/on-running-cloudboom-strike-2-1148862-3ug300529291.png"
+  },
+  {
+   "shoe": "on-cloudboom",
+   "shop": "Top4Running",
+   "model": "Cloudboom Strike 2",
+   "name": "shoes On Running Cloudboom Strike 2",
    "colour": "green",
    "gender": "men",
-   "price": 200.9,
+   "price": 200.0,
    "was": null,
    "sizes": [
     "8.5",
@@ -2677,22 +2697,6 @@
    ],
    "url": "https://top4running.ie/p/on-running-cloudboom-strike-2-3ug30056137",
    "image": "https://i1.t4s.cz/products/3ug30056137/on-running-cloudboom-strike-2-1148855-3ug300561371.png"
-  },
-  {
-   "shoe": "on-cloudboom",
-   "shop": "Top4Running",
-   "model": "Cloudboom Strike 2",
-   "name": "shoes On Running Cloudboom Strike 2",
-   "colour": "white",
-   "gender": "men",
-   "price": 207.6,
-   "was": null,
-   "sizes": [
-    "4.5",
-    "11.5"
-   ],
-   "url": "https://top4running.ie/p/on-running-cloudboom-strike-2-3ug30052929",
-   "image": "https://i1.t4s.cz/products/3ug30052929/on-running-cloudboom-strike-2-1148862-3ug300529291.png"
   },
   {
    "shoe": "on-cloudboom",
