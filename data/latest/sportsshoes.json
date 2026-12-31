@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T06:55:09+00:00",
+ "checked": "2026-12-31T17:23:09+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -135,7 +135,8 @@
    "sizes": [
     "6",
     "6.5",
-    "7"
+    "7",
+    "7.5"
    ],
    "url": "https://www.sportsshoes.com/product/nik25070/nike-air-zoom-alphafly-next%25-3-women's-running-shoes",
    "image": "https://cdn.sportsshoes.com/product/N/NIK25070/NIK25070_800_1.jpg"
@@ -292,6 +293,31 @@
    ],
    "url": "https://www.sportsshoes.com/product/nik23777/nike-air-zoom-alphafly-next%25-3-women's-running-shoes",
    "image": "https://cdn.sportsshoes.com/product/N/NIK23777/NIK23777_800_1.jpg"
+  },
+  {
+   "shoe": "adios-pro",
+   "shop": "SportsShoes",
+   "model": "Adios Pro 5",
+   "name": "Adizero Adios Pro 5",
+   "colour": "Warm Vanilla / Anodized Silver Leaf / Olive Four",
+   "gender": "women",
+   "price": 272.79,
+   "was": null,
+   "sizes": [
+    "4",
+    "4.5",
+    "5",
+    "5.5",
+    "6",
+    "6.5",
+    "7",
+    "7.5",
+    "8",
+    "8.5",
+    "9"
+   ],
+   "url": "https://www.sportsshoes.com/product/adi19985/adidas-adizero-adios-pro-5-women's-running-shoes---ss27",
+   "image": "https://cdn.sportsshoes.com/product/A/ADI19985/ADI19985_800_1.jpg"
   },
   {
    "shoe": "adios-pro",
@@ -509,7 +535,6 @@
    "was": null,
    "sizes": [
     "5",
-    "7.5",
     "8"
    ],
    "url": "https://www.sportsshoes.com/product/adi19453/adidas-adizero-adios-pro-5-women's-running-shoes---ss27",
@@ -1340,8 +1365,7 @@
     "3.5",
     "5",
     "5.5",
-    "6",
-    "6.5"
+    "6"
    ],
    "url": "https://www.sportsshoes.com/product/adi17810/adidas-adizero-adios-pro-4-women's-running-shoes",
    "image": "https://cdn.sportsshoes.com/product/A/ADI17810/ADI17810_800_1.jpg"
@@ -1548,6 +1572,21 @@
   {
    "shoe": "metaspeed",
    "shop": "SportsShoes",
+   "model": "Metaspeed Sky Paris",
+   "name": "Metaspeed Sky Paris",
+   "colour": "Safety Yellow/ Black",
+   "gender": "men",
+   "price": 180.99,
+   "was": 249.99,
+   "sizes": [
+    "3"
+   ],
+   "url": "https://www.sportsshoes.com/product/asi14881/asics-metaspeed-sky-paris-running-shoes",
+   "image": "https://cdn.sportsshoes.com/product/A/ASI14881/ASI14881_800_1.jpg"
+  },
+  {
+   "shoe": "metaspeed",
+   "shop": "SportsShoes",
    "model": "Metaspeed Edge Paris",
    "name": "Metaspeed Edge Paris",
    "colour": "Safety Yellow/ Black",
@@ -1560,21 +1599,6 @@
    ],
    "url": "https://www.sportsshoes.com/product/asi14882/asics-metaspeed-edge-paris-running-shoes",
    "image": "https://cdn.sportsshoes.com/product/A/ASI14882/ASI14882_800_8.jpg"
-  },
-  {
-   "shoe": "metaspeed",
-   "shop": "SportsShoes",
-   "model": "Metaspeed Sky Paris",
-   "name": "Metaspeed Sky Paris",
-   "colour": "Safety Yellow/ Black",
-   "gender": "men",
-   "price": 180.99,
-   "was": 249.99,
-   "sizes": [
-    "3"
-   ],
-   "url": "https://www.sportsshoes.com/product/asi14881/asics-metaspeed-sky-paris-running-shoes",
-   "image": "https://cdn.sportsshoes.com/product/A/ASI14881/ASI14881_800_1.jpg"
   },
   {
    "shoe": "vaporfly",
@@ -1777,6 +1801,7 @@
    "price": 139.99,
    "was": 259.99,
    "sizes": [
+    "6",
     "12"
    ],
    "url": "https://www.sportsshoes.com/product/nik24920/nike-zoomx-vaporfly-next%25-4-men's-running-shoes",
@@ -2285,25 +2310,11 @@
    "was": 285.19,
    "sizes": [
     "6.5",
-    "7"
+    "7",
+    "8.5"
    ],
    "url": "https://www.sportsshoes.com/product/pum3287/puma-fast-r-nitro-elite-men's-running-shoes",
    "image": "https://cdn.sportsshoes.com/product/P/PUM3287/PUM3287_800_1.jpg"
-  },
-  {
-   "shoe": "puma-elite",
-   "shop": "SportsShoes",
-   "model": "Fast-R Nitro Elite 1",
-   "name": "Fast-R Nitro Elite",
-   "colour": "Fireglow",
-   "gender": "men",
-   "price": 148.59,
-   "was": 285.19,
-   "sizes": [
-    "6.5"
-   ],
-   "url": "https://www.sportsshoes.com/product/pum3301/puma-fast-r-nitro-elite-men's-running-shoes",
-   "image": "https://cdn.sportsshoes.com/product/P/PUM3301/PUM3301_800_1.jpg"
   },
   {
    "shoe": "puma-elite",
@@ -2419,7 +2430,6 @@
    "price": 223.99,
    "was": 319.99,
    "sizes": [
-    "10",
     "11.5",
     "12"
    ],
@@ -3673,6 +3683,26 @@
    "model": "SC Elite v5",
    "name": "FuelCell SuperComp Elite v5",
    "colour": "Dover Street Market",
+   "gender": "men",
+   "price": 185.99,
+   "was": 309.99,
+   "sizes": [
+    "6.5",
+    "7",
+    "9.5",
+    "10.5",
+    "11",
+    "11.5"
+   ],
+   "url": "https://www.sportsshoes.com/product/new696956/new-balance-fuelcell-supercomp-elite-v5-men's-running-shoes",
+   "image": "https://cdn.sportsshoes.com/product/N/NEW696956/NEW696956_800_1.jpg"
+  },
+  {
+   "shoe": "nb-sc-elite",
+   "shop": "SportsShoes",
+   "model": "SC Elite v5",
+   "name": "FuelCell SuperComp Elite v5",
+   "colour": "Dover Street Market",
    "gender": "women",
    "price": 185.99,
    "was": 309.99,
@@ -3688,26 +3718,6 @@
    ],
    "url": "https://www.sportsshoes.com/product/new696973/new-balance-fuelcell-supercomp-elite-v5-women's-running-shoes",
    "image": "https://cdn.sportsshoes.com/product/N/NEW696973/NEW696973_800_1.jpg"
-  },
-  {
-   "shoe": "nb-sc-elite",
-   "shop": "SportsShoes",
-   "model": "SC Elite v5",
-   "name": "FuelCell SuperComp Elite v5",
-   "colour": "Dover Street Market",
-   "gender": "men",
-   "price": 185.99,
-   "was": 309.99,
-   "sizes": [
-    "6.5",
-    "7",
-    "9.5",
-    "10.5",
-    "11",
-    "11.5"
-   ],
-   "url": "https://www.sportsshoes.com/product/new696956/new-balance-fuelcell-supercomp-elite-v5-men's-running-shoes",
-   "image": "https://cdn.sportsshoes.com/product/N/NEW696956/NEW696956_800_1.jpg"
   },
   {
    "shoe": "nb-sc-elite",
@@ -3863,31 +3873,6 @@
    "shop": "SportsShoes",
    "model": "SC Elite v6",
    "name": "SuperComp Elite v6",
-   "colour": "GREY MATTER with NEO FLAME",
-   "gender": "women",
-   "price": 285.19,
-   "was": null,
-   "sizes": [
-    "4",
-    "4.5",
-    "5",
-    "5.5",
-    "6",
-    "6.5",
-    "7",
-    "7.5",
-    "8",
-    "8.5",
-    "9"
-   ],
-   "url": "https://www.sportsshoes.com/product/new696794/new-balance-supercomp-elite-v6-women's-running-shoes---ss27",
-   "image": "https://cdn.sportsshoes.com/product/N/NEW696794/NEW696794_800_1.jpg"
-  },
-  {
-   "shoe": "nb-sc-elite",
-   "shop": "SportsShoes",
-   "model": "SC Elite v6",
-   "name": "SuperComp Elite v6",
    "colour": "Orange",
    "gender": "women",
    "price": 285.19,
@@ -3912,6 +3897,31 @@
    "shoe": "nb-sc-elite",
    "shop": "SportsShoes",
    "model": "SC Elite v6",
+   "name": "SuperComp Elite v6",
+   "colour": "GREY MATTER with NEO FLAME",
+   "gender": "women",
+   "price": 285.19,
+   "was": null,
+   "sizes": [
+    "4",
+    "4.5",
+    "5",
+    "5.5",
+    "6",
+    "6.5",
+    "7",
+    "7.5",
+    "8",
+    "8.5",
+    "9"
+   ],
+   "url": "https://www.sportsshoes.com/product/new696794/new-balance-supercomp-elite-v6-women's-running-shoes---ss27",
+   "image": "https://cdn.sportsshoes.com/product/N/NEW696794/NEW696794_800_1.jpg"
+  },
+  {
+   "shoe": "nb-sc-elite",
+   "shop": "SportsShoes",
+   "model": "SC Elite v6",
    "name": "TCS NYC Marathon SuperComp Elite v6",
    "colour": "Satsuma Orange / Streamsong",
    "gender": "men",
@@ -3920,7 +3930,6 @@
    "sizes": [
     "7",
     "7.5",
-    "9",
     "10",
     "10.5",
     "12.5"
@@ -4013,6 +4022,29 @@
    "price": 279.99,
    "was": null,
    "sizes": [
+    "7.5",
+    "8",
+    "8.5",
+    "9",
+    "9.5",
+    "11",
+    "11.5",
+    "12",
+    "13.5"
+   ],
+   "url": "https://www.sportsshoes.com/product/new696740/new-balance-supercomp-elite-v6-men's-running-shoes-(2e-width)---ss27",
+   "image": "https://cdn.sportsshoes.com/product/N/NEW696740/NEW696740_800_1.jpg"
+  },
+  {
+   "shoe": "nb-sc-elite",
+   "shop": "SportsShoes",
+   "model": "SC Elite v6",
+   "name": "SuperComp Elite v6",
+   "colour": "Fresh Air with Alkaline Green",
+   "gender": "men",
+   "price": 279.99,
+   "was": null,
+   "sizes": [
     "7",
     "7.5",
     "8",
@@ -4081,29 +4113,6 @@
    ],
    "url": "https://www.sportsshoes.com/product/new696806/new-balance-supercomp-elite-v6-women's-running-shoes---ss27",
    "image": "https://cdn.sportsshoes.com/product/N/NEW696806/NEW696806_800_1.jpg"
-  },
-  {
-   "shoe": "nb-sc-elite",
-   "shop": "SportsShoes",
-   "model": "SC Elite v6",
-   "name": "SuperComp Elite v6",
-   "colour": "Fresh Air with Alkaline Green",
-   "gender": "men",
-   "price": 279.99,
-   "was": null,
-   "sizes": [
-    "7.5",
-    "8",
-    "8.5",
-    "9",
-    "9.5",
-    "11",
-    "11.5",
-    "12",
-    "13.5"
-   ],
-   "url": "https://www.sportsshoes.com/product/new696740/new-balance-supercomp-elite-v6-men's-running-shoes-(2e-width)---ss27",
-   "image": "https://cdn.sportsshoes.com/product/N/NEW696740/NEW696740_800_1.jpg"
   },
   {
    "shoe": "nb-sc-elite",
@@ -4193,6 +4202,7 @@
     "4",
     "4.5",
     "5.5",
+    "6",
     "9"
    ],
    "url": "https://www.sportsshoes.com/product/new696601/new-balance-fuelcell-supercomp-elite-v5-london-edition-women's-running-shoes",
@@ -4400,26 +4410,6 @@
    "model": "SC Elite v5",
    "name": "FuelCell SuperComp Elite v5",
    "colour": "Urgent Red with White and Black",
-   "gender": "men",
-   "price": 195.99,
-   "was": 279.99,
-   "sizes": [
-    "6.5",
-    "7",
-    "7.5",
-    "8",
-    "8.5",
-    "9"
-   ],
-   "url": "https://www.sportsshoes.com/product/new695999/new-balance-fuelcell-supercomp-elite-v5-men's-running-shoes",
-   "image": "https://cdn.sportsshoes.com/product/N/NEW695999/NEW695999_800_1.jpg"
-  },
-  {
-   "shoe": "nb-sc-elite",
-   "shop": "SportsShoes",
-   "model": "SC Elite v5",
-   "name": "FuelCell SuperComp Elite v5",
-   "colour": "Urgent Red with White and Black",
    "gender": "women",
    "price": 201.99,
    "was": 279.99,
@@ -4438,6 +4428,26 @@
    ],
    "url": "https://www.sportsshoes.com/product/new696012/new-balance-fuelcell-supercomp-elite-v5-women's-running-shoes",
    "image": "https://cdn.sportsshoes.com/product/N/NEW696012/NEW696012_800_1.jpg"
+  },
+  {
+   "shoe": "nb-sc-elite",
+   "shop": "SportsShoes",
+   "model": "SC Elite v5",
+   "name": "FuelCell SuperComp Elite v5",
+   "colour": "Urgent Red with White and Black",
+   "gender": "men",
+   "price": 195.99,
+   "was": 279.99,
+   "sizes": [
+    "6.5",
+    "7",
+    "7.5",
+    "8",
+    "8.5",
+    "9"
+   ],
+   "url": "https://www.sportsshoes.com/product/new695999/new-balance-fuelcell-supercomp-elite-v5-men's-running-shoes",
+   "image": "https://cdn.sportsshoes.com/product/N/NEW695999/NEW695999_800_1.jpg"
   },
   {
    "shoe": "nb-sc-elite",
