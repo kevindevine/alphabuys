@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T11:29:31+00:00",
+ "checked": "2026-12-31T15:16:45+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -441,89 +441,6 @@
    ],
    "url": "https://top4running.ie/p/asics-metaspeed-sky-tokyo-1013a162-101",
    "image": "https://i1.t4s.cz/products/1013a162-101/asics-metaspeed-sky-tokyo-1060680-1013a162-1015.png"
-  },
-  {
-   "shoe": "vaporfly",
-   "shop": "Top4Running",
-   "model": "Vaporfly 4",
-   "name": "Nike Vaporfly 4",
-   "colour": "yellow",
-   "gender": "women",
-   "price": 187.2,
-   "was": null,
-   "sizes": [
-    "5.5"
-   ],
-   "url": "https://top4running.ie/p/nike-vaporfly-4-running-shoe-women-hf6412-800",
-   "image": "https://i1.t4s.cz/products/hf6412-800/nike-vaporfly-4-1071048-hf6412-8003.png"
-  },
-  {
-   "shoe": "vaporfly",
-   "shop": "Top4Running",
-   "model": "Vaporfly 4",
-   "name": "Nike Vaporfly 4",
-   "colour": "",
-   "gender": "men",
-   "price": 180.2,
-   "was": null,
-   "sizes": [
-    "6.5",
-    "7",
-    "7.5",
-    "8",
-    "8.5",
-    "9",
-    "9.5",
-    "10",
-    "10.5",
-    "11",
-    "11.5",
-    "12",
-    "13"
-   ],
-   "url": "https://top4running.ie/p/nike-vaporfly-4-se-running-shoe-iv4079-001",
-   "image": "https://i1.t4s.cz/products/iv4079-001/nike-vaporfly-4-se-running-shoe-1227099-iv4079-0013.png"
-  },
-  {
-   "shoe": "vaporfly",
-   "shop": "Top4Running",
-   "model": "Vaporfly 4",
-   "name": "Nike Vaporfly 4",
-   "colour": "yellow",
-   "gender": "men",
-   "price": 180.2,
-   "was": null,
-   "sizes": [
-    "7",
-    "7.5",
-    "8",
-    "8.5",
-    "9",
-    "9.5",
-    "10",
-    "10.5",
-    "11",
-    "11.5",
-    "12"
-   ],
-   "url": "https://top4running.ie/p/nike-vaporfly-4-running-shoe-hf6414-106",
-   "image": "https://i1.t4s.cz/products/hf6414-106/nike-vaporfly-4-running-shoe-1228397-hf6414-1063.png"
-  },
-  {
-   "shoe": "vaporfly",
-   "shop": "Top4Running",
-   "model": "Vaporfly 4",
-   "name": "Nike Vaporfly 4",
-   "colour": "",
-   "gender": "men",
-   "price": 175.5,
-   "was": null,
-   "sizes": [
-    "7",
-    "10.5"
-   ],
-   "url": "https://top4running.ie/p/nike-zoomx-vaporfly-next-4-glam-running-shoe-io9571-400",
-   "image": "https://i1.t4s.cz/products/io9571-400/nike-zoomx-vaporfly-next-4-glam-1046639-io9571-4007.png"
   },
   {
    "shoe": "puma-elite",
@@ -1142,7 +1059,8 @@
     "4",
     "5",
     "8",
-    "8.5"
+    "8.5",
+    "9"
    ],
    "url": "https://top4running.ie/p/saucony-endorphin-elite-3-s100981-1021",
    "image": "https://i1.t4s.cz/products/s100981-1021/saucony-endorphin-elite-3-1124725-s100981-10211.png"
@@ -2310,19 +2228,6 @@
    ],
    "url": "https://top4running.ie/p/on-running-cloudboom-strike-3we30474836",
    "image": "https://i1.t4s.cz/products/3we30474836/on-running-cloudboom-strike-1090374-3we304748361.png"
-  },
-  {
-   "shoe": "on-cloudboom",
-   "shop": "Top4Running",
-   "model": "Cloudboom Strike 2",
-   "name": "shoes On Running Cloudboom Strike 2 LightSpray",
-   "colour": "white",
-   "gender": "men",
-   "price": 300.0,
-   "was": null,
-   "sizes": [],
-   "url": "https://top4running.ie/p/on-running-cloudboom-strike-2-ls-3ug30022929",
-   "image": "https://i1.t4s.cz/products/3ug30022929/on-running-cloudboom-strike-2-ls-1148867-3ug300229291.png"
   },
   {
    "shoe": "on-cloudboom",
