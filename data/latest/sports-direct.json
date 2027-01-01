@@ -1,21 +1,6 @@
 {
- "checked": "2027-01-01T07:18:41+00:00",
+ "checked": "2027-01-01T17:36:54+00:00",
  "offers": [
-  {
-   "shoe": "alphafly",
-   "shop": "Sports Direct",
-   "model": "Alphafly 3",
-   "name": "Alphafly 3 Running Shoes Womens",
-   "colour": "Hyper Pink",
-   "gender": "women",
-   "price": 155.0,
-   "was": 310.0,
-   "sizes": [
-    "6"
-   ],
-   "url": "https://ie.sportsdirect.com/nike-alphafly-3-running-shoes-womens-210008#colcode=21000806",
-   "image": "https://cdn.media.amplience.net/i/frasersdev/21000806_o?fmt=auto&w=345&h=345&v=1"
-  },
   {
    "shoe": "alphafly",
    "shop": "Sports Direct",
@@ -79,6 +64,28 @@
    ],
    "url": "https://ie.sportsdirect.com/nike-zoomx-alphafly-3-mens-running-shoes-212282#colcode=21228224",
    "image": "https://cdn.media.amplience.net/i/frasersdev/21228224_o?fmt=auto&w=345&h=345&v=1"
+  },
+  {
+   "shoe": "alphafly",
+   "shop": "Sports Direct",
+   "model": "Alphafly 4",
+   "name": "Nike Alphafly 4 Sn71",
+   "colour": "Pure Platinum",
+   "gender": "men",
+   "price": 280.0,
+   "was": null,
+   "sizes": [
+    "7",
+    "8",
+    "9",
+    "9.5",
+    "10",
+    "10.5",
+    "11",
+    "12"
+   ],
+   "url": "https://ie.sportsdirect.com/nike-nike-alphafly-4-sn71-212622#colcode=21262201",
+   "image": "https://cdn.media.amplience.net/i/frasersdev/21262201_o?fmt=auto&w=345&h=345&v=1"
   },
   {
    "shoe": "alphafly",
@@ -1329,7 +1336,6 @@
    "was": 250.0,
    "sizes": [
     "7",
-    "8",
     "8.5",
     "9.5",
     "10",

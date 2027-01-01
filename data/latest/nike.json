@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T07:18:41+00:00",
+ "checked": "2027-01-01T17:36:54+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -17,7 +17,6 @@
     "8.5",
     "9",
     "9.5",
-    "10",
     "10.5",
     "11",
     "11.5",
@@ -167,7 +166,6 @@
    "price": 181.99,
    "was": 259.99,
    "sizes": [
-    "2.5",
     "3",
     "3.5",
     "4",
@@ -207,8 +205,7 @@
     "7",
     "7.5",
     "8",
-    "9",
-    "9.5"
+    "9"
    ],
    "url": "https://www.nike.com/ie/t/vaporfly-4-keely-hodgkinson-womens-road-racing-shoes-nUJzqPSE/IR7194-001",
    "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/a408038a-171f-4759-9dcd-e835c3a8562e/W+ZOOMX+VAPORFLY+NEXT%25+4++KH.png"
@@ -225,11 +222,9 @@
    "sizes": [
     "7",
     "7.5",
-    "8.5",
     "9.5",
     "10",
     "10.5",
-    "11",
     "11.5",
     "12"
    ],
@@ -268,35 +263,6 @@
    "shop": "Nike",
    "model": "Vaporfly 4",
    "name": "Nike Vaporfly 4 SE",
-   "colour": "Team Red/Atomic Pink/Bright Crimson/Barely Green",
-   "gender": "women",
-   "price": 181.99,
-   "was": 259.99,
-   "sizes": [
-    "2.5",
-    "3",
-    "3.5",
-    "4",
-    "4.5",
-    "5",
-    "5.5",
-    "6",
-    "6.5",
-    "7",
-    "7.5",
-    "8",
-    "8.5",
-    "9",
-    "9.5"
-   ],
-   "url": "https://www.nike.com/ie/t/vaporfly-4-se-womens-road-racing-shoes-nUJzqPSE/IR2311-600",
-   "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/e5fdf7a0-a71d-4b98-abef-1804c359879f/W+ZMX+VAPORFLY+NEXT%25+4+SE.png"
-  },
-  {
-   "shoe": "vaporfly",
-   "shop": "Nike",
-   "model": "Vaporfly 4",
-   "name": "Nike Vaporfly 4 SE",
    "colour": "Black/Smoke Grey/Grey Fog/White",
    "gender": "men",
    "price": 181.99,
@@ -321,6 +287,35 @@
    ],
    "url": "https://www.nike.com/ie/t/vaporfly-4-se-mens-road-racing-shoes-DeKC4kdI/IV4079-001",
    "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/430eae36-1af0-46e5-b85b-fec897b6f8fc/ZOOMX+VAPORFLY+NEXT%25+4+SE.png"
+  },
+  {
+   "shoe": "vaporfly",
+   "shop": "Nike",
+   "model": "Vaporfly 4",
+   "name": "Nike Vaporfly 4 SE",
+   "colour": "Team Red/Atomic Pink/Bright Crimson/Barely Green",
+   "gender": "women",
+   "price": 181.99,
+   "was": 259.99,
+   "sizes": [
+    "2.5",
+    "3",
+    "3.5",
+    "4",
+    "4.5",
+    "5",
+    "5.5",
+    "6",
+    "6.5",
+    "7",
+    "7.5",
+    "8",
+    "8.5",
+    "9",
+    "9.5"
+   ],
+   "url": "https://www.nike.com/ie/t/vaporfly-4-se-womens-road-racing-shoes-nUJzqPSE/IR2311-600",
+   "image": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/e5fdf7a0-a71d-4b98-abef-1804c359879f/W+ZMX+VAPORFLY+NEXT%25+4+SE.png"
   },
   {
    "shoe": "vaporfly",

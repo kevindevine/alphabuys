@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T07:18:41+00:00",
+ "checked": "2027-01-01T17:36:54+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -59,6 +59,21 @@
    "model": "Alphafly 4",
    "name": "Alphafly 4",
    "colour": "Sea Glass/ Laser Crimson/ Phantom/ Burgundy Ash",
+   "gender": "men",
+   "price": 279.99,
+   "was": null,
+   "sizes": [
+    "6.5"
+   ],
+   "url": "https://www.sportsshoes.com/product/nik26570/nike-alphafly-4-men's-running-shoes---sp27",
+   "image": "https://cdn.sportsshoes.com/product/N/NIK26570/NIK26570_800_1.jpg"
+  },
+  {
+   "shoe": "alphafly",
+   "shop": "SportsShoes",
+   "model": "Alphafly 4",
+   "name": "Alphafly 4",
+   "colour": "Sea Glass/ Laser Crimson/ Phantom/ Burgundy Ash",
    "gender": "women",
    "price": 279.99,
    "was": null,
@@ -68,21 +83,6 @@
    ],
    "url": "https://www.sportsshoes.com/product/nik26571/nike-alphafly-4-women's-running-shoes---sp27",
    "image": "https://cdn.sportsshoes.com/product/N/NIK26571/NIK26571_800_1.jpg"
-  },
-  {
-   "shoe": "alphafly",
-   "shop": "SportsShoes",
-   "model": "Alphafly 4",
-   "name": "Alphafly 4",
-   "colour": "Sea Glass/ Laser Crimson/ Phantom/ Burgundy Ash",
-   "gender": "men",
-   "price": 279.99,
-   "was": null,
-   "sizes": [
-    "6.5"
-   ],
-   "url": "https://www.sportsshoes.com/product/nik26570/nike-alphafly-4-men's-running-shoes---sp27",
-   "image": "https://cdn.sportsshoes.com/product/N/NIK26570/NIK26570_800_1.jpg"
   },
   {
    "shoe": "alphafly",
@@ -553,7 +553,6 @@
     "7",
     "8",
     "9",
-    "9.5",
     "12",
     "12.5"
    ],
@@ -1467,12 +1466,10 @@
     "7",
     "7.5",
     "8.5",
-    "9",
     "10.5",
     "11",
     "11.5",
-    "12",
-    "13"
+    "12"
    ],
    "url": "https://www.sportsshoes.com/product/asi16782/asics-metaspeed-edge-tokyo-running-shoes---aw26",
    "image": "https://cdn.sportsshoes.com/product/A/ASI16782/ASI16782_800_1.jpg"
@@ -1536,7 +1533,6 @@
     "4",
     "4.5",
     "5",
-    "10.5",
     "11",
     "11.5",
     "12",
@@ -1561,26 +1557,10 @@
     "4.5",
     "5",
     "5.5",
-    "6",
-    "6.5"
+    "6"
    ],
    "url": "https://www.sportsshoes.com/product/asi16101/asics-metaspeed-ray-tokyo-running-shoes---aw26",
    "image": "https://cdn.sportsshoes.com/product/A/ASI16101/ASI16101_800_1.jpg"
-  },
-  {
-   "shoe": "metaspeed",
-   "shop": "SportsShoes",
-   "model": "Metaspeed Sky Paris",
-   "name": "Metaspeed Sky Paris",
-   "colour": "Safety Yellow/ Black",
-   "gender": "men",
-   "price": 180.99,
-   "was": 249.99,
-   "sizes": [
-    "3"
-   ],
-   "url": "https://www.sportsshoes.com/product/asi14881/asics-metaspeed-sky-paris-running-shoes",
-   "image": "https://cdn.sportsshoes.com/product/A/ASI14881/ASI14881_800_1.jpg"
   },
   {
    "shoe": "metaspeed",
@@ -1597,6 +1577,21 @@
    ],
    "url": "https://www.sportsshoes.com/product/asi14882/asics-metaspeed-edge-paris-running-shoes",
    "image": "https://cdn.sportsshoes.com/product/A/ASI14882/ASI14882_800_8.jpg"
+  },
+  {
+   "shoe": "metaspeed",
+   "shop": "SportsShoes",
+   "model": "Metaspeed Sky Paris",
+   "name": "Metaspeed Sky Paris",
+   "colour": "Safety Yellow/ Black",
+   "gender": "men",
+   "price": 180.99,
+   "was": 249.99,
+   "sizes": [
+    "3"
+   ],
+   "url": "https://www.sportsshoes.com/product/asi14881/asics-metaspeed-sky-paris-running-shoes",
+   "image": "https://cdn.sportsshoes.com/product/A/ASI14881/ASI14881_800_1.jpg"
   },
   {
    "shoe": "vaporfly",
@@ -1731,7 +1726,6 @@
     "6.5",
     "7",
     "7.5",
-    "8",
     "11.5"
    ],
    "url": "https://www.sportsshoes.com/product/nik25747/nike-zoomx-vaporfly-next%25-4-men's-running-shoes---fa26",
@@ -1799,8 +1793,7 @@
    "price": 139.99,
    "was": 259.99,
    "sizes": [
-    "6",
-    "12"
+    "6"
    ],
    "url": "https://www.sportsshoes.com/product/nik24920/nike-zoomx-vaporfly-next%25-4-men's-running-shoes",
    "image": "https://cdn.sportsshoes.com/product/N/NIK24920/NIK24920_800_1.jpg"
@@ -2146,7 +2139,6 @@
     "9.5",
     "10",
     "10.5",
-    "11",
     "11.5",
     "12",
     "13"
@@ -2310,8 +2302,7 @@
    "was": 285.19,
    "sizes": [
     "6.5",
-    "7",
-    "8.5"
+    "7"
    ],
    "url": "https://www.sportsshoes.com/product/pum3287/puma-fast-r-nitro-elite-men's-running-shoes",
    "image": "https://cdn.sportsshoes.com/product/P/PUM3287/PUM3287_800_1.jpg"
@@ -2457,27 +2448,6 @@
    ],
    "url": "https://www.sportsshoes.com/product/sau5659/saucony-endorphin-elite-3-running-shoes---ss27",
    "image": "https://cdn.sportsshoes.com/product/S/SAU5659/SAU5659_800_1.png"
-  },
-  {
-   "shoe": "saucony-endorphin",
-   "shop": "SportsShoes",
-   "model": "Endorphin Elite 3",
-   "name": "Endorphin Elite 3",
-   "colour": "Fatigue / Rust",
-   "gender": "men",
-   "price": 223.99,
-   "was": 319.99,
-   "sizes": [
-    "8.5",
-    "9",
-    "9.5",
-    "10",
-    "10.5",
-    "11",
-    "11.5"
-   ],
-   "url": "https://www.sportsshoes.com/product/sau5657/saucony-endorphin-elite-3-running-shoes---aw26",
-   "image": "https://cdn.sportsshoes.com/product/S/SAU5657/SAU5657_800_1.jpg"
   },
   {
    "shoe": "saucony-endorphin",
@@ -3148,26 +3118,23 @@
    "shop": "SportsShoes",
    "model": "Endorphin Pro 5",
    "name": "Endorphin Pro 5",
-   "colour": "Citron / Black",
-   "gender": "men",
+   "colour": "Black / Shock",
+   "gender": "women",
    "price": 188.99,
    "was": 269.99,
    "sizes": [
+    "4.5",
+    "5",
+    "5.5",
+    "6",
+    "6.5",
     "7",
     "7.5",
     "8",
-    "8.5",
-    "9",
-    "9.5",
-    "10",
-    "10.5",
-    "11",
-    "11.5",
-    "12",
-    "13"
+    "8.5"
    ],
-   "url": "https://www.sportsshoes.com/product/sau5475/saucony-endorphin-pro-5-men's-running-shoes---aw26",
-   "image": "https://cdn.sportsshoes.com/product/S/SAU5475/SAU5475_800_1.jpg"
+   "url": "https://www.sportsshoes.com/product/sau5498/saucony-endorphin-pro-5-women's-running-shoes---aw26",
+   "image": "https://cdn.sportsshoes.com/product/S/SAU5498/SAU5498_800_1.jpg"
   },
   {
    "shoe": "saucony-endorphin",
@@ -3200,23 +3167,26 @@
    "shop": "SportsShoes",
    "model": "Endorphin Pro 5",
    "name": "Endorphin Pro 5",
-   "colour": "Black / Shock",
-   "gender": "women",
+   "colour": "Citron / Black",
+   "gender": "men",
    "price": 188.99,
    "was": 269.99,
    "sizes": [
-    "4.5",
-    "5",
-    "5.5",
-    "6",
-    "6.5",
     "7",
     "7.5",
     "8",
-    "8.5"
+    "8.5",
+    "9",
+    "9.5",
+    "10",
+    "10.5",
+    "11",
+    "11.5",
+    "12",
+    "13"
    ],
-   "url": "https://www.sportsshoes.com/product/sau5498/saucony-endorphin-pro-5-women's-running-shoes---aw26",
-   "image": "https://cdn.sportsshoes.com/product/S/SAU5498/SAU5498_800_1.jpg"
+   "url": "https://www.sportsshoes.com/product/sau5475/saucony-endorphin-pro-5-men's-running-shoes---aw26",
+   "image": "https://cdn.sportsshoes.com/product/S/SAU5475/SAU5475_800_1.jpg"
   },
   {
    "shoe": "saucony-endorphin",
@@ -3434,35 +3404,6 @@
    "shop": "SportsShoes",
    "model": "Endorphin Pro 4",
    "name": "Endorphin Pro 4",
-   "colour": "Lapis / Citron",
-   "gender": "men",
-   "price": 149.99,
-   "was": 249.99,
-   "sizes": [
-    "6",
-    "6.5",
-    "7",
-    "7.5",
-    "8",
-    "8.5",
-    "9",
-    "9.5",
-    "10",
-    "10.5",
-    "11",
-    "11.5",
-    "12",
-    "13",
-    "14"
-   ],
-   "url": "https://www.sportsshoes.com/product/sau5232/saucony-endorphin-pro-4-men's-running-shoes",
-   "image": "https://cdn.sportsshoes.com/product/S/SAU5232/SAU5232_800_1.jpg"
-  },
-  {
-   "shoe": "saucony-endorphin",
-   "shop": "SportsShoes",
-   "model": "Endorphin Pro 4",
-   "name": "Endorphin Pro 4",
    "colour": "Iceberg / Carbon",
    "gender": "men",
    "price": 155.99,
@@ -3486,6 +3427,35 @@
    ],
    "url": "https://www.sportsshoes.com/product/sau5234/saucony-endorphin-pro-4-men's-running-shoes",
    "image": "https://cdn.sportsshoes.com/product/S/SAU5234/SAU5234_800_1.jpg"
+  },
+  {
+   "shoe": "saucony-endorphin",
+   "shop": "SportsShoes",
+   "model": "Endorphin Pro 4",
+   "name": "Endorphin Pro 4",
+   "colour": "Lapis / Citron",
+   "gender": "men",
+   "price": 149.99,
+   "was": 249.99,
+   "sizes": [
+    "6",
+    "6.5",
+    "7",
+    "7.5",
+    "8",
+    "8.5",
+    "9",
+    "9.5",
+    "10",
+    "10.5",
+    "11",
+    "11.5",
+    "12",
+    "13",
+    "14"
+   ],
+   "url": "https://www.sportsshoes.com/product/sau5232/saucony-endorphin-pro-4-men's-running-shoes",
+   "image": "https://cdn.sportsshoes.com/product/S/SAU5232/SAU5232_800_1.jpg"
   },
   {
    "shoe": "saucony-endorphin",
@@ -4516,8 +4486,7 @@
     "7",
     "7.5",
     "8",
-    "8.5",
-    "9"
+    "8.5"
    ],
    "url": "https://www.sportsshoes.com/product/new695605/new-balance-fuelcell-supercomp-elite-v4-running-shoes",
    "image": "https://cdn.sportsshoes.com/product/N/NEW695605/NEW695605_800_1.jpg"
