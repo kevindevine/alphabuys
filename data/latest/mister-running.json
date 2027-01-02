@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T06:49:48+00:00",
+ "checked": "2027-01-02T16:26:53+00:00",
  "offers": [
   {
    "shoe": "alphafly",
@@ -205,7 +205,6 @@
     "6.5",
     "7.5",
     "8",
-    "8.5",
     "9",
     "9.5",
     "10",
@@ -323,7 +322,6 @@
    "price": 259.99,
    "was": 260.0,
    "sizes": [
-    "4",
     "4.5",
     "5",
     "5.5",
@@ -360,9 +358,7 @@
    "gender": "women",
    "price": 137.9,
    "was": 250.0,
-   "sizes": [
-    "4.5"
-   ],
+   "sizes": [],
    "url": "https://www.misterrunning.com/en/adidas-adizero-adios-pro-4-womens-running-shoes-ice-tangerine-ki3467.html",
    "image": "https://www.misterrunning.com/media/products/2026-media-01/ki3467_A-600x600.jpg"
   },
@@ -569,8 +565,7 @@
    "price": 142.9,
    "was": 259.99,
    "sizes": [
-    "7.5",
-    "8"
+    "7.5"
    ],
    "url": "https://www.misterrunning.com/en/nike-vaporfly-4-cm-mens-running-shoes-white-black-racer-blue-ii7203-100.html",
    "image": "https://www.misterrunning.com/media/products/2026-media-02/ii7203-100_A-600x600.jpg"
@@ -1177,9 +1172,7 @@
    "gender": "men",
    "price": 148.9,
    "was": 270.0,
-   "sizes": [
-    "8.5"
-   ],
+   "sizes": [],
    "url": "https://www.misterrunning.com/en/saucony-endorphin-pro-5-mens-running-shoes-citron-black-s21064-130.html",
    "image": "https://www.misterrunning.com/media/products/2026-media-03/saucony-endorphin-pro-5-scarpe-da-running-uomo-citron-black-s21064-130-A-600x600.jpg"
   },
